@@ -53,7 +53,8 @@ function gameFrom(metadata, slug, sourceType) {
     accent: optionalString(metadata.accent) || "cyan",
     sortOrder: Number.isFinite(metadata.sortOrder) ? metadata.sortOrder : 9999,
     sourceType,
-    launchUrl: `./games/${slug}/`,
+    ...(metadata.packageType === "native-scene" ? { packageType: "native-scene" } : {}),
+    launchUrl: metadata.packageType === "native-scene" ? `https://luminarylabs.dev/arcade/${slug}/` : `./games/${slug}/`,
   };
 }
 async function noSecrets(root, slug) {

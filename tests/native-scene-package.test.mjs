@@ -4,6 +4,7 @@ import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
+import { execFileSync } from 'node:child_process';
 import { buildGameManifest } from '../scripts/build-game-manifest.mjs';
 import { inspectGame } from '../.agent/plugins/nexus-arcade-builder-kit/scripts/inspect-game.mjs';
 
@@ -55,5 +56,28 @@ test('Builder inspect accepts byte-identical scene.json packages and keeps legac
     assert.equal(report.files[0].path, 'scene.json');
     await writeFile(path.join(gameRoot, 'build/player.js'), 'alert(1)');
     await assert.rejects(inspectGame(root, 'fixture-aurora'), /only scene.json data/);
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test('site build routes native scene packages to Arcade and rejects executable additions', async () => {
+  const root = await mkdtemp(path.join(os.tmpdir(), 'arcade-native-site-'));
+  try {
+    await mkdir(path.join(root, 'catalog'), { recursive: true });
+    await writeFile(path.join(root, 'catalog/index.html'), '<!doctype html><title>Fixture catalog</title>');
+    await writeFile(path.join(root, 'catalog/favicon.ico'), 'fixture');
+    const gameRoot = path.join(root, 'games', 'fixture-aurora');
+    await mkdir(path.join(gameRoot, 'build'), { recursive: true });
+    await mkdir(path.join(gameRoot, 'install'), { recursive: true });
+    await cp('tests/fixtures/native-scenes/fixture-aurora/scene.json', path.join(gameRoot, 'build/scene.json'));
+    await writeFile(path.join(gameRoot, 'install/game.json'), JSON.stringify({ id: 'NXA-999901', slug: 'fixture-aurora', title: 'Native Fixture A — Aurora Run', version: '0.1.0', packageType: 'native-scene', sceneFormat, engine }));
+    await mkdir(path.join(root, 'scripts'), { recursive: true });
+    await cp('scripts/build-site.mjs', path.join(root, 'scripts/build-site.mjs'));
+    execFileSync(process.execPath, ['scripts/build-site.mjs'], { cwd: root, stdio: 'pipe' });
+    const game = JSON.parse(await readFile(path.join(root, '_site/catalog.json'), 'utf8')).games[0];
+    assert.equal(game.packageType, 'native-scene');
+    assert.equal(game.launchUrl, 'https://luminarylabs.dev/arcade/fixture-aurora/');
+    assert.deepEqual(await readFile(path.join(root, '_site/games/fixture-aurora/scene.json')), await readFile(path.join(gameRoot, 'build/scene.json')));
+    await writeFile(path.join(gameRoot, 'build/loader.js'), 'alert(1)');
+    assert.throws(() => execFileSync(process.execPath, ['scripts/build-site.mjs'], { cwd: root, stdio: 'pipe' }), error => error.stderr.toString().includes('native scene packages currently contain only scene.json data'));
   } finally { await rm(root, { recursive: true, force: true }); }
 });
