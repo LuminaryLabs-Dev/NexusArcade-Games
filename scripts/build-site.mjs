@@ -12,6 +12,7 @@ const GAMES_OUT = path.join(OUT_DIR, "games");
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const REPO_RE = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
 const SECRET_RE = /^(?:\.env(?:\..+)?|\.npmrc|\.pypirc|credentials(?:\..+)?|.*\.(?:pem|key|p12|pfx))$/i;
+const NATIVE_ENGINE_REF = "491677d17082ef5567eb3368b629e4f5b2468bfd";
 
 const fail = (message) => { throw new Error(`[games-build] ${message}`); };
 const exists = async (p) => { try { await access(p); return true; } catch { return false; } };
@@ -140,7 +141,22 @@ async function loadGame(entry) {
     game.sourceRef = fetched.ref;
   } else {
     const buildDir = path.join(root, "build");
-    if (!(await exists(path.join(buildDir, "index.html")))) fail(`${slug}: build/index.html is missing`);
+    const native = metadata.packageType === "native-scene";
+    const entryFile = native ? "scene.json" : "index.html";
+    if (!(await exists(path.join(buildDir, entryFile)))) fail(`${slug}: build/${entryFile} is missing`);
+    if (native) {
+      if (metadata.sceneFormat !== "nexusengine.configured-scene/1" || metadata.engine?.repository !== "LuminaryLabs-Dev/NexusEngine" || metadata.engine?.ref !== NATIVE_ENGINE_REF) fail(`${slug}: native scene requires supported format and pinned Engine revision`);
+      const stack = [buildDir];
+      let nativeFileCount = 0;
+      while (stack.length) for (const item of await readdir(stack.pop(), { withFileTypes: true })) {
+        const full = path.join(buildDir, item.name);
+        if (item.isSymbolicLink()) fail(`${slug}: native scene packages cannot contain symbolic links`);
+        if (item.isDirectory()) stack.push(full);
+        else if (!item.isFile() || ++nativeFileCount > 1 || item.name !== "scene.json") fail(`${slug}: native scene packages currently contain only scene.json data`);
+      }
+      const scene = await json(path.join(buildDir, "scene.json"), "native scene", slug);
+      if (scene.sceneFormat !== metadata.sceneFormat || !scene.packet?.assembly?.nodes || !scene.packet?.meshes || !scene.packet?.materials || !scene.settings || !scene.bindings) fail(`${slug}: scene.json is not a configured-scene runtime payload`);
+    }
     await noSecrets(buildDir, slug);
     await thumbnail(game, metadata, buildDir, slug);
     await cp(buildDir, path.join(GAMES_OUT, slug), { recursive: true });

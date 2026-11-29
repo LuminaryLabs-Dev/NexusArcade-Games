@@ -1,4 +1,5 @@
 _site/
+node_modules/
 
 # Local builder execution state and credentials are never committed
 .agent/runtime/

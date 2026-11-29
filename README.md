@@ -21,6 +21,8 @@ games/<slug>/
 
 `source/` is where humans and agents edit the game. `build/` is the CDN-addressable runtime payload. `install/game.json` is the authoritative game metadata. `install/manifest.json` mirrors the immutable registry manifest for registered games.
 
+The opt-in declarative native scene package format and its pinned Engine adapter are documented in [Native scene packages](docs/native-scene-packages.md). Legacy HTML packages keep their existing entry and launch path.
+
 The old `prototypes/` layout is retired. Permanent `NXA-######` IDs are preserved.
 
 ## File-by-file installation

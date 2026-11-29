@@ -2,6 +2,7 @@ import path from 'node:path';
 import { readFile, readdir, realpath, stat } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
+const NATIVE_ENGINE_REF='491677d17082ef5567eb3368b629e4f5b2468bfd';
 
 export function args(argv) {
   const result = {};
@@ -40,8 +41,15 @@ export async function inspectGame(repository, slug) {
   const metadata=JSON.parse(await readFile(await contained(root,`games/${slug}/install/game.json`),'utf8'));
   if(metadata.slug!==slug||!/^NXA-\d{6}$/.test(metadata.id))throw new Error('Game identity is invalid.');
   const source=await inventory(root,`games/${slug}/source`), build=await inventory(root,`games/${slug}/build`);
-  if(!build.some(f=>f.path==='index.html'))throw new Error('Missing build/index.html.');
-  return {schemaVersion:1,game:slug,id:metadata.id,status:metadata.status,registryPending:metadata.registryPending===true,sourceBuildIdentical:JSON.stringify(source)===JSON.stringify(build),sourceFiles:source.length,buildFiles:build.length,payloadBytes:build.reduce((n,f)=>n+f.bytes,0),files:build,scope:'Structural inspection only; gameplay, browser and acceptance are not assessed.'};
+  const native=metadata.packageType==='native-scene';
+  if(native){
+    if(metadata.sceneFormat!=='nexusengine.configured-scene/1'||metadata.engine?.repository!=='LuminaryLabs-Dev/NexusEngine'||metadata.engine?.ref!==NATIVE_ENGINE_REF)throw new Error('Native scene metadata requires the supported format and pinned Engine revision.');
+    if(!build.some(f=>f.path==='scene.json'))throw new Error('Missing build/scene.json.');
+    if(build.length!==1||build[0].path!=='scene.json')throw new Error('Native scene packages currently contain only scene.json data.');
+    const scene=JSON.parse(await readFile(await contained(root,`games/${slug}/build/scene.json`),'utf8'));
+    if(scene.sceneFormat!==metadata.sceneFormat||scene.engine?.repository!==metadata.engine.repository||scene.engine?.ref!==NATIVE_ENGINE_REF||!scene.packet?.assembly?.nodes||!scene.packet?.meshes||!scene.packet?.materials||!scene.settings||!scene.bindings)throw new Error('scene.json is not a payload for the pinned configured-scene runtime.');
+  }else if(!build.some(f=>f.path==='index.html'))throw new Error('Missing build/index.html.');
+  return {schemaVersion:1,game:slug,id:metadata.id,status:metadata.status,packageType:native?'native-scene':'legacy-html',sceneFormat:native?metadata.sceneFormat:undefined,engine:native?metadata.engine:undefined,registryPending:metadata.registryPending===true,sourceBuildIdentical:JSON.stringify(source)===JSON.stringify(build),sourceFiles:source.length,buildFiles:build.length,payloadBytes:build.reduce((n,f)=>n+f.bytes,0),files:build,scope:'Structural inspection only; gameplay, browser and acceptance are not assessed.'};
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href){
  try{const a=args(process.argv.slice(2));console.log(JSON.stringify(await inspectGame(a['--repo'],a['--game']),null,2));}
