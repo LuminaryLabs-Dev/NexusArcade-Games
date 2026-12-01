@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brake Baton | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#18232c;color:#faf1d8;font:1rem system-ui}main{max-width:810px;margin:auto;padding:16px}h1{font:clamp(2rem,8vw,4rem) Georgia;margin:.08em 0}small{letter-spacing:.14em;color:#ffc587}p{margin:.6em 0;color:#dbe2da}svg{display:block;width:100%;height:auto;border:1px solid #83988f;border-radius:10px;background:#223236}.bar{display:flex;flex-wrap:wrap;gap:6px;margin:.55em 0}button{font:inherit;font-weight:700;min-height:46px;border:1px solid #91a59a;border-radius:7px;background:#354951;color:#fff1ce;padding:6px 11px;cursor:pointer;touch-action:manipulation}button[aria-pressed=true],button.held{background:#ede3a6;color:#243037}#push,#brake{touch-action:none;user-select:none}#brake{border-color:#ffbc75}button:focus-visible{outline:3px solid #ffdd92}button:disabled{opacity:.58}#status{min-height:1.5em;font-weight:bold}.speeds{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.meter{border:1px solid #62767a;border-radius:7px;padding:6px;font-size:.85rem;font-variant-numeric:tabular-nums}.meter b{display:block}.meter[data-danger=true]{border-color:#ffad86}.meter[data-holder=true]{background:#514018}a{color:#ffd699}
+</style>
+<main><small>NEXUS ARCADE · DOWNHILL CREW</small><h1>Brake Baton</h1>
+<p>Get all three scooters to the finish. Push one rider to set up a pass. The sole brake jumps to the rider who got passed. Brake that rider before their striped bend.</p>
+<svg id="scene" viewBox="0 0 650 266" role="img" aria-label="Three parallel downhill lanes; each has a striped bend and numbered scooter">
+<defs><pattern id="stripe" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="7" fill="#ffdb9b"/></pattern></defs>
+<path d="M0 64L70 18 129 56 209 12 310 58 427 10 536 51 650 20V168H0Z" fill="#45605c"/>
+<g id="tracks"></g><g id="riders"></g>
+</svg>
+<p id="status" role="status"></p>
+<div class="bar"><button id="start">Start downhill</button><button id="restart">Restart</button></div>
+<div class="bar" id="select" aria-label="Select a rider to push"></div>
+<div class="bar"><button id="push">Hold push</button><button id="brake">Hold brake</button></div>
+<div class="speeds" id="speeds"></div>
+<p>Enter starts · 1–3 selects · hold → to push · hold Space to brake · R restarts. <a href="../">Arcade</a></p>
+</main><script type="module" src="./game.mjs"></script></html>
