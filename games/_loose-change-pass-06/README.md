@@ -35,3 +35,6 @@ Engine pin: `491677d17082ef5567eb3368b629e4f5b2468bfd`. Nexus Engine owns fixed 
 The sky is a backdrop of distant roads in five layers. These ribbons are visual only; use the marked nearby junctions to transfer between playable roads. The matched baseline replay crossed the floating-origin boundary with identical simulation states and events.
 
 GitHub Pages serves the static solo preview at `/NexusArcade-Games/play/loose-change/`. This preview does not host multiplayer, mutate the Arcade catalog, or depend on a live room backend.
+
+## Arcade 1,000: Game 1, Pass 1 of 50
+Use `?score=1` in the standalone local solo game. Each new 25 m of forward progress earns 100 points once, and the score locks at exactly five active minutes. The ride continues. A re-run starts a fresh score. This is a candidate-only integration: the existing Pages preview and multiplayer are unchanged. Run `mkdir -p review && node score-test.mjs` for the scoring boundary tests. Next: test a seeded, no-repeat challenge order.

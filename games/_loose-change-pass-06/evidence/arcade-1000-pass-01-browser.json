@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "gatesPassed": true,
+  "comparison": "matched-input",
+  "atLock": {
+    "tick": 18001,
+    "distance": 4183.606876322493,
+    "points": 16700,
+    "seconds": 300
+  },
+  "continuedDistance": 4243.818397271117,
+  "rollbackVerified": true,
+  "sameRoadState": true,
+  "renderer": "ANGLE (Mesa, Vulkan 1.4.305 (llvmpipe (LLVM 19.1.7 256 bits) (0x00000000)), llvmpipe)"
+}

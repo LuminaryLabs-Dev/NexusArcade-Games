@@ -1,3 +1,4 @@
+import {initialScore,updateScore} from './score-attack.mjs';
 import {mountGame,createPresentationDomain,ENGINE_PIN} from './engine.mjs';
 import * as T from './three/three.module.js';
 import {installFringe} from './fringe.mjs';
@@ -30,12 +31,17 @@ let courseRoot=new T.Group();view.effects.add(courseRoot);
 let mesh=buildDistrictView(courseRoot,graph,assets),network=null;
 const remoteObjects=new Map(),online=opts.get('room')==='1';
 const Input={kind:'resource',name:'loose-change.tillrun.input'},Snap={kind:'resource',name:'loose-change.tillrun.commit'};
-let state=initial(),fault=false;
+let state=initial(),fault=false,score=initialScore();
+const scoreMode=!online&&opts.get('score')==='1';
+const result=document.createElement('output'); result.hidden=true; result.id='score-result'; result.setAttribute('aria-live','polite');result.setAttribute('aria-label','Score attack result');
+root.append(result);
+if(scoreMode)document.title='Loose Change • Five-Minute Score Attack';
+
 const lock=x=>{for(const v of Object.values(x))if(v&&typeof v==='object')lock(v);return Object.freeze(x);};
 engine.installKit({id:'loose-change.world/6',resources:{Input,Snap},components:{},events:{},materials:[],shaders:[],sequences:[],subscriptions:[],
  initWorld({world}){world.setResource(Input,{});world.setResource(Snap,lock(structuredClone(state)));},
- systems:[{phase:'simulate',name:'till-run',system(w,t){const input=w.getResource(Input);if(Math.abs(t.delta-DT)>1e-9)throw Error('fixed tick');if(network){network.local(input);state=network.state()??state;}else state=step(graph,state,input);w.setResource(Snap,lock(structuredClone(state)));}}]});
-engine.registerTickCheckpoint({id:'till-run',capture:()=>structuredClone(state),restore:s=>{state=s;}});
+ systems:[{phase:'simulate',name:'till-run',system(w,t){const input=w.getResource(Input);if(Math.abs(t.delta-DT)>1e-9)throw Error('fixed tick');if(network){network.local(input);state=network.state()??state;}else {state=step(graph,state,input);if(scoreMode)score=updateScore(score,state);}w.setResource(Snap,lock(structuredClone(state)));}}]});
+engine.registerTickCheckpoint({id:'till-run',capture:()=>structuredClone({state,score}),restore:s=>{({state,score}=s);}});
 if(qa)engine.scheduler.addSystem('cleanup',()=>{if(fault){fault=false;throw Error('Pass06 injected late tick');}});
 const keys=new Set(), reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let pointer=0,mouse=false,mouseDrift=false,actions={},audio,dest,muted=false,suspended=false,accent=-1,lastTick=0,fx=[],history=[],log=[],origin=0,started=false;
@@ -145,7 +151,8 @@ function display(s){
 function tick(draw=true){
  const down=(...x)=>x.some(y=>keys.has(y)),k=Number(down('KeyD','ArrowRight'))-Number(down('KeyA','ArrowLeft'));
  engine.world.setResource(Input,{...actions,steer:k||(mouse?pointer:0),drive:down('KeyW','ArrowUp'),brake:down('KeyS','ArrowDown'),drift:down('Space')||mouseDrift,route:Number(down('KeyE'))-Number(down('KeyQ'))});
- engine.tick(DT);actions={};const s=engine.world.getResource(Snap);
+ engine.tick(DT);actions={};
+ if(scoreMode&&score.locked&&result.hidden){result.textContent=`5:00 · SCORE LOCKED · ${score.points.toLocaleString()} POINTS · KEEP RIDING`;result.hidden=false;}const s=engine.world.getResource(Snap);
  if(!network&&s.tick>lastTick){for(const e of s.events){effect(e);log.push(e);if(log.length>768)log.shift();}lastTick=s.tick;}
  if(draw)display(s);
 }
@@ -157,6 +164,6 @@ if(online){
  },seat(){},effect},{test:qa,seed:qa?opts.get('seed'):null,latency:Number(opts.get('delay')),transport:opts.get('transport')==='ws-local'?'ws-local':'peerjs'});
 }
 display(state);
-if(qa)window.__lc6={advance:n=>{for(let i=0;i<n;i++)tick(i===n-1);return structuredClone(state);},state:()=>structuredClone(state),get world(){return graph;},room:()=>network?.info(),netStats:()=>network?.stats(),drop:()=>network?.testDrop(),log:()=>network?.info().events??log.slice(),owner:()=>engine.n.ownerOf('n:presentation'),audio:()=>dest?.stream,pin:ENGINE_PIN,horizon:HORIZON_ID,frames:()=>grade.frames,resident:()=>mesh.max(),fail:()=>{fault=true;}};
+if(qa)window.__lc6={advance:n=>{for(let i=0;i<n;i++)tick(i===n-1);return structuredClone(state);},state:()=>structuredClone(state),score:()=>structuredClone(score),get world(){return graph;},room:()=>network?.info(),netStats:()=>network?.stats(),drop:()=>network?.testDrop(),log:()=>network?.info().events??log.slice(),owner:()=>engine.n.ownerOf('n:presentation'),audio:()=>dest?.stream,pin:ENGINE_PIN,horizon:HORIZON_ID,frames:()=>grade.frames,resident:()=>mesh.max(),fail:()=>{fault=true;}};
 else{let last=performance.now(),lag=0;requestAnimationFrame(function raf(now){if(suspended&&!network)lag=0;else{lag+=Math.min(.12,(now-last)/1000);while(lag>=DT){tick();lag-=DT;}}last=now;requestAnimationFrame(raf);});}
 document.documentElement.dataset.ready='yes';
