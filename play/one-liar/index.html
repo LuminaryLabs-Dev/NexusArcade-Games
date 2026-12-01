@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Liar | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark;--paper:#f1e7c9;--ink:#262f2b;--quiet:#b9c9bd;--accent:#f3c37d;--line:#627063}
+*{box-sizing:border-box}body{margin:0;background:#18231f;color:var(--paper);font:16px/1.48 system-ui}main{max-width:930px;margin:auto;padding:1.2rem clamp(.8rem,4vw,2.4rem) 2rem}
+header,.kicker{display:flex;align-items:center;justify-content:space-between;font:700 .7rem/1.4 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#c7d3bf}a{color:#c8e8ce}h1{font:500 clamp(2.6rem,8vw,4.5rem)/1 Georgia,serif;letter-spacing:-.055em;margin:.48rem 0}p{margin:.55rem 0}h2{font:500 1.5rem/1.2 Georgia,serif;margin:0}h3{margin:0 0 .5rem;font-size:.95rem}
+#brief{color:#d0d7c4;max-width:65ch}.desk{display:grid;gap:.9rem;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);margin-top:1rem}
+.tray-panel{display:flex;flex-direction:column;gap:.75rem;align-self:start;padding:.9rem;border:1px solid #856f51;border-radius:.65rem;background:linear-gradient(164deg,#594a35,#302d23)}
+.tray{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.25rem;min-width:0;background:#222921;border:1px solid #9b835f;padding:.35rem;border-radius:.45rem;box-shadow:inset 0 2px 6px #171910}.slot{display:grid;justify-items:center;grid-template-rows:auto 1fr auto;min-width:0;min-height:104px;gap:.22rem;padding:.27rem .1rem;color:var(--paper);background:linear-gradient(#414b3d,#252d24);border:1px solid #697060;border-radius:.38rem}.slot svg{display:block;width:min(43px,100%);height:43px;filter:drop-shadow(0 2px 2px #131c16);overflow:visible}.slot[aria-pressed=true]{border-color:#ffe1ac;box-shadow:inset 0 0 0 2px #d6a570;background:#5a513b}.slot-no{font:700 .66rem ui-monospace,monospace;color:#c9ceb3}.object-name{font-weight:650;font-size:clamp(.65rem,2.7vw,.85rem)}.tray-tools{display:flex;gap:.35rem;flex-wrap:wrap}
+button{font:inherit;font-size:.85rem;cursor:pointer;touch-action:manipulation}
+button:disabled{cursor:default;opacity:.5}button:focus-visible,a:focus-visible{outline:3px solid #f9d795;outline-offset:2px}
+.tool{padding:.45rem .55rem;min-height:40px;border:1px solid var(--line);border-radius:.4rem;color:var(--paper);background:#374138}.tool:hover:not(:disabled){background:#4b5a49}
+#submit{background:#f2c580;color:#2a261c;border-color:#f2c580;font-weight:750}
+#result{min-height:3em;color:#eee0bc;margin:.55rem 0 0}#result[data-kind=solved],#result[data-kind=won]{color:#d9efc7}
+#help{font-size:.8rem;color:#d9d6bc;margin:0}
+.slips{padding:.75rem .7rem;border-radius:.63rem;background:#26342d;border:1px solid #577061}
+#witnesses{list-style:none;margin:0;padding:0;display:grid;gap:.3rem}
+.witness{width:100%;display:grid;grid-template-columns:1.4rem 1fr;gap:.35rem;text-align:left;padding:.43rem .5rem;min-height:40px;align-items:center;background:#e9dfbf;color:#26352c;border:1px solid #b7ad90;border-radius:.25rem}.witness:hover:not(:disabled){background:#fff1cd}.witness[aria-pressed=true]{background:#f6cc8a;border-color:#fff0ce;box-shadow:inset 3px 0 #815333}.witness[aria-pressed=true] .number:after{content:'?';font-weight:900}
+.number{color:#354f40;font:700 .73rem ui-monospace,monospace}.number:after{content:'.'}
+@media(max-width:680px){.desk{grid-template-columns:1fr}.tray-panel{padding:.72rem}.slot{min-height:86px}.slot svg{height:34px}.tray-tools .tool{min-height:44px}}
+</style></head>
+<body><main id="room">
+<header><span>Lost-property desk / 014</span><a href="../">Nexus Arcade</a></header>
+<h1>One Liar</h1>
+<p id="brief">Exactly one witness is wrong. Put the lost objects in order, mark the false statement, and submit both.</p>
+<div class="desk">
+ <section class="tray-panel" aria-labelledby="case-title">
+  <div class="kicker"><span id="case-number"></span><span>Evidence tray</span></div>
+  <h2 id="case-title"></h2>
+  <div id="tray" class="tray" aria-label="Evidence tray, slots one to five"></div>
+  <div class="tray-tools"><button id="left" class="tool">← Shift</button><button id="right" class="tool">Shift →</button><button id="undo" class="tool">Undo</button><button id="retry" class="tool">Restart</button></div>
+  <p id="help">Tap two slots or press 1–5 to swap. Arrows move the selected object. Z undoes.</p>
+ </section>
+ <section class="slips" aria-labelledby="slips-title">
+  <h3 id="slips-title">Witness slips · mark one as false</h3>
+  <ol id="witnesses"></ol>
+  <button class="tool" id="submit" style="margin-top:.65rem">Submit tray + statement</button>
+  <p id="result" role="status" aria-live="polite"></p>
+ </section>
+</div>
+</main><script type="module" src="./game.mjs"></script></body></html>

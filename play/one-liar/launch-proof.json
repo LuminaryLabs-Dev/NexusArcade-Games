@@ -1,0 +1,14 @@
+{
+  "browserExecutable": "chromium",
+  "browserVersion": "158.0.8127.0",
+  "renderBackend": "DOM and SVG",
+  "coldLaunch": true,
+  "desktopKeyboardBothCases": true,
+  "touchBothCases": true,
+  "wrongOrderRejected": true,
+  "wrongWitnessRejected": true,
+  "undoRestoresOrder": true,
+  "terminalInputLocked": true,
+  "retryResetsOrderAndClue": true,
+  "mobileNoOverflow": true
+}
