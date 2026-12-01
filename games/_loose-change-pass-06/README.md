@@ -50,3 +50,10 @@ tracks; casual, room, and published Pages play do not change.
 Run `node junction-test.mjs`, then `node roads-test.mjs --challenge`
 to verify the junction deck and road regressions. Next: improve how
 real exits are signaled in the scene.
+
+## Arcade 1,000: Game 1, Pass 3 of 50
+Scored runs now mark real outgoing turns with directional road stencils
+before the input window, without affecting physics or room mode. Matched
+browser transfers committed the same state with the stencils on and off.
+The Pages solo entry defaults to score attack; add `?score=0` for the
+earlier route mode. Neither mode needs a room or stops the ride at five minutes.

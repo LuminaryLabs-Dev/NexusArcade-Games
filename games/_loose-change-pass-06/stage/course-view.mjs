@@ -12,7 +12,23 @@ export const position=(q,u=0,h=0)=>new T.Vector3(...section(q,u,h));
 const quad=(buf,a,b,c,d)=>buf.push(...a,...b,...c,...a,...c,...d);
 const mats={main:[material('#526079'),material('#4ff8db',.43)],low:[material('#654953'),material('#ff9473',.35)],switch:[material('#534760'),material('#eb7bc3',.28)],bank:[material('#334c63'),material('#63beff',.36)],aircut:[material('#58516e'),material('#daceff',.43)],connector:[material('#3c4e65'),material('#81e7df',.3)]};
 const stripe=material('#f7c372',.2);
-export function buildDistrictView(root,r,assets){
+const exitMark=new T.MeshBasicMaterial({color:'#ffedbc',side:T.DoubleSide,toneMapped:false});
+const exitBacking=new T.MeshBasicMaterial({color:'#20232a',side:T.DoubleSide,toneMapped:false});
+// Direction comes from the transfer itself; incoming-only links never paint
+// their destination. Place each triangle in the road's banked coordinates.
+export function exitStencils(r,i){
+ const marks=[];
+ for(const link of r.chunk(i).links){
+  const side=Math.sign(ROADS.indexOf(link.to)-ROADS.indexOf(link.from));
+  for(const lead of [16,10,4]){
+   const s=link.a-lead;
+   if(s<2||[-1.3,0,1.3].some(d=>r.sample(s+d,link.from).void))continue;
+   marks.push({s,path:link.from,side,lead,id:link.id});
+  }
+ }
+ return marks;
+}
+export function buildDistrictView(root,r,assets,{showExitStencils=false}={}){
  const live=new Map();let origin=0,maxResident=0;
  const palettes=pal.map(([deck,shoulder,rim,ground,shade])=>({
   deck:material(deck),alternate:material(rim),side:material(shoulder),rail:material(rim,.26),ground:material(ground),shade:material(shade),return:material('#fdc376',.23)}));
@@ -34,6 +50,18 @@ export function buildDistrictView(root,r,assets){
   }
   const mesh=(positions,mat)=>{if(!positions.length)return;const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(positions,3));geo.computeVertexNormals();g.add(new T.Mesh(geo,mat));};
   mesh(guideRail,m.return);
+  if(showExitStencils){
+   const border=[],fill=[];
+   for(const {s,path,side} of exitStencils(r,i)){
+    const at=(ds,du,h)=>p(s-base+ds,path,side*(.96+du),h);
+    quad(border,at(-1.33,-.7,.046),at(-1.33,.70,.046),at(1.33,.70,.046),at(1.33,-.70,.046));
+    // The arrow has a visible tail and head, so it reads without relying on color.
+    quad(fill,at(-.29,-.52,.062),at(-.29,.1,.062),at(.29,.1,.062),at(.29,-.52,.062));
+    fill.push(...at(-.99,.02,.063),...at(.99,.02,.063),...at(0,.57,.063));
+   }
+   mesh(border,exitBacking);mesh(fill,exitMark);
+  }
+
   const floor=new T.Mesh(geoGround,m.ground);floor.position.set(0,1,-L/2);floor.scale.set(166,3,L);g.add(floor);
   const instances=new Map();
   const add=(name,x,y,z,sx=1,sy=1,sz=1,ry=0)=>{

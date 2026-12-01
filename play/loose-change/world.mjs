@@ -17,8 +17,29 @@ export function surfaceNormal(sample,s,id,u){
  const J=b.map((v,i)=>v-a[i]),K=d.map((v,i)=>v-c[i]),n=[K[1]*J[2]-K[2]*J[1],K[2]*J[0]-K[0]*J[2],K[0]*J[1]-K[1]*J[0]],l=Math.hypot(...n);
  return n.map(v=>v/l);
 }
-export function route(seed){
- const cache=new Map(), fingerprint=hash(JSON.stringify([VERSION,seed,ROADS,INFO])).toString(16);
+// Each digit describes one adjacent pair's three real transfer windows, with
+// both directions present. A prime step through 6^4 combinations cannot
+// repeat before traversing the deck. Sector zero keeps the taught opening.
+const PATTERNS=[1,2,3,4,5,6],DECK=6**4;
+const STEPS=[5,7,11,13,17,19,23,29,31,37],OPENING=1+4*6+1*36+4*216;
+function challengePattern(seed,i){
+ const offset=hash('junction-offset|'+seed)%DECK;
+ const stride=STEPS[hash('junction-stride|'+seed)%STEPS.length];
+ // Skip the opening code once instead of introducing a duplicate.
+ const cut=((OPENING-offset+DECK)*modInverse(stride))%DECK;
+ const j=(i-1)%(DECK-1);
+ let code=(offset+stride*(j+(j>=cut?1:0)))%DECK;
+ return ROADS.slice(1).map(()=>{const mask=PATTERNS[code%6];code=Math.floor(code/6);return mask;});
+}
+function modInverse(n){
+ // n is one of the small coprime steps above.
+ for(let k=1;k<DECK;k++)if((k*n)%DECK===1)return k;
+ throw Error('Junction step must be coprime to deck size');
+}
+export function route(seed,{challenge=false}={}){
+ const signature=[VERSION,seed,ROADS,INFO];
+ if(challenge)signature.push('junction-deck-1');
+ const cache=new Map(), fingerprint=hash(JSON.stringify(signature)).toString(16);
  const shapeCache=new Map();
  function base(i){
   if(!shapeCache.has(i)){shapeCache.set(i,original(seed,i));if(shapeCache.size>20)shapeCache.delete(shapeCache.keys().next().value);}
@@ -43,11 +64,12 @@ export function route(seed){
   if(!cache.has(i)){
    const d={...base(i),gap:10+random(seed,i,'air-gap')*.65,takeoff:94,kind:'flight',returnAt:51,dockAt:69,turns:{},links:[]};
    const shift=(i===0?0:Math.floor(random(seed,i,'window')*3));
-   // Every marked group has one directed bridge per neighboring pair. Opposite
-   // direction for that pair at the next group. Third group crosses the chunk seam.
+   // Legacy routes stay byte-for-byte compatible in room and casual play.
+   // Scored routes vary which direction is available at each marked window.
+   const pattern=challenge&&i>0?challengePattern(seed,i):null;
    for(const [g,lo,length] of [[0,8,31],[1,46,31],[2,132,33]]){
     for(let pair=0;pair<4;pair++){
-     const flip=(g+pair+i)%2===1;
+     const flip=pattern?Boolean(pattern[pair]&(1<<g)):(g+pair+i)%2===1;
      let from=ROADS[pair+(flip?1:0)],to=ROADS[pair+(flip?0:1)];
      // Open with a readable jump from Mainline to High Bank, then a switch back.
      if(pair===2&&i===0){from=g===1?'bank':'main';to=g===1?'main':'bank';}

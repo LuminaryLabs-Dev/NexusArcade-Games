@@ -1,0 +1,14 @@
+{
+  "comparison": "matched-input",
+  "renderer": "ANGLE (Mesa, Vulkan 1.4.305 (llvmpipe (LLVM 19.1.7 256 bits) (0x00000000)), llvmpipe)",
+  "target": "x:1:1:2",
+  "direction": "right",
+  "beforeInputWindowMetres": 7.760309910380812,
+  "transferIdentical": true,
+  "frames": 27,
+  "velocityAtCapture": 15.19999999999998,
+  "completed": true,
+  "gatesPassed": true,
+  "foregroundPixelsChanged": 13091,
+  "review": "Visible arrow and dark backing in the current driving lane; same committed transfer state."
+}

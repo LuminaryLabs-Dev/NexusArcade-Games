@@ -29,7 +29,7 @@ if(keyLight){keyLight.position.set(-9,26,11);keyLight.intensity=2.35;keyLight.ca
 if(fill){fill.intensity=2.15;fill.color.set('#dcdeff');fill.groundColor.set('#ad7194');}
 for(const [name,o] of assets){o.castShadow=false;if(['Neon crown','Crest light','Satellite cap','Landing marker','Launch lip marker'].includes(name)){o.material.emissive.copy(o.material.color);o.material.emissiveIntensity=.48;}}
 let courseRoot=new T.Group();view.effects.add(courseRoot);
-let mesh=buildDistrictView(courseRoot,graph,assets),network=null;
+let mesh=buildDistrictView(courseRoot,graph,assets,{showExitStencils:scoreMode&&!(qa&&opts.get('exits')==='baseline')}),network=null;
 const remoteObjects=new Map();
 const Input={kind:'resource',name:'loose-change.tillrun.input'},Snap={kind:'resource',name:'loose-change.tillrun.commit'};
 let state=initial(),fault=false,score=initialScore();
