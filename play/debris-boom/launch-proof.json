@@ -1,0 +1,16 @@
+{
+  "coldLaunch": true,
+  "actualKeyboardFullWin": true,
+  "emulatedTouchFullWin": true,
+  "wrongAngleWrongBank": true,
+  "flatAngleHitsButMisses": true,
+  "resetClearsRun": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "sortedPerWin": 6,
+  "hitsPerWin": 6,
+  "renderBackend": "Canvas 2D",
+  "browserExecutable": "Chromium",
+  "browserVersion": "158.0.8127.0",
+  "productionClock": "virtualized browser RAF"
+}
