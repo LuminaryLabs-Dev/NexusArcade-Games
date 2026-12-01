@@ -1,0 +1,13 @@
+{
+  "coldLaunch": true,
+  "keyboard": true,
+  "onSceneTouch": true,
+  "touchButtons": true,
+  "winDesktopAndTouch": true,
+  "waitFreezesOutsideTrain": true,
+  "previewMatchesCollision": true,
+  "springCutoffAt13": true,
+  "terminalInputLocked": true,
+  "cleanRestart": true,
+  "mobileNoOverflow": true
+}

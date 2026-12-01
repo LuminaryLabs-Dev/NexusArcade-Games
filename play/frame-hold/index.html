@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frame Hold | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark;--ivory:#f8e9c9;--dim:#d2c5ad;--line:#766852;--brass:#e8b66e}
+*{box-sizing:border-box}body{margin:0;background:#201b18;color:var(--ivory);font:16px/1.46 system-ui}
+main{margin:0 auto;max-width:740px;padding:1.2rem clamp(.85rem,4vw,2rem)}
+header{display:flex;justify-content:space-between;align-items:center;font:700 .72rem/1.4 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#dec298}
+header a{color:#b3e0db}h1{margin:.45rem 0;font:500 clamp(2.65rem,8vw,4rem)/1 Georgia,serif;letter-spacing:-.045em}
+p{margin:.6rem 0;color:var(--dim)}svg{display:block;width:100%;height:auto;margin:.9rem auto;border-radius:14px;user-select:none}
+svg [data-delta]{cursor:pointer;touch-action:manipulation}svg [data-delta]:hover .keyline{stroke:#fff0be;stroke-width:2.5}svg [aria-disabled="true"]{cursor:default}
+#status{font-weight:650;min-height:2.9em;margin:.65rem 0 .4rem;color:var(--ivory)}
+#status[data-state=won]{color:#c5ead0}#status[data-state=collision],#status[data-state=unwound]{color:#ffc3ad}
+.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}
+button{padding:.55rem .2rem;min-height:44px;font:650 .87rem/1.2 system-ui;background:#3b3228;color:var(--ivory);border:1px solid var(--line);border-radius:.45rem;cursor:pointer;touch-action:manipulation}
+button:disabled{opacity:.42;cursor:default}button:hover:not(:disabled){background:#5b4835}
+button:focus-visible,a:focus-visible{outline:3px solid #bdede2;outline-offset:3px}#step{background:var(--brass);color:#21180f;border-color:var(--brass)}
+footer{display:flex;align-items:center;gap:.7rem;margin:.55rem 0}#retry{padding:.55rem .75rem}#hint{font-size:.8rem}
+.piece,.ghost{pointer-events:none}
+</style></head>
+<body><main>
+<header><span>Clockwork bench / 012</span><a href="../">Nexus Arcade</a></header>
+<h1>Frame Hold</h1>
+<p>Only pieces inside the brass frame move on a beat. Get both to their docks without meeting at the crossing.</p>
+<svg id="board" viewBox="0 0 600 374" role="group" aria-label="Clockwork rail game">
+<defs>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#6b4b36"/><stop offset="1" stop-color="#33251d"/></linearGradient>
+ <linearGradient id="bed" x2="0" y2="1"><stop stop-color="#263735"/><stop offset="1" stop-color="#1a2927"/></linearGradient>
+ <linearGradient id="brass" x2=".25" y2="1"><stop stop-color="#ffd386"/><stop offset=".48" stop-color="#c68c47"/><stop offset="1" stop-color="#825131"/></linearGradient>
+ <pattern id="grain" width="137" height="13" patternUnits="userSpaceOnUse"><path d="M0 3 Q45 -3 87 5T137 6M8 11h57m26 0h26" fill="none" stroke="#d79568" opacity=".21" stroke-width=".75"/></pattern>
+ <pattern id="mesh" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M0 13 L13 0M6 0h.5" stroke="#b9d6c0" opacity=".085"/></pattern>
+</defs>
+<rect x="2" y="2" width="596" height="370" rx="17" fill="url(#wood)" stroke="#a67550" stroke-width="2"/>
+<rect x="4" y="4" width="592" height="366" rx="16" fill="url(#grain)"/>
+<rect x="28" y="53" width="544" height="245" rx="12" fill="#867057" stroke="#1e1612" stroke-width="3"/>
+<rect x="36" y="62" width="528" height="225" rx="8" fill="url(#bed)" stroke="#97826a" stroke-width="1"/>
+<rect x="36" y="62" width="528" height="225" rx="8" fill="url(#mesh)"/>
+<g fill="#ac895d" stroke="#2e241a"><circle cx="18" cy="18" r="4"/><circle cx="582" cy="18" r="4"/><circle cx="18" cy="356" r="4"/><circle cx="582" cy="356" r="4"/></g>
+<text x="30" y="34" fill="#f8e6bd" font-family="monospace" font-size="12" letter-spacing="2">CLOCKWORK TRANSFER</text>
+<text id="counter" x="568" y="34" text-anchor="end" fill="#f8e6bd" font-family="monospace" font-size="12" letter-spacing="1"></text>
+<g id="ticks" aria-hidden="true"/>
+<g id="track" aria-hidden="true"/>
+<g id="frame" pointer-events="none">
+ <rect id="frameLight" y="67" height="213" rx="6" fill="#f4c86b" opacity=".1"/>
+ <rect id="frameOutline" y="67" height="213" rx="6" stroke="url(#brass)" stroke-width="4" fill="none"/>
+</g>
+<g id="predictions" aria-hidden="true"/>
+<g id="pieces" aria-hidden="true"/>
+<g id="spring" aria-hidden="true"/>
+<g font-family="monospace" font-size="13" text-anchor="middle" fill="#fae6b9">
+ <g data-delta="-1"><rect class="keyline" x="61" y="310" width="120" height="43" rx="6" fill="#403025" stroke="#a77e50"/><text x="121" y="337" pointer-events="none">◀ SLIDE</text></g>
+ <g data-delta="0"><rect class="keyline" x="240" y="310" width="120" height="43" rx="6" fill="#403025" stroke="#a77e50"/><text x="300" y="337" pointer-events="none">ONE BEAT</text></g>
+ <g data-delta="1"><rect class="keyline" x="419" y="310" width="120" height="43" rx="6" fill="#403025" stroke="#a77e50"/><text x="479" y="337" pointer-events="none">SLIDE ▶</text></g>
+</g>
+</svg>
+<div id="status" aria-live="polite" role="status"></div>
+<div class="controls" aria-label="Frame controls">
+ <button id="left" data-delta="-1">← Slide left</button>
+ <button id="step" data-delta="0">Advance a beat</button>
+ <button id="right" data-delta="1">Slide right →</button>
+</div>
+<footer><button id="retry">Restart</button><span id="hint">Arrows slide and advance a beat. Space advances without sliding. R restarts.</span></footer>
+</main><script type="module" src="./game.mjs"></script></body></html>
