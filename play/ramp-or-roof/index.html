@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ramp or Roof | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#1e272b;color:#faf0d9;font:1rem system-ui}main{max-width:760px;margin:auto;padding:16px}h1{font:clamp(2rem,8vw,4rem) Georgia;margin:.1em 0}small{color:#f5c584;letter-spacing:.14em}p{color:#e1dfcd;margin:.55em 0}svg{display:block;width:100%;height:auto;border-radius:9px;border:1px solid #8aaba7;background:#7c9b9b}.bar{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}button{font:inherit;font-weight:700;min-height:44px;padding:5px 10px;border:1px solid #94ada8;border-radius:6px;background:#33484b;color:#fff2d4;cursor:pointer}button[aria-pressed=true],#next{background:#f3c482;color:#2c2827}button:focus-visible{outline:3px solid #ffe29c}button:disabled{opacity:.58}#forecast{display:flex;gap:4px;overflow:hidden;flex-wrap:wrap;padding:0;list-style:none;margin:8px 0}#forecast li{border:1px solid #859b9c;border-radius:4px;padding:3px 5px;font-size:.82rem}#forecast .now{outline:2px solid #efcb86}#preview{min-height:2.9em;font-size:.9rem}#status{font-weight:750;color:#fff1ca}a{color:#ffd291}
+</style><main><small>NEXUS ARCADE · WORKSHOP WEATHER</small><h1>Ramp or Roof</h1>
+<p>Get both carts into the upper shed. Lower the hinge to climb or raise it to keep a cart dry. Rain hits after each action, so check the next beat before you move.</p>
+<svg id="scene" viewBox="0 0 600 276" role="img" aria-label="Workshop cutaway with a covered dock, convertible hinged panel, exposed deck and covered shed">
+<rect width="600" height="276" fill="#7c9b9b"/><path d="M0 160L92 89 153 149 229 91 322 137 396 87 486 147 570 92 600 117V276H0Z" fill="#698780"/>
+<path d="M0 238H250V166H600V276H0Z" fill="#997257" stroke="#5c4438" stroke-width="4"/>
+<path d="M20 239V185H125V239M443 166V113H561V166" fill="#415452" stroke="#273e3b" stroke-width="5"/>
+<path d="M13 185L70 156 132 185ZM435 113L501 82 568 113Z" fill="#9d533e" stroke="#5d4238" stroke-width="3"/>
+<path d="M3 250H590M252 181H590" stroke="#c59b70" stroke-width="2"/>
+<path id="panel" fill="none" stroke="#f0c17d" stroke-width="12" stroke-linecap="round"/>
+<circle cx="252" cy="166" r="7" fill="#203b3c" stroke="#e5d6ab" stroke-width="2"/>
+<g id="rain" fill="none" stroke="#dbeef5" stroke-opacity=".82" stroke-width="2"><path d="M150 90l-10 24m39-3-11 27m33-49-13 25m107-17-13 28m37-12-10 25m62-55-12 26m33 0-10 25m35-46-12 26m186-13-10 26"/></g>
+<g id="carts"></g>
+<g fill="#fff0cb" font-size="15" font-weight="bold" font-family="system-ui" text-anchor="middle"><text x="72" y="263">Dock</text><text x="193" y="263">Hinge</text><text x="344" y="193">Deck</text><text x="504" y="193">Shed</text></g>
+</svg>
+<p id="status" role="status"></p><ul id="forecast" aria-label="Next six weather beats"></ul>
+<div class="bar"><button id="cart0" aria-pressed="true">Cart 1</button><button id="cart1" aria-pressed="false">Cart 2</button></div>
+<div class="bar"><button id="roll">Roll</button><button id="flip">Flip panel</button><button id="wait">Wait</button><button id="next" hidden>Next yard</button><button id="restart">Restart</button></div>
+<p id="preview"></p>
+<p>1/2 selects, Space rolls, F flips, W waits, Enter advances, R restarts. <a href="../">Arcade</a></p>
+</main><script type="module" src="./game.mjs"></script></html>

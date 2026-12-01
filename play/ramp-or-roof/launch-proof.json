@@ -1,0 +1,13 @@
+{
+  "coldLaunch": true,
+  "keyboardBothYards": true,
+  "touchBothYards": true,
+  "previewMatchesWetOutcome": true,
+  "wetLoss": true,
+  "deadlineLoss": true,
+  "blockedNoBeat": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "Chromium 158.0.8127.0"
+}
