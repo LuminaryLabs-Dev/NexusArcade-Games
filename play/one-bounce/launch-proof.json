@@ -1,0 +1,18 @@
+{
+  "coldLaunch": true,
+  "noInputNoStart": true,
+  "keyboardThreeCatches": true,
+  "touchThreeCatches": true,
+  "earlyMiss": true,
+  "lateMiss": true,
+  "underfilledMiss": true,
+  "duplicateIgnored": true,
+  "throwChoiceChangesTiming": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "lowFirstCatchTick": 57,
+  "highFirstCatchTick": 88,
+  "browser": "Chromium 158.0.8127.0",
+  "clock": "virtualized production browser RAF"
+}

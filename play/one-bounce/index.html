@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Bounce | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#221917;color:#fff0d4;font:1rem system-ui}main{max-width:720px;margin:auto;padding:16px}h1{font:clamp(2rem,7vw,4rem) Georgia;margin:.1em 0}small{color:#f7ad86;letter-spacing:.15em}p{color:#e6c9af;margin:.55em 0}svg{display:block;width:100%;height:auto;background:#38231d;border-radius:8px}button{min-height:46px;font:inherit;font-weight:700;cursor:pointer;color:#fff1d4;background:#4b3027;border:1px solid #a87556;border-radius:8px;padding:6px 12px;touch-action:manipulation}button[aria-pressed=true],#toss{background:#f3ab76;color:#321b16}button:focus-visible{outline:3px solid #fbdb78}button:disabled{opacity:.6}.bar{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.board{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:12px;margin:10px 0;background:repeating-linear-gradient(172deg,#513025 0px,#704737 39px,#4d3027 42px,#694635 59px);border-radius:10px}.jack{min-height:64px;background:#4a2c23bb;color:#fbe5c3}.jack b{font:1.65rem Georgia;margin-right:5px}.jack[data-picked=true]{opacity:.62}.jack[data-picked=true] b{color:#aadead}.ball{fill:#f1a548;stroke:#371d16;stroke-width:2}#status{color:#fff0d4;min-height:1.5em;font-weight:660}#cue{font-weight:700}a{color:#ffc58e}
+</style><main><small>NEXUS ARCADE · TABLETOP</small><h1>One Bounce</h1>
+<p>Pick up 2, then 4, then all 6 jacks. After the ball bounces once, catch it while it’s dropping through the striped band. A high toss gives you longer to scoop but less time to catch.</p>
+<svg id="scene" viewBox="0 0 560 150" role="img" aria-label="Side view of the toss and catch band">
+<defs><pattern id="stripes" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#684134"/><rect width="3" height="8" fill="#a07553"/></pattern></defs>
+<path d="M20 126H540" stroke="#d5a37e" stroke-width="4"/><path d="M80 16V125M96 16V125" stroke="#a67158" stroke-width="1"/>
+<rect id="band" x="100" width="360" fill="url(#stripes)" stroke="#dfbd8a"/>
+<circle class="ball" id="ball" cx="320" r="9"/>
+<text id="cue" x="20" y="23" fill="#ffda9e" font-family="system-ui" font-weight="bold" font-size="15"></text>
+</svg>
+<p id="status" role="status"></p>
+<div id="board" class="board" aria-label="Six jacks"></div>
+<div class="bar"><button id="low" aria-pressed="true">Low toss</button><button id="high" aria-pressed="false">High toss</button><button id="toss">Toss</button><button id="restart">Restart</button></div>
+<p id="count"></p>
+<p>Tap the jacks or use 1–6. Space tosses or catches; R restarts. <a href="../">Arcade</a></p>
+</main><script type="module" src="./game.mjs"></script></html>
