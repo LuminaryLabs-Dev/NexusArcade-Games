@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Map on a Kite | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#142727;color:#f5ecce;font:1rem system-ui}main{max-width:1000px;margin:auto;padding:16px}h1{font:clamp(2rem,7vw,4rem) Georgia;margin:.12em 0}p{margin:.6em 0;color:#d8e0c0}small{letter-spacing:.14em;color:#ffcb81}svg{display:block;background:#c6d1ae;border:1px solid #6e9380;border-radius:12px;width:100%;height:auto}button{font:inherit;color:inherit;background:#294541;border:1px solid #749386;border-radius:7px;min-height:48px;padding:7px 12px;touch-action:none;user-select:none;cursor:pointer;font-weight:650}button.held{background:#d0dc9f;color:#182928}button:focus-visible{outline:3px solid #fadc83}a{color:#ffcd87}.controls{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.pair{display:flex;gap:4px}.rings{stroke:#794827;stroke-width:4;fill:#fff3bd;fill-opacity:.36}.rings.done{stroke:#195a49;fill:#d1f999;fill-opacity:.91}.hero{stroke:#192d28;stroke-width:2}#status{font-weight:650;color:#fff2cd}#readout{font-variant-numeric:tabular-nums}
+</style>
+<main><small>NEXUS ARCADE · COURTYARD SURVEY</small><h1>Map on a Kite</h1>
+<p>Run the courtyard and adjust the line. Fly the kite through all three numbered rings, then reel it down to the striped landing cloth. Keep it above the roof.</p>
+<svg id="scene" viewBox="0 0 860 260" role="img" aria-label="Kite flying over a courtyard with three survey rings, a tiled roof and a landing cloth">
+<defs><linearGradient id="sky" x2="0" y2="100%"><stop stop-color="#a5c2b3"/><stop offset="1" stop-color="#f3ddb1"/></linearGradient><pattern id="cloth" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="12" height="12" fill="#efd684"/><rect width="5" height="12" fill="#ac4e34"/></pattern></defs>
+<rect width="860" height="260" fill="url(#sky)"/>
+<path d="M0 151L102 87 192 148 285 92 379 145 462 95 565 150 659 83 760 148 860 101V230H0Z" fill="#92aa8e"/>
+<path d="M0 176Q80 151 132 174T277 174T431 167T550 177T706 172T860 169V230H0Z" fill="#509285"/>
+<path d="M0 222H860V260H0Z" fill="#d3aa75"/><path d="M0 231H860M0 248H860M50 232V248M230 232V248M430 232V248M615 232V248M799 232V248" stroke="#9b7658" stroke-width="3"/>
+<path d="M395 193H488V229H395Z" fill="#744e3c"/><path d="M385 168H498V193H385Z" fill="#ab573d" stroke="#6a4437" stroke-width="3"/><path d="M404 169H476M387 184H496M420 170L413 192M447 170V192M467 170L474 192" fill="none" stroke="#ffd095" opacity=".57" stroke-width="2"/>
+<g id="targets"></g>
+<g id="breeze" fill="none" stroke="#f9edce" stroke-width="3" stroke-linecap="round"><path d="M18 48q27-12 61 0t65-1M43 61q26-12 60-1t44 0"/></g>
+<line id="line" stroke="#443d32" stroke-width="2"/>
+<g id="runner"><path d="M-1 2l-6 13m8-13 6 13M-5 0l11-1" stroke="#26322c" stroke-width="5" stroke-linecap="round"/><path d="M-5-6 2-9 7 3-4 6Z" fill="#33716a" class="hero"/><circle cx="1" cy="-13" r="5" fill="#d9956e" class="hero"/></g>
+<g id="kite"><path d="M0 8l11 8-3 7 12 6" stroke="#483727" stroke-width="2" fill="none"/><path d="M0-13 13-1 0 13-13-1Z" fill="#ea8b43" class="hero"/><path d="M0-12V12L-12-1 0-12" fill="#fff0ab"/><path d="M0-12V12M-12-1H12" stroke="#744539" fill="none" stroke-width="1.5"/></g>
+</svg>
+<p id="status" role="status"></p><p id="readout"></p>
+<div class="controls"><div class="pair"><button data-action="left" aria-label="Run left">← Run</button><button data-action="right" aria-label="Run right">Run →</button></div>
+<div class="pair"><button data-action="out">↑ Line out</button><button data-action="in">↓ Reel in</button></div><button id="restart">Restart</button></div>
+<p>Hold a run button and a line button together to steer in flight. Keyboard: arrows or WASD, R to restart. <a href="../">Arcade</a></p>
+</main><script type="module" src="./game.mjs"></script></html>
