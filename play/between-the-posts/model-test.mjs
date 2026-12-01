@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {yards,hit,fresh,sight,select,roll,project} from './model.mjs';
+const routes=yards.map((_,i)=>Array.from({length:5},(_,j)=>hit(i,j).kind));
+assert.deepEqual(routes.map(r=>r.filter(k=>k==='clear').length),[1,1,1]);
+assert(routes.every(r=>r.includes('vine')&&r.includes('post')));
+const f=fresh();assert.deepEqual(roll(f),{...roll(sight(f,1)),eye:0});
+assert(Math.abs(project(0,100,1)-project(0,100,0))>Math.abs(project(0,180,1)-project(0,180,0)));
+const win=routes.reduce((s,r)=>roll(select(s,r.indexOf('clear'))),f);
+assert.equal(win.phase,'won');assert.equal(win.marbles,2);
+let l=select(f,0);for(let i=0;i<5;i++)l=roll(l);
+assert.equal(l.phase,'lost');assert.equal(roll(l),l);
+console.log({routes, checks:'unique routes, parallax, first contact, three clears and five-roll terminal cap'});

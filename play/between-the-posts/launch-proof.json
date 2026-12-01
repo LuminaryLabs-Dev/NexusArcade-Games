@@ -1,0 +1,15 @@
+{
+  "coldLaunch": true,
+  "keyboardThreeGardens": true,
+  "touchThreeGardens": true,
+  "twoViewParallax": true,
+  "nearVineStops": true,
+  "rearPostStops": true,
+  "rollAnimation": true,
+  "fiveMarbleCap": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "Chromium 158.0.8127.0",
+  "clock": "virtualized production browser RAF"
+}

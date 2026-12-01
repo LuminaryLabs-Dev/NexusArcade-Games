@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Between the Posts | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#142821;color:#f5ecce;font:1rem system-ui}main{max-width:800px;margin:auto;padding:16px}small{color:#e0bf8d;letter-spacing:.14em}h1{font:clamp(2rem,7vw,3.8rem) Georgia;margin:.12em 0}p{color:#dce1c6;margin:.6em 0}svg{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #809b82;background:#e0ddad}.bar{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}button{font:inherit;font-weight:700;min-height:44px;min-width:44px;padding:5px 10px;background:#2e473b;color:#fff0d0;border:1px solid #849d7c;border-radius:6px;cursor:pointer}button[aria-pressed=true]{background:#d0d99e;color:#263721}button:focus-visible{outline:3px solid #fce8a4}button:disabled{opacity:.56}#roll{background:#f2c783;color:#312920}#status{min-height:1.5em;font-weight:700}a{color:#f2c783}
+</style>
+<main><small>NEXUS ARCADE · GARDEN SURVEY</small><h1>Between the Posts</h1>
+<p>Look from both stones. Pick a groove whose dashed route misses the near vines and the rear posts. Roll one marble through each of three gardens. You have five marbles.</p>
+<svg id="scene" viewBox="0 0 620 320" role="img" aria-label="View from a sighting stone, with a near row of vines and a rear row of posts">
+<defs><linearGradient id="lawn" x2="0" y2="100%"><stop stop-color="#b8b47a"/><stop offset="1" stop-color="#668258"/></linearGradient></defs>
+<rect width="620" height="320" fill="#d6dbb8"/>
+<path d="M0 111l80-22 65 14 84-21 84 25 92-18 91 18 63-20 61 17v45H0Z" fill="#93a67f"/>
+<path d="M0 135h620v185H0Z" fill="url(#lawn)"/>
+<g id="geometry"></g><g id="marble"><circle r="7" fill="#fff0ae" stroke="#492b1d" stroke-width="2"/><circle cx="-2" cy="-2" r="2" fill="white"/></g>
+</svg>
+<p id="status" role="status"></p>
+<div class="bar" aria-label="Sighting stones"><button id="leftview" aria-pressed="true">Left stone</button><button id="rightview" aria-pressed="false">Right stone</button></div>
+<div class="bar" id="grooves" aria-label="Launcher grooves"></div>
+<div class="bar"><button id="roll">Roll marble</button><button id="restart">Restart</button></div>
+<p id="count"></p>
+<p>Q/E change views, arrows or 1–5 pick a groove, Space rolls, R restarts. <a href="../">Arcade</a></p>
+</main><script type="module" src="./game.mjs"></script></html>
