@@ -1,0 +1,21 @@
+{
+  "coldLaunch": true,
+  "mouseDrag": true,
+  "touchDrag": true,
+  "touchButtons": true,
+  "keyboard": true,
+  "falseFitsRejected": [
+    {
+      "matched": 2,
+      "total": 3
+    },
+    {
+      "matched": 2,
+      "total": 4
+    }
+  ],
+  "twoLeavesLocked": true,
+  "mapRevealed": true,
+  "restartClean": true,
+  "mobileNoOverflow": true
+}
