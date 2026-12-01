@@ -8,7 +8,8 @@ import {position,buildDistrictView} from './course-view.mjs';
 import {installTrackHorizon,HORIZON_ID} from './track-horizon.mjs';
 import {gameRoom} from './room-client.mjs';
 const opts=new URLSearchParams(location.search), qa=opts.get('capture')==='1';
-let seed=opts.get('seed')||crypto.randomUUID(), graph=route(seed);
+const online=opts.get('room')==='1',scoreMode=!online&&opts.get('score')==='1';
+let seed=opts.get('seed')||crypto.randomUUID(), graph=route(seed,{challenge:scoreMode});
 const root=document.querySelector('#play'),surface=document.querySelector('#surface'),data=await (await fetch('prefabs.json')).json();
 if(data.engine.ref!==ENGINE_PIN)throw Error('Engine pin mismatch');
 const h=mountGame(surface,data,undefined,{autoStep:false});h.game.pause();const {view}=h,engine=h.game.engine;
@@ -29,10 +30,9 @@ if(fill){fill.intensity=2.15;fill.color.set('#dcdeff');fill.groundColor.set('#ad
 for(const [name,o] of assets){o.castShadow=false;if(['Neon crown','Crest light','Satellite cap','Landing marker','Launch lip marker'].includes(name)){o.material.emissive.copy(o.material.color);o.material.emissiveIntensity=.48;}}
 let courseRoot=new T.Group();view.effects.add(courseRoot);
 let mesh=buildDistrictView(courseRoot,graph,assets),network=null;
-const remoteObjects=new Map(),online=opts.get('room')==='1';
+const remoteObjects=new Map();
 const Input={kind:'resource',name:'loose-change.tillrun.input'},Snap={kind:'resource',name:'loose-change.tillrun.commit'};
 let state=initial(),fault=false,score=initialScore();
-const scoreMode=!online&&opts.get('score')==='1';
 const result=document.createElement('output'); result.hidden=true; result.id='score-result'; result.setAttribute('aria-live','polite');result.setAttribute('aria-label','Score attack result');
 root.append(result);
 if(scoreMode)document.title='Loose Change • Five-Minute Score Attack';

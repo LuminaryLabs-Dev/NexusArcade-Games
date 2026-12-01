@@ -38,3 +38,15 @@ GitHub Pages serves the static solo preview at `/NexusArcade-Games/play/loose-ch
 
 ## Arcade 1,000: Game 1, Pass 1 of 50
 Use `?score=1` in the standalone local solo game. Each new 25 m of forward progress earns 100 points once, and the score locks at exactly five active minutes. The ride continues. A re-run starts a fresh score. This is a candidate-only integration: the existing Pages preview and multiplayer are unchanged. Run `mkdir -p review && node score-test.mjs` for the scoring boundary tests. Next: test a seeded, no-repeat challenge order.
+
+## Arcade 1,000: Game 1, Pass 2 of 50
+The local solo score-attack mode (`?score=1`) keeps the taught opening,
+then draws seeded combinations of junction directions. Eight comparison
+seeds each gave 47 distinct road/window decision signatures across the
+maximum reachable five-minute range, versus two in the previous build.
+The road stays fixed if you arrive at a different time, and Mainline
+still works without boost. This is not a claim of infinitely unique
+tracks; casual, room, and published Pages play do not change.
+Run `node junction-test.mjs`, then `node roads-test.mjs --challenge`
+to verify the junction deck and road regressions. Next: improve how
+real exits are signaled in the scene.

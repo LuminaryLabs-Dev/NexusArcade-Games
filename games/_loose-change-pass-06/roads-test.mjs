@@ -3,7 +3,8 @@ import {writeFileSync} from 'node:fs';
 import {L,route,ROADS,section} from './stage/world.mjs';
 import {initial,step} from './stage/drive.mjs';
 import {pilot} from './stage/pilot.mjs';
-const rows=[],max={step:.0,angle:.0},r=route('06-review');
+const challenge=process.argv.includes('--challenge');
+const rows=[],max={step:.0,angle:.0},r=route('06-review',{challenge});
 function normalize(v){const d=Math.hypot(...v);return v.map(x=>x/d);}
 function delta(a,b){return a.map((x,i)=>x-b[i]);}
 function sampleAngle(point,s,h){const p=point(s),a=normalize(delta(p,point(s-h))),b=normalize(delta(point(s+h),p));return Math.acos(Math.max(-1,Math.min(1,a.reduce((q,v,i)=>q+v*b[i],0))))*180/Math.PI;}
@@ -13,7 +14,7 @@ assert(sampleAngle(s=>syntheticAt(s,0,true),0,.001)<.01);
 assert(sampleAngle(s=>syntheticAt(s,2,false),0,.001)<.01);
 const actual=[];
 for(const seed of ['06-review','saffron','plaza','dive','cinder','north','tailwind','fountain']){
- const g=route(seed),other=route(seed);
+ const g=route(seed,{challenge}),other=route(seed,{challenge});
  assert.equal(other.fingerprint,g.fingerprint);
  assert.equal(JSON.stringify(g.chunk(0)),JSON.stringify(other.chunk(0)));
  const all=new Set();
@@ -67,5 +68,5 @@ assert(ROADS.every(k=>supported.has(k)),JSON.stringify([...supported]));
 assert(trial('off-window',s=>({...pilot(r,s,'B'),route:s.s>82&&s.s<89?1:0})).events.every(e=>e.kind!=='transfer'));
 const slow=trial('slow-flight',s=>({...pilot(r,s,'A'),boost:false,brake:s.branch==='aircut'&&s.s>79}));
 assert(slow.events.some(e=>e.kind==='fall'));
-writeFileSync('review/roads-proof.json', JSON.stringify({rows,max,syntheticNegativeControl:true,realCrossSeamSamples:actual,trials,slow},null,2));
+writeFileSync('review/roads-proof'+(challenge?'-challenge':'')+'.json', JSON.stringify({rows,max,syntheticNegativeControl:true,realCrossSeamSamples:actual,trials,slow},null,2));
 console.log({rows,max,sectionSamples:actual.length,roads:[...supported],trials:trials.map(t=>[t.name,t.s.s,t.events.map(e=>e.kind+':'+(e.road??e.to??''))])});

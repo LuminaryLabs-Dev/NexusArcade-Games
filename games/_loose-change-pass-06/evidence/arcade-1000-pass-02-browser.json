@@ -1,0 +1,20 @@
+{
+  "completed": true,
+  "gatesPassed": true,
+  "comparison": "matched-input",
+  "legacySignatures": 2,
+  "scoredSignatures": 47,
+  "keyboardLinks": [
+    "x:0:0:2",
+    "x:0:1:2",
+    "x:1:0:2"
+  ],
+  "renderer": "ANGLE (Mesa, Vulkan 1.4.305 (llvmpipe (LLVM 19.1.7 256 bits) (0x00000000)), llvmpipe)",
+  "rollbackVerified": true,
+  "scoreLock": {
+    "tick": 18001,
+    "seconds": 300,
+    "points": 16700
+  },
+  "continuedDistance": 4243.818397271117
+}

@@ -1,0 +1,65 @@
+{
+  "completed": true,
+  "gatesPassed": true,
+  "seeds": [
+    {
+      "seed": "06-review",
+      "firstScoredRange": 47,
+      "unique": 47,
+      "legacyUnique": 2
+    },
+    {
+      "seed": "saffron",
+      "firstScoredRange": 47,
+      "unique": 47,
+      "legacyUnique": 2
+    },
+    {
+      "seed": "plaza",
+      "firstScoredRange": 47,
+      "unique": 47,
+      "legacyUnique": 2
+    },
+    {
+      "seed": "dive",
+      "firstScoredRange": 47,
+      "unique": 47,
+      "legacyUnique": 2
+    },
+    {
+      "seed": "cinder",
+      "firstScoredRange": 47,
+      "unique": 47,
+      "legacyUnique": 2
+    },
+    {
+      "seed": "north",
+      "firstScoredRange": 47,
+      "unique": 47,
+      "legacyUnique": 2
+    },
+    {
+      "seed": "tailwind",
+      "firstScoredRange": 47,
+      "unique": 47,
+      "legacyUnique": 2
+    },
+    {
+      "seed": "fountain",
+      "firstScoredRange": 47,
+      "unique": 47,
+      "legacyUnique": 2
+    }
+  ],
+  "firstJoinSeconds": [
+    11.483333333333333,
+    25.566666666666666
+  ],
+  "sameAtMatchedLocation": true,
+  "mainlineNoBoostDistances": [
+    4183.606876322494,
+    1841.5345739903878
+  ],
+  "switchingTransfers": 40,
+  "reverseAndAfterEviction": true
+}
