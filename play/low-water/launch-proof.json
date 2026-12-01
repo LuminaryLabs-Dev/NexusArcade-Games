@@ -1,0 +1,20 @@
+{
+  "played": true,
+  "wasm": true,
+  "sampledColors": 128,
+  "first": [
+    "Valve 2 / 4",
+    "Valve 2 / 4",
+    "Valve 2 / 4"
+  ],
+  "moved": [
+    "Valve 3 / 4",
+    "Valve 2 / 4",
+    "Valve 2 / 4"
+  ],
+  "hydraulicsChanged": true,
+  "boost": true,
+  "result": "Service target missed",
+  "restart": true,
+  "clock": "Browser fast-forward using the normal clock and results path"
+}
