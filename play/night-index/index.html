@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Night Index | Switch 04</title>
+<style>
+*,*::before,*::after{box-sizing:border-box}body{margin:0;background:#0c151f;color:#f6ead0;font:16px system-ui,sans-serif}main{max-width:1050px;padding:1rem;margin:auto}.line{display:flex;align-items:center;gap:1rem}h1{font-size:clamp(1.7rem,5vw,3rem);margin:.1rem 0}.eyebrow{font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:#8bcdc0}.scene{overflow:hidden;border-radius:1.2rem;border:1px solid #315361;position:relative}canvas{display:block;width:100%;height:auto}.view{position:absolute;left:1rem;top:1rem;padding:.4rem .75rem;border-radius:1rem;background:#10232e;color:#f9e2a3;font-weight:bold}.buttons{display:flex;flex-wrap:wrap;gap:.45rem;margin:.75rem 0}button{cursor:pointer;background:#223e4d;color:#fcf1d9;border:1px solid #5d7c82;border-radius:.5rem;min-height:44px;padding:.6rem .8rem;font:inherit}button[aria-pressed=true],#start{background:#f4bc60;color:#1d2330}button:focus-visible{outline:3px solid #ffda8b;outline-offset:3px}button:disabled{opacity:.42}p{margin:.45rem 0}small{color:#a8c4c7}#score{margin-left:auto;color:#aad8ca}[hidden]{display:none!important}
+</style><main><div class="line"><div><p class="eyebrow">Night Index / Mechanical prototype</p><h1>Switch 04</h1></div><span id="score">0 routed · 0 cleared</span></div>
+<div class="scene"><canvas id="scene" width="640" height="360" aria-label="Physical conveyor with two paths, a powered gate and a red jam release"></canvas><span class="view" id="camera">Desk</span></div>
+<div class="buttons"><button id="start" disabled>Start / restart</button><button id="desk" aria-pressed="true">Desk · 1</button><button id="aisle" aria-pressed="false">Aisle · 2</button><button id="left">One-bar lane · A</button><button id="right">Two-bar lane · D</button><button id="release" hidden>Clear jam · F</button><button id="sound" aria-pressed="false">Sound off</button></div>
+<p id="feedback" role="status">Match the mark on the parcel to the lane. If it jams, switch to Aisle and clear it.</p><small id="graphics">Loading NexusGL</small></main>
+<script type="module">
+try{
+ const response=await fetch('./game.mjs.gz');if(!response.ok)throw Error('Game payload unavailable');
+ const bytes=new Uint8Array(await response.arrayBuffer());
+ const source=bytes[0]===31&&bytes[1]===139?await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).blob():new Blob([bytes]);
+ const url=URL.createObjectURL(new Blob([source],{type:'text/javascript'}));
+ try{await import(url);}finally{URL.revokeObjectURL(url);}
+}catch(error){
+ document.querySelector('#graphics').textContent='The game could not load. Reload to try again.';console.error(error);
+}
+</script></html>

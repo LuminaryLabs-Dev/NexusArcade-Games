@@ -1,0 +1,12 @@
+{
+  "played": true,
+  "graphics": "NexusGL / WASM",
+  "sampledColors": 550,
+  "keyboard": true,
+  "routed": 1,
+  "jammed": true,
+  "aisleCleared": 1,
+  "results": true,
+  "restart": true,
+  "clock": "Browser fast-forward through the normal game loop"
+}

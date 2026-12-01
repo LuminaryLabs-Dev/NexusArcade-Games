@@ -1,0 +1,3 @@
+# Night Index: Switch 04
+A playable browser prototype of the previously authored Desk/Aisle conveyor game. Desk (1): match the parcel mark to the One-bar (A) or Two-bar (D) lane. Aisle (2): use F to clear a jam. Start / restart begins a new shift. The five-minute shift cap is a wall-clock limit. This is not a completed Night Index campaign or Arcade Standard qualification.
+The package includes only browser game code, its game-specific mesh and the checksum-verified NexusGL browser runtime. NexusEngine is pinned to 491677d17082ef5567eb3368b629e4f5b2468bfd under the included MIT license. The mesh came from the existing Luminary Switch 04 Studio authoring pass, not a third-party asset. No Studio application source or native binaries are included.
