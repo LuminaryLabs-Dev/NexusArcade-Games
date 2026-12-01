@@ -1,0 +1,15 @@
+{
+  "coldLaunch": true,
+  "keyboardNestWithoutDamage": true,
+  "virtualizedBrowserRAF": true,
+  "sameProductionTick": true,
+  "lagUnits": 17.3,
+  "twoSeparatedHitsBreak": true,
+  "oneContactDidNotDoubleCount": true,
+  "retryClean": true,
+  "touchMoveAndDamp": true,
+  "mobileNoOverflow": true,
+  "browserExecutable": "chromium",
+  "browserVersion": "158.0.8127.0",
+  "renderBackend": "Canvas 2D"
+}

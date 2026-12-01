@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lodestone Lull | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark;--paper:#f7eacf;--dim:#c8d2cd;--gold:#ffbb7c}
+*{box-sizing:border-box}body{margin:0;background:#131e21;color:var(--paper);font:16px/1.45 system-ui}main{max-width:940px;margin:auto;padding:1rem clamp(.8rem,3vw,1.6rem) 2rem}
+header{display:flex;justify-content:space-between;align-items:center;font:700 .71rem/1.5 monospace;letter-spacing:.1em;text-transform:uppercase;color:#d5dee0}a{color:#a6e0cf}
+h1{font:500 clamp(2.4rem,8vw,4.3rem)/1 Georgia,serif;letter-spacing:-.055em;margin:.5rem 0}.intro{color:var(--dim);margin:.5rem 0 1rem}
+.screen{border:1px solid #5d7e80;border-radius:13px;overflow:hidden;background:#233e40}canvas{display:block;width:100%;height:clamp(215px,40vw,330px);touch-action:manipulation}
+.readout{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:.55rem 0 .1rem;min-height:42px}
+#status{font-weight:650}#status[data-state=won]{color:#aef1d3}#status[data-state=broken]{color:#ffbd9b}
+progress{width:clamp(60px,20vw,150px);height:6px;accent-color:#a2debd;flex-shrink:0}
+.controls{display:flex;flex-wrap:wrap;gap:.4rem;margin:.55rem 0}
+button{padding:.55rem .65rem;min-height:44px;min-width:46px;background:#2a4146;border:1px solid #627d82;color:var(--paper);border-radius:.5rem;font:650 .92rem system-ui;cursor:pointer;touch-action:none;user-select:none;-webkit-touch-callout:none}button[data-held]{background:#508474}#damp{color:#212624;background:#eac38a;border-color:#eac38a}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}#hint{color:var(--dim);font-size:.86rem;margin:.55rem 0}
+</style></head>
+<body><main>
+<header><span>Iron garden / 013</span><a href="../">Nexus Arcade</a></header>
+<h1>Lodestone Lull</h1>
+<p class="intro">Guide the magnet through the iron ruins. The egg swings behind you, so slow down before the tight gaps.</p>
+<div class="screen"><canvas id="scene" role="img" aria-label="Side-on view of a magnet towing a ceramic egg through iron gates"></canvas></div>
+<div class="readout"><span id="status" role="status" aria-live="polite">Egg intact. Bring it to the nest.</span><progress id="progress" aria-label="Distance to nest" value="0" max="1"></progress></div>
+<div class="controls" aria-label="Magnet controls">
+<button data-hold="left" aria-label="Hold to move left">←</button><button data-hold="up" aria-label="Hold to move up">↑</button><button data-hold="down" aria-label="Hold to move down">↓</button><button data-hold="right" aria-label="Hold to move right">→</button>
+<button id="damp" data-hold="damp">Damp</button><button id="retry">Restart</button>
+</div>
+<p id="hint">Arrows or WASD steer. Hold Space to steady the sling and slow down. R restarts.</p>
+</main><script type="module" src="./game.mjs"></script></body></html>
