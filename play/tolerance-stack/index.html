@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tolerance Stack | Nexus Arcade</title><style>
+:root{color-scheme:dark;--bg:#21211c;--paper:#f6ebcf;--muted:#d5c8aa;--accent:#ffcf7e;--rim:#7f735a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.4 system-ui}main{max-width:720px;margin:auto;padding:1rem clamp(.75rem,3vw,1.5rem) 2rem}header{display:flex;justify-content:space-between;text-transform:uppercase;letter-spacing:.08em;font:700 .74rem/1.5 monospace}a{color:#eed19b}h1{font:500 clamp(2.55rem,8vw,4.4rem)/1 Georgia,serif;letter-spacing:-.05em;margin:.45rem 0}.intro,#keys{color:var(--muted);margin:.5rem 0 .85rem}.work{border:1px solid var(--rim);border-radius:10px;background:#322e24;overflow:hidden}.bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.55rem .75rem;background:#443b2e;font:700 .8rem/1.4 monospace}.bar span:last-child{text-align:right}svg#bench{display:block;width:100%;height:auto;max-height:330px;background:#302e25}#gauge{padding:.5rem .75rem;margin:0;background:#393227;font:700 .84rem/1.45 monospace;color:#f0dfb8}
+#parts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.35rem;margin:.65rem 0}.actions{display:flex;flex-wrap:wrap;gap:.45rem;margin:.5rem 0}button{min-height:44px;border:1px solid var(--rim);border-radius:.37rem;padding:.42rem .55rem;background:#463d2e;color:var(--paper);font:700 .86rem/1.25 system-ui;cursor:pointer;touch-action:manipulation}button:focus-visible,a:focus-visible{outline:3px solid #ffd66e;outline-offset:2px}button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:-2px;background:#625038}button:disabled{opacity:.55;cursor:default}button[hidden]{display:none}#parts button{min-width:0;padding:.35rem .1rem}#parts button span{display:block}#parts button small{display:block;font:600 clamp(.61rem,2.5vw,.82rem)/1.4 monospace;color:var(--muted);white-space:nowrap}#parts svg{display:block;width:32px;height:18px;margin:0 auto .15rem}#seat,#next{background:#ecc17d;color:#211c17;border-color:#ecc17d}#status{font-weight:650;margin:.4rem 0;min-height:2.8em}#status[data-result=reject]{color:#ffb69a}#status[data-result=solved]{color:#d9e6a2}#keys{font-size:.8rem;margin:.65rem 0 0}
+</style></head><body><main>
+<header><span>Gauging bench / 016</span><a href="../">Nexus Arcade</a></header>
+<h1>Tolerance Stack</h1><p class="intro">Stack three shims. Flip a shim to reverse its offset, then seat it if it fits the guide. The last piece must hit both marks.</p>
+<section class="work" aria-label="Instrument cutaway">
+<div class="bar"><span id="job"></span><span id="goal"></span></div>
+<svg id="bench" role="img" aria-label="Cutaway stack and alignment guide" viewBox="0 0 450 220" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="plate" x2="0" y2="1"><stop stop-color="#eeba70"/><stop offset="1" stop-color="#8f613a"/></linearGradient>
+<pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0H12M0 0V12" stroke="#7b725e" stroke-width=".65" opacity=".35"/></pattern>
+</defs><rect width="450" height="220" fill="url(#grid)"/><g id="art"></g></svg>
+<p id="gauge"></p>
+</section>
+<div id="parts" role="group" aria-label="Available shims"></div>
+<div class="actions"><button id="turn">Flip</button><button id="seat">Seat</button><button id="undo">Undo</button><button id="restart">Restart</button><button id="next" hidden>Next job</button></div>
+<p id="status" role="status" aria-live="polite"></p>
+<p id="keys">1–5 select · F flips · Enter seats · Backspace undoes · R restarts</p>
+</main><script type="module" src="./game.mjs"></script></body></html>

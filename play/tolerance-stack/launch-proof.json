@@ -1,0 +1,13 @@
+{
+  "coldLaunch": true,
+  "desktopKeyboardSolvedBoth": true,
+  "emulatedTouchSolvedBoth": true,
+  "distinctOffsetAndHeightRejection": true,
+  "rejectionsNonMutating": true,
+  "previewMatchesSeated": true,
+  "undoAndRestart": true,
+  "width": 390,
+  "noHorizontalOverflow": true,
+  "renderBackend": "SVG and DOM",
+  "browser": "Chromium 158.0.8127.0"
+}
