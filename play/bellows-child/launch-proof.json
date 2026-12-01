@@ -1,0 +1,14 @@
+{
+  "coldLaunch": true,
+  "keyboardThreeArches": true,
+  "touchThreeArches": true,
+  "underfillOutOfAir": true,
+  "overfillTooWide": true,
+  "heldMidflightDoesNotRecharge": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "Chromium 158.0.8127.0",
+  "renderBackend": "SVG and DOM",
+  "clock": "virtualized production browser RAF"
+}
