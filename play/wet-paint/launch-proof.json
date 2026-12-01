@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "score": 40,
+  "event": "Tile painted \u00b7 +20 \u00b7 Bay 1 2/10.",
+  "pumped": false,
+  "fluidSeen": false,
+  "coverage": [
+    2,
+    0,
+    0
+  ],
+  "continuedVerified": true,
+  "resetVerified": false,
+  "renderer": "ANGLE (Mesa, Vulkan 1.4.305 (llvmpipe (LLVM 19.1.7 256 bits) (0x00000000)), llvmpipe)",
+  "entryInput": "Scripted keyboard events through live browser handlers",
+  "testedFiles": {
+    "index.html": "b19822cb8e7813d1da8b0de61cefd43ac02d92d7f73dbfaa974598d2f47a7f4b",
+    "play.mjs": "c5e220fae2f47ac70a4b4f2659cae3a68b0fdfbf80bc35d168702c8ed48fed56",
+    "scene.json.gz": "c06cceff3d8a08437aacc2527c83b104ba8fccb4b6546666c0b5cdc31072c5b8"
+  }
+}

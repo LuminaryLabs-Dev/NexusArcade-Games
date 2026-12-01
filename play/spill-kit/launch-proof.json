@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "score": 100,
+  "event": "Drain A crossed its fill mark \u00b7 +100. Next: blue cross.",
+  "pumped": false,
+  "fluidSeen": true,
+  "drains": [
+    {
+      "id": "A",
+      "color": "jade",
+      "pattern": "one bar",
+      "fill": 0.75,
+      "filled": true
+    },
+    {
+      "id": "B",
+      "color": "blue",
+      "pattern": "cross",
+      "fill": 0,
+      "filled": false
+    },
+    {
+      "id": "C",
+      "color": "gold",
+      "pattern": "three dots",
+      "fill": 0,
+      "filled": false
+    }
+  ],
+  "resetVerified": true,
+  "renderer": "ANGLE (Mesa, Vulkan 1.4.305 (llvmpipe (LLVM 19.1.7 256 bits) (0x00000000)), llvmpipe)",
+  "entryInput": "Scripted keyboard events through live browser handlers",
+  "testedFiles": {
+    "index.html": "c7ac2bac25c4ef15202eff8528d3d14c8535a3276d28192fd73a3713e62cc00d",
+    "play.mjs": "a12d0476072d37d7a68105d4677e57f41f337abe1a050658984260e8fbe87c50",
+    "scene.json.gz": "f5734a9067482607f4422da9debe2e96203adb4c4653c3a0fe995ced1cf512e9"
+  }
+}

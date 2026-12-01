@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "score": 100,
+  "event": {
+    "kind": "bank",
+    "points": 100,
+    "banked": 100,
+    "opened": []
+  },
+  "pumped": true,
+  "fluidSeen": false,
+  "resetVerified": true,
+  "renderer": "ANGLE (Mesa, Vulkan 1.4.305 (llvmpipe (LLVM 19.1.7 256 bits) (0x00000000)), llvmpipe)",
+  "entryInput": "Scripted keyboard events through live browser handlers",
+  "testedFiles": {
+    "index.html": "722ae43c5acabda0551ec55ef17a89788d9fbb6f58b011a3651415980f4f6eb9",
+    "play.mjs": "caca9f40a239d331e31debf98f96b21c2dcc5e232e1a9c46811cc654e26e7b3e",
+    "scene.json.gz": "86b6431adb9a5d19cd0b8008a1da878ae1fc8c81e9a443985f4442b8aacb42d6"
+  }
+}
