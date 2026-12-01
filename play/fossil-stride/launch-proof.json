@@ -1,0 +1,12 @@
+{
+  "coldLaunch": true,
+  "sampledSceneColors": 31,
+  "firstTrailWon": true,
+  "secondTrailWon": true,
+  "gapFall": true,
+  "wornStranded": true,
+  "retryClean": true,
+  "keyboard": true,
+  "buttons": true,
+  "mobileNoOverflow": true
+}
