@@ -1,0 +1,14 @@
+{
+  "coldLaunch": true,
+  "keyboardDispatchAll": true,
+  "touchDispatchAll": true,
+  "rejectWrongWeight": true,
+  "rejectNonadjacentMove": true,
+  "moveLimitUndoRecovery": true,
+  "exactRestart": true,
+  "shortestWinningMoves": 10,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "Chromium 158.0.8127.0",
+  "renderBackend": "DOM and SVG"
+}
