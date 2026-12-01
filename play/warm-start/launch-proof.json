@@ -1,0 +1,15 @@
+{
+  "coldLaunch": true,
+  "webgl": "WebKit WebGL",
+  "sampledSceneColors": 37,
+  "successfulJobs": 2,
+  "scrap": 1,
+  "ventRecovered": true,
+  "jobVentExclusive": true,
+  "endScore": 32,
+  "cutoffFrozeScore": true,
+  "restartCleared": true,
+  "secondShiftEntered": true,
+  "mobileNoOverflow": true,
+  "clock": "Browser fast-forward through the normal game clock"
+}
