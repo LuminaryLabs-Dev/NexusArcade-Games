@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chosen Solid | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark;--ink:#f3ebd6;--sub:#c6c9b5;--line:#647269}*{box-sizing:border-box}body{margin:0;background:#151c1a;color:var(--ink);font:16px/1.45 system-ui}main{max-width:950px;margin:auto;padding:1rem clamp(.75rem,3vw,1.6rem) 2rem}header{display:flex;justify-content:space-between;font:700 .73rem/1.5 monospace;letter-spacing:.1em;text-transform:uppercase}a{color:#bfdeb8}h1{font:500 clamp(2.4rem,8vw,4.3rem)/1 Georgia,serif;letter-spacing:-.055em;margin:.55rem 0}.intro,#hint{color:var(--sub);margin:.4rem 0 .85rem}.screen{border:1px solid var(--line);border-radius:.7rem;overflow:hidden}canvas{display:block;width:100%;height:clamp(230px,44vw,345px);background:#26322c}.readout{margin:.55rem 0;min-height:1.5em;font-weight:650}.controls,.materials{display:flex;flex-wrap:wrap;gap:.35rem;margin:.5rem 0}button{padding:.48rem .65rem;min-width:44px;min-height:44px;border-radius:.4rem;border:1px solid var(--line);background:#303e36;color:var(--ink);font:650 .86rem system-ui;cursor:pointer;touch-action:none;user-select:none;-webkit-touch-callout:none}button[aria-pressed=true]{border:2px solid #f2e2a7;background:#455343}button[data-held]{background:#717a59}button:focus-visible,a:focus-visible{outline:3px solid #ffd179;outline-offset:3px}.mark{margin-right:.25rem}.copper{color:#ffc191}.glass{color:#a9e7ec}.cloth{color:#f6b6d3}#status[data-state=won]{color:#c5efa7}#status[data-state=fell]{color:#ffb69f}#hint{font-size:.82rem}
+</style></head><body><main>
+<header><span>Reconstruction bay / 015</span><a href="../">Nexus Arcade</a></header><h1>Chosen Solid</h1>
+<p class="intro">Cross the bay. Only one material can hold you at a time. Jump first, then switch to match the next beam.</p>
+<div class="screen"><canvas id="scene" role="img" aria-label="Side view of the reconstruction bay with neutral decks and copper, glass and cloth beams"></canvas></div>
+<div id="status" class="readout" role="status" aria-live="polite">Copper is solid. Cross to the exit.</div>
+<div class="materials" aria-label="Solid material">
+<button data-material="copper" aria-pressed="true"><span class="mark copper" aria-hidden="true">●</span>1 Copper</button>
+<button data-material="glass" aria-pressed="false"><span class="mark glass" aria-hidden="true">╱</span>2 Glass</button>
+<button data-material="cloth" aria-pressed="false"><span class="mark cloth" aria-hidden="true">▦</span>3 Cloth</button>
+</div>
+<div class="controls" aria-label="Movement"><button data-action="left" aria-label="Hold left">←</button><button data-action="right" aria-label="Hold right">→</button><button data-action="jump">Jump</button><button id="restart">Restart</button></div>
+<p id="hint">Arrows or A/D to move · Space to jump · 1–3 to switch · R to restart</p>
+</main><script type="module" src="./game.mjs"></script></body></html>

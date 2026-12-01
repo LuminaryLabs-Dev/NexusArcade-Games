@@ -1,0 +1,17 @@
+{
+  "coldLaunch": true,
+  "keyboardFourJumpWin": true,
+  "touchFourJumpWin": true,
+  "wrongMaterialSameJumpFalls": true,
+  "standingMaterialSwitchDropsSupport": true,
+  "heldJumpDoesNotRepeat": true,
+  "retryClean": true,
+  "mobileWidth": 390,
+  "noOverflow": true,
+  "productionRAF": "virtual clock",
+  "browserExecutable": "Chromium",
+  "browserVersion": "158.0.8127.0",
+  "renderBackend": "Canvas 2D",
+  "keyboardWinningTick": 444,
+  "touchWinningTick": 444
+}
