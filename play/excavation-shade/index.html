@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excavation Shade | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark;--sand:#f5deb6;--dust:#c0ad91;--bg:#201b17;--trim:#80664d}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#382a20,#171411 75%);color:var(--sand);font:1rem system-ui}main{max-width:700px;margin:auto;padding:20px}small{font-weight:bold;color:#e9b176;letter-spacing:.15em}h1{font:clamp(2rem,7vw,3.7rem) Georgia;margin:.12em 0}p{margin:.45em 0;color:var(--dust)}svg{display:block;width:100%;height:auto;margin:14px 0 8px;border:1px solid var(--trim);border-radius:10px;background:#231911}.legend{font-size:.88rem}.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:9px 0}button{font:inherit;font-weight:bold;cursor:pointer;color:var(--sand);border:1px solid var(--trim);background:#382b20;border-radius:6px;min-height:44px;padding:6px 12px}button:focus-visible{outline:3px solid #fff4ce}button:disabled{opacity:.55;cursor:default}#shot{background:#e9b176;color:#261810}output{font-variant-numeric:tabular-nums}#plates{font-size:.92rem}#message{min-height:2.9em;color:#fff0ce}kbd{font:inherit}a{color:#e9b176}
+</style>
+<main><small>NEXUS ARCADE · FIELD SURVEY</small><h1>Excavation Shade</h1>
+<p>Record three cuts on four frames. Turn the lamp and slide the screen. Expose a new cut only when its pale groove is visible and the dark shadow is gone.</p>
+<svg viewBox="0 0 620 285" role="img" aria-labelledby="scene-title scene-desc">
+<title id="scene-title">Excavation trench with adjustable lamp and shade</title><desc id="scene-desc"></desc>
+<defs><linearGradient id="soil" x2="25%" y2="100%"><stop stop-color="#a66e43"/><stop offset="1" stop-color="#6b422a"/></linearGradient><pattern id="mesh" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 0L9 9M9 0L0 9" stroke="#b1cec8" stroke-opacity=".5"/></pattern><radialGradient id="light"><stop stop-color="#ffeac1" stop-opacity=".62"/><stop offset="1" stop-color="#ffeac1" stop-opacity="0"/></radialGradient></defs>
+<path d="M25 52L590 52 614 247 6 247Z" fill="#453025" stroke="#9e714f" stroke-width="3"/>
+<path d="M110 65L509 65 561 229 55 229Z" fill="url(#soil)" stroke="#b98661" stroke-width="3"/>
+<path d="M103 94q122 16 210 2t210 1M90 132q94 -19 188 0t256 -4M77 169q74 8 170 0t302 1M64 207q70 -13 186 -2t304 -2" fill="none" stroke="#42291c" stroke-opacity=".56" stroke-width="3"/>
+<ellipse id="beam" cx="230" cy="126" rx="150" ry="90" fill="url(#light)"/>
+<path id="groove" d="" fill="none" stroke="#fff1c9" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="shadow" d="" fill="none" stroke="#291d19" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="screen"><rect width="104" height="146" y="78" rx="3" fill="#99c0b6" fill-opacity=".53" stroke="#bdd0bc" stroke-width="2"/><rect width="104" height="146" y="78" fill="url(#mesh)"/><path d="M0 78H104M0 224H104" stroke="#d0ded1" stroke-width="5"/></g>
+<path d="M108 238H512" stroke="#a6855b" stroke-width="4"/>
+<circle id="lamp" cx="165" cy="40" r="12" fill="#ffe5a2" stroke="#f8b652" stroke-width="3"/>
+<text id="cue" x="310" y="269" text-anchor="middle" fill="#ffe8bd" font-family="system-ui" font-size="17"></text>
+</svg>
+<p class="legend">Pale groove: real cut. Dark fork: misleading shadow. Mesh: movable shade.</p>
+<div class="bar"><button id="left" aria-label="Turn lamp left">Lamp −</button><output id="bearing"></output><button id="right" aria-label="Turn lamp right">Lamp +</button></div>
+<div class="bar"><button id="up" aria-label="Move screen left">Shade −</button><output id="position"></output><button id="down" aria-label="Move screen right">Shade +</button></div>
+<div class="bar"><button id="shot">Expose frame</button><button id="reset">Restart</button><output id="film"></output></div>
+<p id="plates"></p><p id="message" role="status"></p>
+<p class="legend">Keyboard: ←/→ lamp · ↑/↓ shade · Space expose · R restart. <a href="../">Arcade</a></p>
+</main><script type="module" src="./game.mjs"></script></html>

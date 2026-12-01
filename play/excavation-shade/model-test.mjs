@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import{fresh,direction,moveScreen,examine,capture}from'./model.mjs';
+const f=fresh();
+assert.equal(capture(f).last,'masked');
+assert.equal(capture({...f,screen:2}).last,'shadow');
+let s=moveScreen(f,1);
+assert.deepEqual(examine(s),{cut:0,traced:true,falseShadow:false,known:false});
+s=capture(s);assert.equal(s.record,1);assert.equal(capture(s).last,'duplicate');
+s=capture(moveScreen(direction(s,1),1));assert.equal(s.record,3);
+s=capture(moveScreen(direction(s,1),1));assert.equal(s.record,7);assert.equal(s.phase,'won');assert.equal(s.film,1);
+s=f;for(let n=0;n<4;n++)s=capture(s);
+assert.equal(s.phase,'lost');assert.equal(s.film,0);assert.equal(capture(s),s);
+for(let lamp=0;lamp<6;lamp++)assert.equal([0,1,2].filter(screen=>{const p=examine({...f,lamp,screen});return p.traced&&!p.falseShadow;}).length,1);
+console.log('Three independent cut captures, all six lamp orientations have one clean screen, separate rejections and film exhaustion.');

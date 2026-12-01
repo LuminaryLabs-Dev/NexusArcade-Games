@@ -1,0 +1,13 @@
+{
+  "coldLaunch": true,
+  "keyboardSurvey": true,
+  "touchSurvey": true,
+  "maskedShot": true,
+  "falseShadowShot": true,
+  "duplicateShot": true,
+  "inspectionFree": true,
+  "filmExhaustionLocks": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390
+}
