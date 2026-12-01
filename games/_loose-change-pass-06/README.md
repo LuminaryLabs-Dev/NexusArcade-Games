@@ -1,0 +1,37 @@
+# Loose Change · Pass 06 candidate
+
+Five physical roads share one seeded district. Use **Q/E** at marked junctions, **A/D** or the cursor to steer, **W/S** to drive/brake, **Space** to drift, **Shift** to spend earned boost, **J/K** to throw/catch, and **M** to mute. The solo run continues across successive districts. The test room runs an optional two-checkpoint sprint with a shared finish order.
+
+This is an unregistered candidate. No catalog identity has been allocated or invented, no latest pointer is updated, and there is no Arcade website or matchmaking deployment. The local harness is not production hosting.
+
+## Run locally
+
+With Node 20+:
+
+```sh
+npm ci --ignore-scripts --prefix dependencies
+# If no compatible local Chromium is already installed:
+dependencies/node_modules/.bin/playwright-core install chromium
+node server.mjs
+```
+
+Open `http://127.0.0.1:4860/index.html` for solo. Add `?room=1` on two browser windows for PeerJS rooms. If direct local ICE is unavailable, run a disposable loopback-only TURN service and set `LC_TURN_PORT` and `LC_TURN_SECRET` on the local process. The TURN username is `local-test`. Do not point this harness at a production relay or bind it on a public interface. For a smoke test without usable ICE, explicitly create a room at `?room=1&transport=ws-local`; that transport is not PeerJS evidence. Use `LC_CHROMIUM` for an existing Chromium binary. `PORT` selects the loopback port.
+
+The room coordinator assigns a non-playing worker. The worker owns the finish, catches and reserve; clients predict local movement and reconcile from its snapshots. Each session uses independent membership credentials. A racer can recover the same seat after a dropped connection. Loss of authority ends the race without a result; no migration or public service is asserted.
+
+## Validate
+
+```sh
+mkdir -p review
+node roads-test.mjs
+node sync-test.mjs
+node impairment-test.mjs
+```
+
+The Blender file contains the road meshes for the first two sectors of the reference seed. Runtime generation uses the same cross-section and connector calculation for the rest of the world. Export units and axes are recorded by the authoring generators.
+
+Engine pin: `491677d17082ef5567eb3368b629e4f5b2468bfd`. Nexus Engine owns fixed scheduling and presentation; the authored road graph, race rules and private room are game-specific. No Core or shared-kit patch. PeerJS client 1.5.5 uses separate control and state channels. An unordered channel is not assumed to expire packets. The worker and relay are separate from the racers.
+
+The sky is a backdrop of distant roads in five layers. These ribbons are visual only; use the marked nearby junctions to transfer between playable roads. The matched baseline replay crossed the floating-origin boundary with identical simulation states and events.
+
+GitHub Pages serves the static solo preview at `/NexusArcade-Games/play/loose-change/`. This preview does not host multiplayer, mutate the Arcade catalog, or depend on a live room backend.

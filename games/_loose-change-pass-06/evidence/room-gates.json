@@ -1,0 +1,8 @@
+{
+  "distinctRoomAuthority": true,
+  "buildMismatch": true,
+  "unknownRoom": true,
+  "seatCap": 4,
+  "workerImpersonationRejected": true,
+  "clockGate": "open until 2+ peers connected and ready"
+}

@@ -1,0 +1,8 @@
+# Pass 06 qualification
+
+- Eight-seed deterministic topology and no-boost Mainline runs. Actual solo Nexus views drove routes to both sides and across a banked chunk seam; section fixtures measure both lateral extremes and include a synthetic sharp-join negative control. Blender 5.3 evaluated mesh positions checked against the same generator.
+- Two separate browser contexts completed the same PeerJS race through a same-machine TCP-connected TURN relay. A separate non-playing authority ran the simulation; both clients reported the same event sequence and finish order. The rendering record includes four transfers, a catch, boost spend, airborne landing, a rejoin to Mainline and both finishes.
+- A separate role-swapped two-browser run used 60 ms injected delay in each direction plus application-level jitter and occasional skipped input sends; clients agreed on the finish and transfer events. The 50/120/200 ms matrix in impairment.json is deterministic solver evidence, not an internet or WAN measurement.
+- Authenticated seat recovery and authority-loss rejection verified in separate local trials. A dropped authority ends the run without a finish; no split brain or migration asserted.
+- Captured real Nexus Engine gameplay using Mesa Lavapipe; final H.264/AAC artifact was independently decoded and visually reviewed. Encoded at 30 fps with interpolation from actual source frames; not a native frame-rate claim. The video is not distributed in this source tree.
+- Not qualified: separate-network TURN, production capacity, public lobby or publishing, human or device testing, and comparative full-district route balance.
