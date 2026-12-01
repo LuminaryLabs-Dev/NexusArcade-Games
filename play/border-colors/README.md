@@ -1,0 +1,3 @@
+# Border Colors
+Game 8, first playable prototype. Source concept IDEA-000050. Assign named colors to districts; the little border latches indicate equal or unequal colors and physically change angle with state. Clear Canal Ward, move on to Hill District, or restart either map.
+The self-contained puzzle rule model is in rules.mjs. Run node rules-test.mjs to enumerate valid solutions. The browser prototype reuses the Three.js renderer already shipped with Loose Change; it does not claim Nexus Engine integration or full Arcade Standard qualification. The launch proof is an automated interaction test, not a human playtest.

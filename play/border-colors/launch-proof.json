@@ -1,0 +1,12 @@
+{
+  "coldLaunch": true,
+  "keyboardSolved": 2,
+  "wrongBorderDetected": true,
+  "undoRecovered": true,
+  "nextBoard": true,
+  "resetClearedAll": true,
+  "scenePointerSelected": true,
+  "swatchAssigned": true,
+  "mobileNoOverflow": true,
+  "renderer": "ANGLE (Mesa, Vulkan 1.4.305 (llvmpipe (LLVM 19.1.7 256 bits) (0x00000000)), llvmpipe)"
+}
