@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wave Hello</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#142b31;color:#f1f7d9;font:16px system-ui}main{max-width:730px;margin:auto;padding:14px}a{color:#a9e2df}h1{font-size:clamp(28px,6vw,48px);margin:.2em 0}p{margin:.45em 0}svg{display:block;width:100%;border:1px solid #709b96;border-radius:11px}.row{display:flex;gap:7px;flex-wrap:wrap;margin:9px 0}button{font:inherit;min-height:46px;padding:8px 14px;border:1px solid #7ba8a0;border-radius:7px;background:#28525a;color:#f1f7d9;touch-action:manipulation}button:active{background:#43695e}button:disabled{opacity:.5}#status{min-height:3em}small{color:#b8dfd9}</style>
+<main><a href="../">All games</a><h1>Wave Hello</h1><p>Ring the high bell with a crest and the low bell with a trough. Send only two waves.</p>
+<svg id="scene" viewBox="0 0 106 62" role="img" aria-label="Water channel with two floats and two bell brackets">
+<defs><linearGradient id="water-color" x2="0" y2="1"><stop stop-color="#39888b"/><stop offset="1" stop-color="#205361"/></linearGradient></defs>
+<rect width="106" height="62" fill="#193d43"/><path d="M0 17H106M0 34H106M0 51H106" fill="none" stroke="#577c78" stroke-width=".25" stroke-dasharray="2 1"/><path id="water" fill="url(#water-color)"/><path id="surface" fill="none" stroke="#90e2d4" stroke-width=".8"/>
+<rect x="3" y="25" width="5" height="17" rx="1" fill="#675840" stroke="#d7bd7d" stroke-width=".5"/><text x="2.5" y="49" font-size="3" fill="#ecdb9c">INLET</text>
+<g id="stations"></g></svg>
+<p id="readout"></p><p id="status"></p><div class="row"><button id="crest">Send crest</button><button id="trough">Send trough</button><button id="restart">Restart</button></div>
+<small>Up sends a crest, Down sends a trough, R restarts. Try waiting for the high bell before sending the trough.</small></main><script type="module" src="./game.mjs"></script></html>
