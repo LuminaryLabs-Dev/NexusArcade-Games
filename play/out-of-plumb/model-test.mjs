@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';
+import {initial,step} from './model.mjs';
+const run=(s,n,controls)=>{for(let i=0;i<n;i++)s=step(s,controls);return s;};
+let s=run(initial(),44,{left:1,right:1});a.equal(s.x,initial().x);a.ok(Math.abs(s.right-.736)<1e-10);
+s=run(s,13,{left:1});a.ok(s.x>.26&&s.x<.5);a.equal(s.phase,'running');
+s=run(s,55,{});a.equal(s.result,'shelf');
+a.equal(run(initial(),120,{left:1}).result,'low');
+a.equal(run(initial(),120,{right:1}).result,'back-drop');
+const beam=run(run(initial(),55,{left:1,right:1}),80,{left:1});a.equal(beam.result,'crossbeam');
+a.equal(run(initial(),270,{}).result,'shift-ended');
+console.log('Lift level, tip toward shelf, coast to the catch; wrong lift profiles fail differently.');

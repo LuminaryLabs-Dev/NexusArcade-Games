@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Out of Plumb | Nexus Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#181b29;color:#f3ecdf;font:16px system-ui}main{max-width:650px;margin:auto;padding:18px}small,a{color:#c4d0dd}h1{margin:4px 0}p{margin:8px 0;line-height:1.4}button{touch-action:none;user-select:none;min-height:48px;border:2px solid #786453;border-radius:6px;font:700 14px system-ui;color:#221b20;background:#f3d5a2}button[aria-pressed=true]{background:#a4e1ca;border-color:#577f72}button:focus-visible{outline:2px solid #fff}svg{width:100%;height:auto;display:block;margin:12px 0;border-radius:8px;background:#343c4a}.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:10px 0}.stack{display:grid;gap:5px;text-align:center}.stack span{font-weight:700}#message{min-height:3em}#meter{min-height:1.5em;font-variant-numeric:tabular-nums}#restart{padding:0 18px}#shelf.aligned{fill:#a4e1ca}
+</style><main>
+<small>NEXUS ARCADE / LOADING FLOOR</small><h1>Out of Plumb</h1><p>Raise the deck until its right end lines up with the shelf. Lift the left side a little, then let the crate roll.</p>
+<svg id="rig" viewBox="0 0 600 320" role="img" aria-label="Twin hoists raise and tilt the crate’s platform toward a shelf">
+<path fill="#242936" d="M0 260h600v60H0zM35 28h530v14H35zM50 42h10v218H50zM553 42h10v218h-10z"/>
+<path d="M72 114h492" stroke="#9dc9bd" stroke-dasharray="5 7" opacity=".55"/>
+<rect x="284" y="41" width="64" height="14" rx="3" fill="#e7a266"/>
+<text x="316" y="39" text-anchor="middle" fill="#ffead1" font-size="14">BEAM</text>
+<rect id="shelf" x="500" y="114" width="74" height="12" rx="3" fill="#bec3cd"/>
+<text x="529" y="102" text-anchor="middle" fill="#ffead1" font-size="15">SHELF</text>
+<g stroke="#bdc9cf" stroke-width="4"><line id="lineL" x1="76" y1="41" x2="76" y2="232"/><line id="lineR" x1="500" y1="41" x2="500" y2="232"/></g>
+<line id="deck" x1="76" y1="232" x2="500" y2="232" stroke="#e7b576" stroke-width="10" stroke-linecap="round"/>
+<g id="crate"><rect x="-19" y="-34" width="38" height="34" rx="3" fill="#ba6d55" stroke="#271e27" stroke-width="3"/><path d="M-15 -30L15 -4M15 -30L-15 -4" stroke="#edbd87" stroke-width="2"/></g>
+</svg>
+<div id="meter"></div><p id="message" role="status"></p>
+<div class="controls">
+<div class="stack"><span>Left</span><button id="a" aria-pressed="false">Raise (A)</button><button id="z" aria-pressed="false">Lower (Z)</button></div>
+<div class="stack"><span>Both</span><button id="w" aria-pressed="false">Raise (W)</button><button id="s" aria-pressed="false">Lower (S)</button></div>
+<div class="stack"><span>Right</span><button id="d" aria-pressed="false">Raise (D)</button><button id="c" aria-pressed="false">Lower (C)</button></div>
+</div>
+<button id="restart">Restart (R)</button> <a href="../">Back to the arcade</a>
+</main><script type="module" src="game.mjs"></script></html>

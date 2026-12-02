@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bridge or Ferry | Nexus Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#131f23;color:#f3f0de;font:16px system-ui}main{max-width:650px;margin:auto;padding:20px}h1{margin:5px 0}p{line-height:1.4;margin:10px 0}.label{color:#b5d5cf;font-weight:700;letter-spacing:.11em;font-size:.74rem}svg{width:100%;height:auto;display:block;background:#b6cdd0;border-radius:8px;margin:14px 0}button{background:#f3e6bb;color:#1c3031;font:700 15px system-ui;border:2px solid transparent;border-radius:5px;padding:9px;min-height:48px;cursor:pointer}button:focus-visible{outline:3px solid #fff}button[data-risk=true]{background:#ffba92}button:disabled{opacity:.5;cursor:default}.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:10px 0}#stats,#tides{font-variant-numeric:tabular-nums}#message{min-height:3em}a{color:#b5d5cf}small{display:block;color:#d0ddd7}
+</style><main>
+<div class="label">NEXUS ARCADE / RIVER CROSSING</div><h1>Bridge or Ferry</h1><p>Bring both crates across. Spend timber to build a bridge, or time three ferry trips and save the timber.</p>
+<svg id="river" viewBox="0 0 600 280" role="img" aria-label="Supply crates on the west bank, with a ferry and bridge piers across the river">
+<path fill="#d4ddd3" d="M0 115L96 60l100 52 125-55 150 55 129-47v124H0z"/>
+<rect id="flow" x="112" y="153" width="376" height="128" fill="#487e89"/>
+<path id="wake" fill="none" stroke="#a5c8c5" stroke-width="3" opacity=".8" d="M142 191h75m42 8h96m44 15h63m-288 25h85m37 9h100"/>
+<path fill="#647358" d="M0 150h118l28 130H0zm600 0H482l-28 130h146z"/><path fill="#a3a574" d="M0 148h120v15H0zm480 0h120v15H480z"/>
+<g stroke="#473d2d" stroke-width="2" fill="#cf9b56"><rect id="c0" x="40" y="123" width="22" height="23" rx="2"/><rect id="c1" x="68" y="123" width="22" height="23" rx="2"/></g>
+<g fill="#d1ba90" stroke="#635845" stroke-width="3"><rect id="pier0" x="215" y="134" width="31" height="116"/><rect id="pier1" x="353" y="134" width="31" height="116"/></g>
+<g id="bridge"><path d="M118 145h364" stroke="#573c24" stroke-width="16"/><path d="M118 145h364" stroke="#c89353" stroke-width="9" stroke-dasharray="11 2"/></g>
+<g id="ferry"><path d="M-31 175h65l-12 16h-40z" fill="#753c2d" stroke="#3d2f2a" stroke-width="3"/><path d="M-26 175h56" stroke="#f0c27b" stroke-width="5"/></g>
+<g fill="#263d3b" font-size="16" font-weight="700"><text x="20" y="40">WEST</text><text x="534" y="40">EAST</text></g>
+</svg>
+<div id="tides"></div><div id="stats"></div>
+<p id="message" role="status"></p>
+<div class="controls"><button id="wait">Wait (W)</button><button id="pier">Drive pier (P)</button><button id="deck">Lay deck (D)</button><button id="ferry-button">Launch ferry (F)</button></div>
+<button id="restart">Restart (R)</button>
+<p><small>Piers need tide 0–1. The deck needs 0–2. A ferry needs tide 0–3 for both beats of its trip.</small></p><a href="../">Back to the arcade</a>
+</main><script type="module" src="game.mjs"></script></html>
