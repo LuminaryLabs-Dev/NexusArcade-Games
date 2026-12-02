@@ -94,11 +94,12 @@ export async function initRun(repo,engineRoot,game,run,intentFile,configFile){
 }
 export async function candidateDigest(state){
  const report=await inspectGame(state.repo,state.game);
+ if(report.runtime.format==='nexus-project')return sha(JSON.stringify([report.metadataDigest,report.sourceDigest,report.files]));
  if(!report.sourceBuildIdentical)throw Error('Source/build byte mismatch.');
  return sha(JSON.stringify(report.files));
 }
 export function nextRequest(state){
- return {repositoryPolicy:'Never clone repositories. Use the GitHub connector for remote content and integration. Never change deployment configuration or YAML files.',schemaVersion:1,plugin:NAME,stage:state.stage,cycle:state.cycle,repo:state.repo,engineRoot:state.engineRoot,engineCommit:state.engineCommit,game:state.game,intent:state.intent,authorityReference:state.config.authorityReference,allowedPaths:state.config.allowedPaths||[`games/${state.game}/`,`tests/${state.game}.test.mjs`],artifacts:state.artifacts,previousFindings:state.history.filter(x=>x.result==='fail').slice(-3),instructions:{
+ return {sceneArchitecture:'Author independently installable .nexus game projects. Read references/live-scenes.md for the package contract and per-title web and physical Quest proof before promotion.',repositoryPolicy:'Never clone repositories. Use the GitHub connector for remote content and integration. Never change deployment configuration or YAML files.',schemaVersion:1,plugin:NAME,stage:state.stage,cycle:state.cycle,repo:state.repo,engineRoot:state.engineRoot,engineCommit:state.engineCommit,game:state.game,intent:state.intent,authorityReference:state.config.authorityReference,allowedPaths:state.config.allowedPaths||[`games/${state.game}/`,`tests/${state.game}.test.mjs`],artifacts:state.artifacts,previousFindings:state.history.filter(x=>x.result==='fail').slice(-3),instructions:{
  inspect:'Read the installed plugin and actual Engine source. Return status:complete, engineCommit and a nonempty mapping array of responsibility/owner/source/decision/evidence. Do not implement yet.',
  plan:'Preserve the whole intent. Map each game subsystem to verified Core or Kit exports, or game-specific ownership. Return status:complete, engineCommit and nonempty steps plus acceptance criteria. Do not invent APIs or change Core without separate authority.',
  implement:'Implement the scoped game and tests using the approved mapping. Preserve existing features. Return status:complete and evidencePaths for actual changed source. Do not register, publish, or alter unrelated products.',
@@ -148,6 +149,15 @@ export async function acceptReport(state,report){
   if(failures.length||report.blockingFindings.length||report.status!=='pass'){
    if(!['inspect','plan'].includes(report.returnTo)||!report.remediations?.length)throw Error('Failed review needs specific fixes and returnTo inspect/plan.');
    retry(state,{failures,findings:report.blockingFindings,remediations:report.remediations},report.returnTo);return state;
+  }
+  const game = await inspectGame(state.repo,state.game);
+  if (game.runtime.format === 'nexus-project') {
+   for (const surface of ['web','physicalQuest']) {
+    const result = report.surfaces?.[surface];
+    if (result?.verdict !== 'pass' || result.artifactDigest !== digest)
+      throw Error('Scene promotion requires matching '+surface+' playthrough evidence.');
+    await evidence(state.repo,result.evidencePaths);
+   }
   }
   state.artifacts.quality={...report,reviewedDigest:digest};state.stage='register';
   if(!state.config.allowRegistration){state.status='awaiting-approval';state.nextAction='Quality passed; registration is not authorized for this run.';return state;}

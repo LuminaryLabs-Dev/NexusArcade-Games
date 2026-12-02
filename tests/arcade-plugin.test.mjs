@@ -31,3 +31,19 @@ test('Marketplace cannot point outside the repo plugin',()=>fixture(async temp=>
 test('Unsupported server or hook configuration fails skills-only validation',()=>fixture(async temp=>{await pluginFixture(temp);const file=path.join(temp,'.agent/plugins/nexus-arcade-builder-kit/plugin.json');const data=JSON.parse(await readFile(file));data.hooks={};await writeFile(file,JSON.stringify(data));assert.equal((await validatePlugin(temp)).status,'FAIL');}));
 test('Unproved extraction is rejected even when a second consumer is named',()=>fixture(async temp=>{await pluginFixture(temp);await writeFile(path.join(temp,'.agent/reuse-candidates.json'),JSON.stringify({schemaVersion:1,records:[{id:'claim',classification:'arcade-candidate',responsibility:'A proposed reusable system',alternatives:[],consumers:[{game:'one'},{game:'two'}],decision:'extract-approved',reason:'test',nextAction:'test',sources:[],evidence:[]}]}));const result=await validatePlugin(temp);assert.equal(result.status,'FAIL');assert.ok(result.errors.some(e=>e.includes('proof/approval')));}));
 test('Duplicate reuse identities cannot silently replace a prior decision',()=>fixture(async temp=>{await pluginFixture(temp);const record={id:'same',classification:'game-specific',responsibility:'An authored game responsibility',alternatives:[],consumers:[{game:'sample'}],decision:'keep-game-specific',reason:'test',nextAction:'test',sources:[],evidence:[]};await writeFile(path.join(temp,'.agent/reuse-candidates.json'),JSON.stringify({schemaVersion:1,records:[record,record]}));assert.equal((await validatePlugin(temp)).status,'FAIL');}));
+
+test('live project opens from build without HTML and validates the starting scene',()=>fixture(async temp=>{
+ await gameFixture(temp);
+ const game=path.join(temp,'games/sample');
+ await rm(path.join(game,'build/index.html'));
+ await writeFile(path.join(game,'install/game.json'),JSON.stringify({id:'NXA-999999',slug:'sample',version:'1'}));
+ const descriptor={schemaVersion:1,id:'NXA-999999',version:'1',startScene:'play.json',scenes:['play.json'],
+   assets:[],inputActions:['move'],saveNamespace:'sample',requiredCapabilities:[]};
+ await writeFile(path.join(game,'build/game.nexus'),JSON.stringify(descriptor));
+ await assert.rejects(inspectGame(temp,'sample'),/Missing packaged scene/);
+ await writeFile(path.join(game,'build/play.json'),'{}');
+ const report=await inspectGame(temp,'sample');
+ assert.equal(report.runtime.startScene,'play.json');
+ assert.equal(report.runtime.htmlFallback,false);
+ assert.equal(report.sourceBuildIdentical,false);
+}));

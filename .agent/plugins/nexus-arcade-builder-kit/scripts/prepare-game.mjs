@@ -1,3 +1,4 @@
+import { inspectPackage } from './project-package.mjs';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { createHash } from 'node:crypto';
@@ -21,6 +22,7 @@ async function prepare(snapshot, input, operation) {
   const names = new Set();
   let bytes = 0;
   let metadata;
+  const projects = new Map();
   async function collect(rel) {
     for (const entry of await readdir(path.join(input, rel), {withFileTypes:true})) {
       const name = entry.name;
@@ -39,6 +41,7 @@ async function prepare(snapshot, input, operation) {
         throw Error('Package exceeds inspection budget: ' + file);
       const data = await readFile(target);
       bytes += data.length;
+      if (file.startsWith('build/') && file.endsWith('.nexus')) projects.set(file.slice(6), data);
       if (file === 'install/game.json') metadata = JSON.parse(data);
       files.push({path:file, mode:info.mode & 0o111 ? '100755' : '100644',
         sha:blobId(data)});
@@ -55,8 +58,11 @@ async function prepare(snapshot, input, operation) {
       typeof metadata.title !== 'string' || !metadata.title.trim() || metadata.source ||
       (operation === 'add' && metadata.registryPending !== true)) throw Error('Supply local candidate metadata with title, slug, permanent ID and registryPending=true.');
   if (files.some(f => f.path.startsWith('install/') && f.path !== 'install/game.json') ||
-      !files.some(f => f.path === 'build/index.html') || !files.some(f => f.path.startsWith('source/')))
-    throw Error('Require editable source, build/index.html, and only install/game.json.');
+      !files.some(f => f.path.startsWith('source/')))
+    throw Error('Require editable source and only install/game.json.');
+  const paths = new Set(files.filter(f => f.path.startsWith('build/')).map(f => f.path.slice(6)));
+  const runtime = inspectPackage(metadata, paths, entry => projects.get(entry));
+  if (operation === 'add' && runtime.format !== 'nexus-project') throw Error('New games require a .nexus project.');
   const prefix = 'games/' + metadata.slug;
   if (protectedPath(prefix)) throw Error('Protected destination: '+prefix);
   if (remote.has(prefix) !== (operation === 'update')) throw Error('Slug does not match requested operation.');
@@ -72,6 +78,8 @@ async function prepare(snapshot, input, operation) {
     identities.add(previous.id);
     if ((previous.id === metadata.id) !== (previous.slug === metadata.slug))
       throw Error('Permanent ID collision or replacement.');
+    if (previous.slug === metadata.slug && runtime.format === 'legacy-html' &&
+        (previous.project || remote.has(prefix+'/build/game.nexus'))) throw Error('Cannot silently downgrade a scene project.');
     if (previous.slug === metadata.slug && (previous.source || previous.registryPending !== metadata.registryPending))
       throw Error('External-source conversion or registration state change is outside payload updates.');
   }
@@ -88,7 +96,7 @@ async function prepare(snapshot, input, operation) {
     if (!previous || previous.sha !== file.sha || previous.mode !== file.mode)
       entries.push({...file,path:target,type:'blob'});
   }
-  return {base, baseTree:listing.sha, id:metadata.id, slug:metadata.slug, operation,
+  return {runtime, base, baseTree:listing.sha, id:metadata.id, slug:metadata.slug, operation,
     games:identities.size, candidateGames:identities.size + Number(operation === 'add'), bytes, entries};
 }
 

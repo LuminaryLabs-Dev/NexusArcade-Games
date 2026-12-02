@@ -1,6 +1,6 @@
 # Nexus Arcade Builder Kit
 
-Version 0.2.2. A Codex-style plugin and resumable CLI for one Engine-backed Arcade game at a time. It uses the existing game-definition workflow and adds a required quality-and-repair loop before authorized registration.
+Version 0.3.0. A Codex-style plugin and resumable CLI for one Engine-backed Arcade game at a time. It uses the existing game-definition workflow and adds a required quality-and-repair loop before authorized registration.
 
 Canonical location: `.agent/plugins/nexus-arcade-builder-kit/`. Repository discovery: `.agents/plugins/marketplace.json`. Portable identity: `plugin.json`; Codex compatibility identity: `.codex-plugin/plugin.json`. No new MCP server, automatic publishing hook or credentials are included.
 
@@ -37,3 +37,5 @@ Inspect Engine → plan → implement → execute checks → inferred human-fact
 Gameplay remains in `games/`; proven shared Arcade capabilities belong in `kits/` only after separately approved extraction. Run evidence remains in `.agent/runs/`. Existing project tickets and the game catalogue remain the canonical work records.
 
 Game uploads run from the installed kit and a supplied folder. Never clone repositories or change deployment files, including YAML. Follow [connector integration](references/integration.md) for the checkout-free commands.
+
+For new games and scene migrations, follow [the live-scene package contract](references/live-scenes.md) through packaging, inspection and per-title qualification.

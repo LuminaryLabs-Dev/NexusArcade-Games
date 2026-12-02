@@ -18,3 +18,5 @@ Read ../../references/workflow.md for canonical guides and stage boundaries. The
 A plugin invocation does not grant permission to write repositories, sheets, install plugins, send messages or publish. Return actual findings, exact evidence limits and one next action. Raw ideas, curated prompts, candidate source, accepted games and public releases are different states.
 
 Never clone repositories or modify deployment files, including YAML and CI workflows. Use the GitHub connector for remote game additions and updates. See ../../references/integration.md.
+
+For new games and scene migrations, follow [the live-scene package contract](../../references/live-scenes.md) through packaging, inspection and per-title qualification.

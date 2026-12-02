@@ -1,3 +1,4 @@
+import { inspectPackage, projectEntry } from './project-package.mjs';
 import path from 'node:path';
 import { readFile, readdir, realpath, stat } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -40,8 +41,12 @@ export async function inspectGame(repository, slug) {
   const metadata=JSON.parse(await readFile(await contained(root,`games/${slug}/install/game.json`),'utf8'));
   if(metadata.slug!==slug||!/^NXA-\d{6}$/.test(metadata.id))throw new Error('Game identity is invalid.');
   const source=await inventory(root,`games/${slug}/source`), build=await inventory(root,`games/${slug}/build`);
-  if(!build.some(f=>f.path==='index.html'))throw new Error('Missing build/index.html.');
-  return {schemaVersion:1,game:slug,id:metadata.id,status:metadata.status,registryPending:metadata.registryPending===true,sourceBuildIdentical:JSON.stringify(source)===JSON.stringify(build),sourceFiles:source.length,buildFiles:build.length,payloadBytes:build.reduce((n,f)=>n+f.bytes,0),files:build,scope:'Structural inspection only; gameplay, browser and acceptance are not assessed.'};
+  const paths=new Set(build.map(f=>f.path));
+  const entry=projectEntry(metadata,paths);
+  const project=entry && await readFile(await contained(root,`games/${slug}/build/${entry}`));
+  const runtime=inspectPackage(metadata,paths,()=>project);
+  if (!source.length) throw Error('Missing editable game source.');
+  return {runtime,sourceDigest:createHash('sha256').update(JSON.stringify(source)).digest('hex'),metadataDigest:createHash('sha256').update(JSON.stringify(metadata)).digest('hex'),schemaVersion:1,game:slug,id:metadata.id,status:metadata.status,registryPending:metadata.registryPending===true,sourceBuildIdentical:JSON.stringify(source)===JSON.stringify(build),sourceFiles:source.length,buildFiles:build.length,payloadBytes:build.reduce((n,f)=>n+f.bytes,0),files:build,scope:'Structural inspection only; gameplay, browser and acceptance are not assessed.'};
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href){
  try{const a=args(process.argv.slice(2));console.log(JSON.stringify(await inspectGame(a['--repo'],a['--game']),null,2));}

@@ -12,3 +12,5 @@ Read ../../references/workflow.md and the current conversion guide. Establish a 
 Implement a playable slice, then expand within scope. Keep authored maps, balance, visuals and genre rules game-owned. Use genuine Engine services rather than adding an unused import. Preserve the game fantasy through substantive decisions and feedback; do not silently replace mechanics to meet a conflicting standard.
 
 Use games/<slug>/source, build and install metadata. Protect other games from global build churn. Run arcade-validate-it and retain unproven device/browser gates. Integration and release need their respective authorization. Provide the exact candidate, behavior changes, reuse findings, validation and next action.
+
+For new games and scene migrations, follow [the live-scene package contract](../../references/live-scenes.md) through packaging, inspection and per-title qualification.

@@ -12,3 +12,5 @@ Read repository test instructions before executing commands. Run applicable fina
 Record PASS, FAIL, BLOCKED and NOT RUN separately. Bind evidence to commit/hash and environment. Native Canvas, DOM emulation and desktop touch emulation do not establish browser CSS, physical mobile or enjoyable play. Independently review actual results rather than trusting a generator's summary.
 
 Repair only within authorization and rerun affected checks. Return the candidate verdict, exact remaining gates and one next action; do not promote registry pointers or mark accepted merely because npm test passed.
+
+For new games and scene migrations, follow [the live-scene package contract](../../references/live-scenes.md) through packaging, inspection and per-title qualification.
