@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Canopy Catch | Nexus Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14242e;color:#edf1df;font:16px system-ui}main{max-width:680px;margin:auto;padding:18px}h1,p{margin:6px 0 10px}p{line-height:1.4}small,a{color:#bad7db}svg{width:100%;height:auto;display:block;border-radius:8px;margin:10px 0;background:#7e9da6}button{touch-action:none;user-select:none;min-height:46px;border:2px solid #d6dfcf;border-radius:6px;background:#d6efe0;color:#1d3a3a;font:700 14px system-ui;padding:4px}button[aria-pressed=true]{background:#f9d797;border-color:#f9d797}button:focus-visible{outline:2px solid white}button:disabled{opacity:.55}.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:10px 0}#status{min-height:3em}#score{font-variant-numeric:tabular-nums}
+</style><main><small>NEXUS ARCADE / THAW SHIFT</small><h1>Canopy Catch</h1>
+<p>Hold the canopy flat to catch two snow clumps, then tip them into a side basket. Catching a third before unloading breaks the cloth.</p>
+<svg id="yard" viewBox="0 0 600 270" role="img" aria-label="A snow catcher on wheels under a frozen roof, with a basket at each side">
+<path fill="#6b8d96" d="M0 151L90 98l108 53 125-68 140 62 137-43v116H0z"/>
+<path d="M0 49h600v-30H0z" fill="#465968"/><path d="M0 25q50 15 100 0t100 0t100 0t100 0t100 0t100 0" stroke="#ebf4ed" stroke-width="17" fill="none"/>
+<rect x="0" y="222" width="600" height="48" fill="#d9e7da"/>
+<g id="flakes" fill="#fbfff1"></g>
+<path d="M113 207h62l-8 49h-46zm342 0h62l-8 49h-46z" fill="#765b48" stroke="#443d40" stroke-width="3"/>
+<g fill="#eef5dc"><rect id="left-fill" x="122" y="251" width="44" height="0" rx="2"/><rect id="right-fill" x="464" y="251" width="44" height="0" rx="2"/></g>
+<g id="sled"><path d="M-38 233h76M0 135v98" stroke="#36414a" stroke-width="8"/><circle cx="-28" cy="244" r="10" fill="#46505a"/><circle cx="28" cy="244" r="10" fill="#46505a"/>
+<g id="cloth"><path id="fabric" fill="#bfeee4" stroke="#354555" stroke-width="4"/><g id="load" fill="#fffbe4"></g></g></g>
+</svg>
+<div id="score"></div><p id="status" role="status"></p>
+<button id="start">Start (Enter)</button> <button id="restart">Restart (R)</button>
+<div class="controls"><button id="left" aria-pressed="false">Move left (←)</button><button id="right" aria-pressed="false">Move right (→)</button><button id="tipLeft" aria-pressed="false">Tip left (A)</button><button id="tipRight" aria-pressed="false">Tip right (D)</button></div>
+<a href="../">Back to the arcade</a></main><script type="module" src="game.mjs"></script></html>

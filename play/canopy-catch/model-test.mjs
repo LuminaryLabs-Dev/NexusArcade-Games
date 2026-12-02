@@ -1,0 +1,13 @@
+import a from 'node:assert/strict';
+import {initial,step,limit} from './model.mjs';
+const run=(s,n,input={})=>{while(n-->0)s=step(s,input);return s};
+let s=run(initial(),33);a.equal(s.load,2);
+a.ok(step(s,{move:1}).v<step(initial(),{move:1}).v);
+a.equal(run(s,23).last,'overload');
+a.equal(run(s,9,{tip:1}).last,'spill');
+s=run(run(s,5,{move:-1}),9,{tip:-1});a.deepEqual(s.delivered,[2,0]);a.equal(s.load,0);
+s=run(s,23,{move:1});s=run(s,119-s.tick);a.equal(s.load,2);
+s=run(s,8,{tip:1});a.equal(s.last,'both baskets');a.deepEqual(s.delivered,[2,2]);a.equal(s.tick,126);
+a.equal(run(run(initial(),60,{move:1}),limit).last,'thaw ended');
+a.deepEqual(initial().delivered,[0,0]);
+console.log('Both baskets fill at tick 126; burden, overload and misplaced spill verified.');
