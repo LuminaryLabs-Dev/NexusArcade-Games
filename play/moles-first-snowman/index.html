@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Mole’s First Snowman | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#1d283d;color:#fbf4e6;font:1rem system-ui}main{max-width:810px;margin:auto;padding:16px}h1{font:clamp(1.9rem,7vw,3.65rem) Georgia;margin:.12em 0}small{color:#eacb98;letter-spacing:.14em}p{margin:.65em 0}svg{display:block;width:100%;height:auto;border:1px solid #a2adbf;border-radius:10px;background:#344465}svg text{font:750 17px system-ui;fill:#fff2d7;text-anchor:middle;paint-order:stroke;stroke:#334362;stroke-width:3px}.bar{display:flex;flex-wrap:wrap;gap:6px;margin:.65em 0}button{min-height:46px;padding:7px 11px;border:1px solid #a1aabd;border-radius:7px;background:#444f6b;color:#fff1d6;font:750 1rem system-ui;touch-action:manipulation;cursor:pointer}button:disabled{opacity:.45}button:focus-visible{outline:3px solid #ffcf8b}#status{font-weight:750}#readout{color:#d3e4f1}a{color:#ffd492}
+</style><main><small>NEXUS ARCADE · UNDER THE SNOW</small><h1>The Mole’s First Snowman</h1>
+<p>Pack snow through the tunnels. When base, torso and head all feel firm, present your sculpture. Pack from the bottom up: a layer needs more support below it than it weighs.</p>
+<svg id="scene" viewBox="0 0 650 329" role="img" aria-label="A snow bank with three underground tunnels, a mole and a view of the snowman when allowed">
+<defs><linearGradient id="winter" x2="0%" y2="100%"><stop stop-color="#9baec7"/><stop offset="1" stop-color="#e1eaf0"/></linearGradient><pattern id="ice" width="21" height="30" patternUnits="userSpaceOnUse"><path d="M2 8h3m8 15h2" stroke="#a4b4d3" stroke-opacity=".36" stroke-width="2"/></pattern></defs>
+<rect width="650" height="164" fill="url(#winter)"/>
+<path d="M0 119q163-42 325 6 157-50 325-7v55H0Z" fill="#b8cde4"/><path d="M0 142q158 5 325-3 155 8 325 3v187H0Z" fill="#516688"/>
+<rect y="146" width="650" height="183" fill="url(#ice)"/>
+<g id="above"></g><g id="tunnels"></g><g id="mole"><ellipse cy="2" rx="25" ry="14" fill="#746070" stroke="#eed0ad" stroke-width="2"/><path d="M8-2q10-8 23 5l-21 9Z" fill="#dbac9c"/><circle cx="17" cy="-2" r="2.5" fill="#342f44"/><path d="M25 3l12-6m-12 9 13 3" stroke="#efd8b8" fill="none" stroke-linecap="round"/></g>
+</svg>
+<p id="status" role="status"></p><p id="readout"></p>
+<div class="bar"><button id="left">← Tunnel</button><button id="right">Tunnel →</button><button id="pack">Pack</button><button id="release">Release</button><button id="peek">Peek</button><button id="brace">Brace rim</button><button id="present">Present</button><button id="restart">Restart</button></div>
+<p>← / → select, ↑ packs, ↓ releases, P peeks once, B braces, Enter presents, R restarts. An unbraced peek melts one unit from the base. <a href="../">Arcade</a></p></main><script type="module" src="./game.mjs"></script></html>

@@ -1,0 +1,14 @@
+import a from 'node:assert/strict';
+import {fresh,advance,feel} from './model.mjs';
+const play=(...keys)=>keys.reduce(advance,fresh());
+const make=['pack','right','pack','pack','right','pack','pack'];
+const direct=play(...make,'present');a.equal(direct.phase,'won');
+a.equal(play('right','right','pack').last,'collapse');
+const early=play('peek');a.deepEqual(early.snow,[2,1,0]);a(early.show);a.equal(early.stock,7);
+a.equal(play('peek','pack',...make,'present').phase,'won');
+a.equal(play(...make,'peek').last,'collapse');
+a.equal(play(...make,'brace','peek','present').phase,'won');
+a.equal(play('present').last,'wrong');a(!play('present').show);
+a.equal(play(...Array(11).fill('present')).last,'budget');
+a.deepEqual(feel(direct),['Firm','Firm','Firm']);
+console.log('Standing profile, early peek repair, late erosion, braced peek, unsupported pack and budget proved.');

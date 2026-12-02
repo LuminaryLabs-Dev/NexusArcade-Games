@@ -1,0 +1,15 @@
+{
+  "coldLaunch": true,
+  "noInputNoStart": true,
+  "keyboardSnowman": true,
+  "touchSnowman": true,
+  "hiddenBeforePeek": true,
+  "unsupportedCollapses": true,
+  "earlyPeekRepair": true,
+  "bracedPeekSafe": true,
+  "moveBudget": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "158.0.8127.0"
+}
