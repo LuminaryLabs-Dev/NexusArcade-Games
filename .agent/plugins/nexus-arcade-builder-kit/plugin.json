@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "nexus-arcade-builder-kit",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Load, inspect, plan, build, review and register Nexus Arcade games through an evidence-bound repair loop.",
   "author": {
     "name": "Luminary Labs"

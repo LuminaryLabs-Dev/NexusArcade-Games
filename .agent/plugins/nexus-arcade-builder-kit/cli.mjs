@@ -31,7 +31,8 @@ export async function treeHash(root){
 function git(root,args){return execFileSync('git',['-C',root,...args],{encoding:'utf8',maxBuffer:4*1024*1024}).trim();}
 async function within(root,relative){
  if(typeof relative!=='string'||!relative||path.isAbsolute(relative)||relative.split(/[\\/]/).includes('..'))throw Error('Unsafe evidence path.');
- const full=await realpath(path.join(root,relative));if(!full.startsWith(root+path.sep))throw Error('Evidence escaped repository.');return full;
+ const canonicalRoot=await realpath(root);
+ const full=await realpath(path.join(canonicalRoot,relative));if(!full.startsWith(canonicalRoot+path.sep))throw Error('Evidence escaped repository.');return full;
 }
 async function evidence(root,paths){
  if(!Array.isArray(paths)||!paths.length)throw Error('Specific evidence files are required.');
