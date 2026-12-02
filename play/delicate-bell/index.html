@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Delicate Bell | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#20212e;color:#fff1d5;font:1rem system-ui}main{max-width:820px;margin:auto;padding:16px}h1{font:clamp(2.2rem,9vw,4rem) Georgia;margin:.12em 0}small{color:#f7c891;letter-spacing:.14em}p{margin:.65em 0}svg{display:block;width:100%;height:auto;border:1px solid #9991a7;background:#343447;border-radius:10px}svg text{font:750 17px system-ui;fill:#fff3d6;text-anchor:middle;paint-order:stroke;stroke:#363448;stroke-width:3px}.bar{display:flex;flex-wrap:wrap;gap:6px;margin:.65em 0}button{min-height:46px;padding:7px 11px;border-radius:7px;border:1px solid #958da3;background:#49465d;color:#fff2db;font:750 1rem system-ui;touch-action:manipulation;cursor:pointer}button:disabled{opacity:.42}button:focus-visible{outline:3px solid #ffd88d}.quiet{background:#e9c889;color:#2d292f}a{color:#ffcf84}#status{font-weight:750}#forecast{color:#f2d49f}
+</style><main><small>NEXUS ARCADE · QUIET CROSSING</small><h1>Delicate Bell</h1>
+<p>Carry a sleeping kid over six ledges. Angle your head to counter the slope and keep the clapper centered. Three rings wake the kid. Waiting settles the clapper but spends a beat.</p>
+<svg id="scene" viewBox="0 0 660 310" role="img" aria-label="Six mountainside ledges with a goat carrying a sleeping kid and an enlarged bell readout">
+<defs><linearGradient id="dusk" x2="0%" y2="100%"><stop stop-color="#625a75"/><stop offset="1" stop-color="#28283e"/></linearGradient></defs>
+<rect width="660" height="310" fill="url(#dusk)"/><circle cx="144" cy="59" r="24" fill="#ecd4b1" opacity=".65"/>
+<path d="M0 196 116 125 213 210 344 126 497 184 570 115 660 169v141H0Z" fill="#403d5b"/>
+<path d="M0 234l140-64 74 41 105-46 88 67 116-53 137 46v85H0Z" fill="#37354d"/>
+<g id="ridge"></g><g id="hills"></g><g id="shelter"></g>
+<g id="goat"><path d="M-33-31q-9-13-12-8M-24-16l-3 15m24-16 3 15m8-17 5 16" stroke="#f3dcb8" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-36-33q10-10 29-7l16 6 3 13-13 5h-27q-11-3-8-17" fill="#dfbd9f" stroke="#fff0cf" stroke-width="2"/><path d="M-33-40q7-17 18-14 7 1 10 10l-4 6Z" fill="#af8a9b" stroke="#ecd3ca" stroke-width="2"/><path d="M-29-43q-5-4-1-7 4-2 7 2" fill="#e8bfab"/><g id="head"><path d="M7-26 11-45 20-51 33-45 37-40 33-35H22l-6 8Z" fill="#e7cbaa" stroke="#fff0cf" stroke-width="2"/><path d="M13-46q-2-10 4-13m3 7 6-10" fill="none" stroke="#f3dcb8" stroke-width="2"/><circle cx="27" cy="-44" r="1.7" fill="#342b33"/><path d="M14-29h7l3 9H11Z" fill="#f0c581"/></g></g>
+<g transform="translate(552 56)"><path d="M-23 19q9-8 9-22a14 14 0 0 1 28 0q0 14 9 22Z" fill="#3b3749" stroke="#f0d29d" stroke-width="3"/><line id="clapper" x1="0" y1="-4" y2="16" stroke="#ead0a3" stroke-width="3"/><circle id="clapper-ball" cy="17" r="4" fill="#f5cc8e"/><text y="43" id="bell-label"></text></g>
+</svg>
+<p id="status" role="status"></p><p id="forecast"></p>
+<div class="bar"><button id="down">Head down</button><button id="up">Head up</button><button id="step">Step</button><button id="wait">Wait</button><button id="restart">Restart</button></div>
+<p>↑ / ↓ aim, Space steps, W waits, R restarts. <a href="../">Arcade</a></p></main><script type="module" src="./game.mjs"></script></html>

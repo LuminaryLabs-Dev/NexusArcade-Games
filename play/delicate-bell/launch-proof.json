@@ -1,0 +1,15 @@
+{
+  "coldLaunch": true,
+  "noInputNoStart": true,
+  "keyboardQuietFinish": true,
+  "touchQuietFinish": true,
+  "forecastsMatch": true,
+  "waitDamps": true,
+  "neutralHeadWakes": true,
+  "beatBudget": true,
+  "repeatDoesNotAdvance": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "158.0.8127.0"
+}
