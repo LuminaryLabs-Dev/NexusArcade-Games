@@ -16,3 +16,5 @@ Resolve the explicit repository and game identity, then read its AGENTS.md and .
 Read ../../references/workflow.md for canonical guides and stage boundaries. The plugin may be installed in a cache, so resolve the user's repository explicitly; never assume the plugin's directory is the working repository. The inspect helpers are read-only. The builder CLI can execute approved work through its configured worker; read ../../references/cli.md first. Always use arcade-load-it before building. Route inspection/planning through arcade-plan-it, implementation through arcade-build-it, quality through arcade-quality-it and registration through arcade-register-it.
 
 A plugin invocation does not grant permission to write repositories, sheets, install plugins, send messages or publish. Return actual findings, exact evidence limits and one next action. Raw ideas, curated prompts, candidate source, accepted games and public releases are different states.
+
+Never clone repositories or modify deployment files, including YAML and CI workflows. Use the GitHub connector for remote game additions and updates. See ../../references/integration.md.

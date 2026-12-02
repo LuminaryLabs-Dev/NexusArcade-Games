@@ -6,6 +6,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 import { inspectGame } from './scripts/inspect-game.mjs';
 
+import { protectedPath } from './scripts/game-path-policy.mjs';
+
 export const NAME='nexus-arcade-builder-kit';
 export const PLUGIN='.agent/plugins/'+NAME;
 export const STAGES=['inspect','plan','implement','verify','quality','register','complete'];
@@ -96,7 +98,7 @@ export async function candidateDigest(state){
  return sha(JSON.stringify(report.files));
 }
 export function nextRequest(state){
- return {schemaVersion:1,plugin:NAME,stage:state.stage,cycle:state.cycle,repo:state.repo,engineRoot:state.engineRoot,engineCommit:state.engineCommit,game:state.game,intent:state.intent,authorityReference:state.config.authorityReference,allowedPaths:state.config.allowedPaths||[`games/${state.game}/`,`tests/${state.game}.test.mjs`],artifacts:state.artifacts,previousFindings:state.history.filter(x=>x.result==='fail').slice(-3),instructions:{
+ return {repositoryPolicy:'Never clone repositories. Use the GitHub connector for remote content and integration. Never change deployment configuration or YAML files.',schemaVersion:1,plugin:NAME,stage:state.stage,cycle:state.cycle,repo:state.repo,engineRoot:state.engineRoot,engineCommit:state.engineCommit,game:state.game,intent:state.intent,authorityReference:state.config.authorityReference,allowedPaths:state.config.allowedPaths||[`games/${state.game}/`,`tests/${state.game}.test.mjs`],artifacts:state.artifacts,previousFindings:state.history.filter(x=>x.result==='fail').slice(-3),instructions:{
  inspect:'Read the installed plugin and actual Engine source. Return status:complete, engineCommit and a nonempty mapping array of responsibility/owner/source/decision/evidence. Do not implement yet.',
  plan:'Preserve the whole intent. Map each game subsystem to verified Core or Kit exports, or game-specific ownership. Return status:complete, engineCommit and nonempty steps plus acceptance criteria. Do not invent APIs or change Core without separate authority.',
  implement:'Implement the scoped game and tests using the approved mapping. Preserve existing features. Return status:complete and evidencePaths for actual changed source. Do not register, publish, or alter unrelated products.',
@@ -186,7 +188,7 @@ async function dirtySnapshot(repo){
 }
 function scopeViolations(before,after,state){
  const allowed=state.config.allowedPaths||[`games/${state.game}/`,`tests/${state.game}.test.mjs`];
- return [...new Set([...Object.keys(before),...Object.keys(after)])].filter(p=>before[p]!==after[p]&&!allowed.some(a=>p===a||p.startsWith(a.endsWith('/')?a:a+'/'))&&!p.startsWith(`.agent/runs/${state.run}/evidence/`)&&!new RegExp(`^\\.agent/runs/${state.run}/cycle-[0-9]+-[a-z-]+-result\\.json$`).test(p));
+ return [...new Set([...Object.keys(before),...Object.keys(after)])].filter(p=>before[p]!==after[p]&&(protectedPath(p)||(!allowed.some(a=>p===a||p.startsWith(a.endsWith('/')?a:a+'/'))&&!p.startsWith(`.agent/runs/${state.run}/evidence/`)&&!new RegExp(`^\\.agent/runs/${state.run}/cycle-[0-9]+-[a-z-]+-result\\.json$`).test(p))));
 }
 export async function main(argv){
  const {command,o}=parse([...argv]);if(command==='help'||!command){console.log('Commands: bootstrap --repo R --home H [--codex PATH]; init --repo R --engine E --game G --run ID --intent FILE --config FILE; next/status --repo R --run ID; submit --repo R --run ID --report FILE; run --repo R --run ID [--worker FILE]; resume --repo R --run ID [--max-cycles N]; authorize --repo R --run ID --approval FILE; cancel --repo R --run ID. See references/cli.md.');return;}

@@ -13,4 +13,4 @@ Candidate integration is separate from immutable registry promotion, deployment,
 
 Verify the expected remote commit and file content after integration. Record only authorized handoff/ticket/sheet changes. Return commit, game identity, performed checks, missing release gates and next action.
 
-For game additions and updates on main, use the catalog-progress.mjs preview and connector steps in ../../references/integration.md. Report the fetched main count toward 1,000 after readback.
+Never clone repositories or modify deployment files, including YAML and CI workflows. Use the GitHub connector for remote game additions and updates. See ../../references/integration.md.
