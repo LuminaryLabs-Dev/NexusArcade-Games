@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>After You</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#241a22;color:#fff0d2;font:16px system-ui}main{max-width:735px;margin:auto;padding:14px}h1{font-size:clamp(29px,7vw,49px);margin:.2em 0}a{color:#ffc693}p{margin:.5em 0}svg{display:block;width:100%;border:2px solid #825f60;border-radius:10px;background:#382731}.rows{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0}button{font:inherit;min-height:45px;padding:7px 12px;border-radius:7px;border:1px solid #935f58;background:#573c41;color:#fff0d2;touch-action:none;user-select:none}button:active,button[aria-pressed=true]{background:#926948}button:disabled{opacity:.45}#status{min-height:3em}small{color:#f4d1b7}strong{color:#ffe0aa}
+</style>
+<main><a href="../">All games</a><h1>After You</h1><p>Drive Amber first. On the replay, drive Blue and take turns holding the gates for each other.</p>
+<svg id="scene" viewBox="0 0 104 64" role="img" aria-label="Two bakery delivery lanes with pressure plates, trays and gates">
+<defs><pattern id="tiles" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M6 0H0V6" fill="none" stroke="#614452" stroke-width=".2"/></pattern></defs><rect width="104" height="64" fill="url(#tiles)"/>
+<path d="M2 21H99M2 46H99" stroke="#7c616d" stroke-width="7" stroke-linecap="round"/><path d="M2 21H99M2 46H99" stroke="#533e4b" stroke-width=".4" stroke-dasharray="2 1"/>
+<text x="4" y="11" fill="#ffcc87" font-size="4" font-weight="bold">AMBER</text><text x="4" y="36" fill="#a9e8ff" font-size="4" font-weight="bold">BLUE</text>
+<path d="M26.5 27V54H39M60.5 52V32H71V26" fill="none" stroke="#a98778" stroke-width=".45" stroke-dasharray="1 .8"/>
+<path d="M95 16V26M95 41V51" stroke="#e5d1ad" stroke-width=".9" stroke-dasharray="1 1"/><text x="82" y="57" fill="#e5d1ad" font-size="3.4">DELIVERY</text>
+<g id="hardware"></g><g id="carts"></g></svg>
+<p><strong id="phase">Ready to record</strong> <span id="timer"></span></p><p id="status">Start recording, then drive Amber onto the first plate and brake.</p>
+<div class="rows"><button id="start">Record Amber</button><button id="handoff" disabled>Play with recording</button><button id="restart">Restart</button></div>
+<div class="rows"><button id="back">Reverse</button><button id="forward">Drive</button><button id="brake">Brake</button></div>
+<small>Hold arrows to drive, Space to brake. Enter records or plays a ready recording. R restarts.</small></main>
+<script type="module" src="./game.mjs"></script></html>
