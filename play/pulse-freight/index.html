@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pulse Freight | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{background:#211e25;color:#fff2d6;margin:0;font:1rem system-ui}main{max-width:830px;padding:16px;margin:auto}h1{font:clamp(2.1rem,8vw,4rem) Georgia;margin:.12em 0}small{color:#ffca80;letter-spacing:.14em}p{margin:.7em 0}svg{display:block;width:100%;height:auto;border-radius:10px;background:#382d3a;border:1px solid #8d7680}svg text{font:700 20px system-ui;text-anchor:middle;fill:#fff2d8}svg .crate-letter{fill:#29232d}.bar{display:flex;flex-wrap:wrap;gap:7px;margin:.7em 0}button{min-height:46px;padding:7px 12px;border-radius:7px;border:1px solid #9b8290;background:#53414e;color:#fff1d2;font:700 1rem system-ui;touch-action:manipulation;cursor:pointer}button:focus-visible{outline:3px solid #f6c375}button:disabled{opacity:.45}#pulse,.on-chute{background:#efba73;color:#302330}a{color:#f0c082}#status{font-weight:bold}#readout{color:#ffe0a5}
+</style><main><small>NEXUS ARCADE · CAPACITOR SORT</small><h1>Pulse Freight</h1>
+<p>Deliver A, B and C to their matching chutes. One pulse moves every crate still on the belt. Use the dashed stops to line up each drop. Overshoot a chute and the run is over.</p>
+<svg id="scene" viewBox="0 0 730 250" role="img" aria-label="A conveyor with three colored crates, aligned lettered chutes, and projected stops">
+<defs><pattern id="steel" width="45" height="42" patternUnits="userSpaceOnUse"><path d="M2 0v42M0 0h45" fill="none" stroke="#867184" opacity=".35"/></pattern></defs>
+<rect width="730" height="250" fill="url(#steel)"/>
+<path d="M0 39H730m0 203H0" stroke="#a58886" stroke-width="3"/><path d="M10 88H710V126H10Z" fill="#25252f" stroke="#937886" stroke-width="3"/>
+<g id="belt"></g><g id="chutes"></g><g id="ghosts"></g><g id="crates"></g>
+</svg>
+<p id="status" role="status"></p><p id="readout"></p>
+<div class="bar"><button id="less">− Charge</button><button id="more">+ Charge</button><button id="pulse">Pulse</button><button id="unload">Unload</button><button id="restart">Restart</button></div>
+<p>← / → adjust charge, Space pulses, E unloads, R restarts. <a href="../">Arcade</a></p></main><script type="module" src="./game.mjs"></script></html>

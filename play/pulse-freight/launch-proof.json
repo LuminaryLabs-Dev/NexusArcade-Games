@@ -1,0 +1,15 @@
+{
+  "coldLaunch": true,
+  "noInputNoStart": true,
+  "keyboardFivePulseWin": true,
+  "touchFivePulseWin": true,
+  "lastPulseCanWin": true,
+  "previewMatchesCommit": true,
+  "unloadOnlyWhenAligned": true,
+  "overrun": true,
+  "timeout": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "158.0.8127.0"
+}
