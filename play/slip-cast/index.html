@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Slip Cast</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#15212c;color:#e9f7fa;font:16px system-ui}main{max-width:730px;margin:auto;padding:14px}a{color:#a7e2eb}h1{font-size:clamp(28px,6vw,48px);margin:.2em 0}p{margin:.45em 0}svg{width:100%;display:block;border-radius:10px;border:2px solid #7da2af}.row{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0}button{font:inherit;min-height:45px;padding:7px 12px;background:#274456;color:#e9f7fa;border:1px solid #7399a4;border-radius:7px;touch-action:none;user-select:none}button:active,button[aria-pressed=true]{background:#576849}button:disabled{opacity:.48}small{color:#c2dce3}#status{min-height:2.65em}#sweep{flex:1;max-width:190px}</style>
+<main><a href="../">All games</a><h1>Slip Cast</h1><p>Curl around the guard and stop inside the house. Sweeping keeps the stone moving and makes it curl less.</p>
+<svg id="scene" viewBox="0 0 105 60" role="img" aria-label="Curling rink, stone, guard and scoring house">
+<defs><pattern id="ice" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#abc8d0" stroke-opacity=".38" stroke-width=".16"/></pattern></defs>
+<rect width="105" height="60" fill="#d9eaed"/><rect width="105" height="60" fill="url(#ice)"/>
+<rect x="54" width="22" height="60" fill="#f0db97" opacity=".5"/><path d="M54 0V60M76 0V60" stroke="#96783f" stroke-width=".36" stroke-dasharray="1.5 1"/><path d="M0 31H105" stroke="#8aaeb9" stroke-width=".22" stroke-dasharray="1 1"/>
+<circle cx="85" cy="30" r="5.5" fill="#315b76"/><circle cx="85" cy="30" r="4" fill="#f9f6e8"/><circle cx="85" cy="30" r="2.35" fill="#d97759"/><circle cx="85" cy="30" r="1" fill="#f9f6e8"/>
+<text x="65" y="8" text-anchor="middle" font-size="3.2" font-weight="bold" fill="#654c23">SWEEP ZONE</text>
+<path id="trail" fill="none" stroke="#38879a" stroke-width=".42" opacity=".65"/><path id="aim" fill="none" stroke="#285c77" stroke-width=".45" stroke-dasharray="1 .55"/>
+<g id="guard"><circle r="2.35" fill="#454958" stroke="#242c36" stroke-width=".4"/><path d="M-1.25 0H1.25" stroke="#adb9c5" stroke-width=".58"/></g>
+<g id="stone"><circle r="2.35" fill="#b24b31" stroke="#681e23" stroke-width=".4"/><path d="M-1.3 0H1.3" stroke="#fff3d0" stroke-width=".62"/></g>
+<path id="brush" d="M-2 0H2M-1 0L-3 3M0 0L-1 3M1 0L1 3" stroke="#8c6a32" stroke-width=".53" fill="none" visibility="hidden"/></svg>
+<p id="status">Aim slightly above the dark guard with clockwise spin, then sweep through the yellow stretch.</p>
+<div class="row"><button id="up">Aim up</button><button id="down">Aim down</button><button id="spin">Clockwise</button><button id="launch">Release</button></div>
+<div class="row"><button id="sweep" disabled aria-pressed="false">Hold to sweep</button><button id="restart">Restart</button></div>
+<small>Arrow keys aim up or down. Q flips spin, Enter releases, hold Space to sweep, R restarts.</small></main><script type="module" src="./game.mjs"></script></html>
