@@ -1,0 +1,12 @@
+import a from 'node:assert/strict';
+import {cross,initial,reef,step,limit} from './model.mjs';
+const run=(s,n,x=0,y=0)=>{while(n-->0)s=step(s,x,y);return s};
+const idle=run(initial(),limit);a.equal(idle.fed,0);a.equal(idle.phase,'lost');
+a.ok(run(initial(),35,1,0).x<=reef.lo-1.2);
+a.deepEqual(cross(50,44,51,30,1.2),[51,35.2]);
+const tooFar=run(run(initial(),15,0,-1),40,1,0);a.ok(tooFar.fish.some(f=>Math.hypot(tooFar.x-f.x,tooFar.y-f.y)>=27&&Math.hypot(f.vx,f.vy)<.02));
+let s=initial();
+for(const seq of [[12],[10,0,-1],[33,1],[12],[17,0,1],[40]])s=run(s,...seq);
+a.equal(s.fed,3);a.equal(s.phase,'won');a.ok(s.tick<limit);
+a.equal(initial().fed,0);a.equal(initial().x,28);
+console.log('Lead through the reef and feed all three; wall, idle and lost following verified.');

@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Feed Ring | Nexus Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#102327;color:#f2f1e5;font:16px system-ui}main{max-width:620px;margin:auto;padding:16px}h1{margin:4px 0}p{margin:7px 0;line-height:1.35}small,a{color:#b7ddce}svg{width:100%;height:auto;display:block;margin:10px 0;border-radius:8px;background:#175458}button{touch-action:none;user-select:none;min-height:44px;border:1px solid #8fbfb7;border-radius:6px;background:#cce8da;color:#173636;font:700 14px system-ui;padding:4px 8px}button[aria-pressed=true]{background:#ffcf82}button:focus-visible{outline:2px solid white}.bar{display:flex;gap:6px;margin-top:7px}.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-width:320px;margin:8px 0}#up{grid-column:2}#left{grid-column:1;grid-row:2}#down{grid-column:2;grid-row:2}#right{grid-column:3;grid-row:2}button:disabled{opacity:.55}
+</style><main><small>NEXUS ARCADE / REEF TANK</small><h1>Feed Ring</h1><p>Guide the lure through the reef gap and bring all three fish into the feeding ring. Pause when a fish falls behind.</p>
+<svg id="tank" viewBox="0 0 600 370" role="img" aria-label="Three fish follow a lure through a coral gap to a ring">
+<defs><pattern id="sand" width="50" height="34" patternUnits="userSpaceOnUse"><path d="M1 23l13-3m29-9 6 2" fill="none" stroke="#327579" stroke-width="2" opacity=".6"/></pattern></defs>
+<rect width="600" height="370" fill="url(#sand)"/>
+<g fill="#987465" stroke="#4b4f4b" stroke-width="4"><rect x="282" y="-6" width="48" height="130" rx="9"/><rect x="282" y="204" width="48" height="174" rx="9"/></g>
+<g fill="#bf9680" opacity=".8"><circle cx="297" cy="60" r="9"/><circle cx="318" cy="96" r="7"/><circle cx="306" cy="228" r="10"/><circle cx="298" cy="280" r="8"/><circle cx="319" cy="332" r="7"/></g>
+<ellipse id="schoolRange" cx="168" cy="222" rx="162" ry="100" fill="none" stroke="#a9d6b9" stroke-width="2" stroke-dasharray="5 7" opacity=".36"/>
+<ellipse id="feeder" cx="486" cy="266.4" rx="48" ry="29.6" fill="#c7db934a" stroke="#e7e99d" stroke-width="4" stroke-dasharray="8 4"/>
+<text x="486" y="311" fill="#e7e99d" text-anchor="middle" font-size="16">FEED RING</text>
+<g id="fish"></g><g id="lure"><circle r="8" fill="#f6d480" stroke="#423d32" stroke-width="3"/><circle r="2.5" fill="#fff2c1"/></g>
+</svg>
+<div id="meter"></div><p id="note" role="status"></p>
+<div class="bar"><button id="start">Start (Enter)</button><button id="restart">Restart (R)</button></div>
+<div class="controls"><button id="up" aria-pressed="false" aria-label="Up">↑</button><button id="left" aria-pressed="false" aria-label="Left">←</button><button id="down" aria-pressed="false" aria-label="Down">↓</button><button id="right" aria-pressed="false" aria-label="Right">→</button></div>
+<a href="../">Back to the arcade</a></main><script type="module" src="game.mjs"></script></html>
