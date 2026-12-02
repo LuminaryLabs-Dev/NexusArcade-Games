@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moving Horizon | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#142828;color:#fcf0ce;font:1rem system-ui}main{max-width:790px;margin:auto;padding:16px}h1{font:clamp(2rem,8vw,4rem) Georgia;margin:.08em 0}small{letter-spacing:.13em;color:#edc284}p{color:#dde9d0;margin:.55em 0}svg{width:100%;height:auto;display:block;border:1px solid #7eafa0;border-radius:15px;background:#193d39}.bar{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}button{font:inherit;font-weight:750;min-height:48px;padding:6px 13px;border-radius:7px;border:1px solid #85ae9a;color:#fdf0c8;background:#2c4e48;cursor:pointer}button:disabled{opacity:.55}.held,#start{background:#d5e6ac;color:#223b30}button:focus-visible{outline:3px solid #ffe294}#up,#down{touch-action:none;user-select:none}#status{font-weight:bold}a{color:#f4cb89}
+</style><main><small>NEXUS ARCADE · REED COURIER</small><h1>Moving Horizon</h1>
+<p>Fly through three reed gaps. Line up early using the slow, wide view, then check your approach in the fast, short view. Hold Rise or Dive to steer.</p>
+<svg id="scene" viewBox="0 0 650 332" role="img" aria-label="A live dragonfly and two views that refresh at different speeds">
+<defs><linearGradient id="air" x2="0" y2="100%"><stop stop-color="#b8cdae"/><stop offset="1" stop-color="#6eac96"/></linearGradient><linearGradient id="water" x2="0" y2="100%"><stop stop-color="#a8c3a5"/><stop offset="1" stop-color="#6b9c88"/></linearGradient><clipPath id="top"><rect x="14" y="40" width="622" height="159" rx="8"/></clipPath><clipPath id="bottom"><rect x="14" y="239" width="622" height="79" rx="8"/></clipPath></defs>
+<g font-family="system-ui" font-weight="700" font-size="18" fill="#ffe9ae"><text x="15" y="27" id="near-label"></text><text x="15" y="226" id="far-label"></text></g>
+<rect x="14" y="40" width="622" height="159" rx="8" fill="url(#air)"/><rect x="14" y="239" width="622" height="79" rx="8" fill="url(#water)"/>
+<g clip-path="url(#top)"><path d="M14 151L101 109 157 139 231 94 328 148 434 91 500 130 572 112 636 142V199H14Z" fill="#789d82" opacity=".61"/>
+<g id="near"></g><g id="fly"><path d="M3 0C-10-22-27-21-20-8L-6 0C-20 5-24 18-12 16L4 2M4 0C13-14 22-13 16-4L6 1C16 6 18 12 10 11L4 2" fill="#e3f5d0" fill-opacity=".87" stroke="#50786c"/><path d="M-13 2Q1-1 15-2" stroke="#23574f" stroke-width="6" stroke-linecap="round"/><circle cx="15" cy="-2" r="4.5" fill="#e8a451" stroke="#36574d" stroke-width="1.5"/></g></g>
+<g clip-path="url(#bottom)"><path d="M14 302H636" stroke="#e2dab0" stroke-dasharray="90 12" opacity=".25"/><g id="far"></g><circle id="ghost" r="5" fill="#1f5d55" stroke="#f8e4a1" stroke-width="2"/></g></svg>
+<p id="status" role="status"></p>
+<div class="bar"><button id="start">Start flight</button><button id="up">↑ Rise</button><button id="down">↓ Dive</button><button id="restart">Restart</button></div>
+<p>Enter starts. Hold ↑ or ↓ to steer. R restarts. <a href="../">Arcade</a></p></main><script type="module" src="./game.mjs"></script></html>
