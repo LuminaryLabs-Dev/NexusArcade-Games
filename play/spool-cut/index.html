@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spool Cut</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#191418;color:#fff1d2;font:16px system-ui}main{max-width:720px;margin:auto;padding:12px}a{color:#ffc78e}h1{font-size:clamp(28px,6vw,48px);margin:.2em 0}p{margin:.4em 0}svg{width:100%;display:block;border:2px solid #70514d;border-radius:10px}button{font:inherit;min-height:45px;background:#453237;color:#fff1d2;border:1px solid #86615a;border-radius:8px;padding:7px 11px;touch-action:none;user-select:none}button:active{background:#7a514a}button:disabled{opacity:.5}.buttons{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}#pad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;max-width:330px;margin-top:8px}#status{min-height:2.5em}meter{width:125px;vertical-align:middle}small{display:block;margin-top:.6em;color:#f1c6aa}
+</style>
+<main><a href="../">All games</a><h1>Spool Cut</h1><p>Steer through both eyelets. Feed thread on the long turns. Cut while snug at the clasp.</p>
+<svg id="scene" viewBox="0 0 106 62" role="img" aria-label="A sewing shuttle, two eyelets, and a finish clasp">
+<defs><pattern id="weave" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M0 0H2M0 0V2" stroke="#594145" stroke-width=".15"/></pattern></defs><rect width="106" height="62" fill="#34252b"/><rect width="106" height="62" fill="url(#weave)"/>
+<path d="M7 32L33 22L64 43L95 32" stroke="#997264" stroke-width=".4" fill="none" stroke-dasharray="1 1"/>
+<g id="marks"></g><path id="thread" fill="none" stroke-width=".72" stroke-linecap="round"/><circle cx="7" cy="32" r="3.1" fill="#c08a58" stroke="#ffdaad" stroke-width=".5"/><path id="shuttle" d="M-2.3 -1.45H1.55L3.3 0L1.55 1.45H-2.3Z" fill="#fff1d2" stroke="#4e301b" stroke-width=".42"/></svg>
+<p><label for="meter">Tension</label> <meter id="meter" min="-5" max="5.8" low=".25" high="4.9" optimum="2.5" value="-5"></meter> <strong id="tension">Slack</strong></p><p id="status">The shuttle advances on its own. Line it up with the first brass eyelet.</p>
+<div class="buttons"><button id="start">Start</button><button id="cut" disabled>Cut</button><button id="restart">Restart</button></div>
+<div id="pad"><button id="up">Up</button><button id="upfeed">Up + Feed</button><button id="down">Down</button><button id="downfeed">Down + Feed</button><button id="feed">Feed</button></div>
+<small>Keyboard: W/S or arrows steer, hold Space to feed, X cuts, Enter starts, R restarts. On touch, hold a direction or feed button, release to coast.</small></main>
+<script type="module" src="./game.mjs"></script></html>
