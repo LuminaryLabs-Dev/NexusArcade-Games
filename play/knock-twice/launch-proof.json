@@ -1,0 +1,15 @@
+{
+  "coldLaunch": true,
+  "keyboardWin": true,
+  "touchWin": true,
+  "decoyFixed": true,
+  "chamberChanges": true,
+  "wrongChoice": true,
+  "knockExhaustion": true,
+  "audioScheduleMatches": true,
+  "mutedTouchWin": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "158.0.8127.0"
+}

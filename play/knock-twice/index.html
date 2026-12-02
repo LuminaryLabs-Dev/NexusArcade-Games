@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Knock Twice | Nexus Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111b22;color:#ebe9df;font:16px system-ui}main{max-width:650px;margin:auto;padding:18px}small,a{color:#bce0d6}h1{margin:4px 0}p{margin:8px 0;line-height:1.35}button{font:700 14px system-ui;padding:7px;border:1px solid #8caaa6;border-radius:5px;min-height:46px;background:#cbdfd5;color:#18292b;cursor:pointer}button:focus-visible{outline:2px solid #fff}button:disabled{opacity:.55}.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0}.sub{display:flex;gap:8px}svg{width:100%;height:auto;display:block;background:#233238;border-radius:8px;margin:11px 0}#message{min-height:2.7em}#trace{display:grid;gap:6px;margin-top:8px}.trace-row{display:grid;grid-template-columns:6ch 1fr 6ch;align-items:center;gap:6px}.line{height:14px;position:relative;background:#32474b;border-radius:3px}.line i{position:absolute;width:4px;height:14px;background:#ffce90;border-radius:2px}.panel{fill:#283c3f;stroke:#637770;stroke-width:3}.panel.active{fill:#597169;stroke:#f9ce92}.panel.open{fill:#b6dfba;stroke:#b6dfba}
+</style><main><small>NEXUS ARCADE / SERVICE CORRIDOR</small><h1>Knock Twice</h1>
+<p>Find the hollow panel. Two panels make a second tap, but only the hollow one changes its delay between high and low knocks.</p>
+<svg id="wall" viewBox="0 0 550 195" role="img" aria-label="Five service panels, with a lamp on the selected panel">
+<path fill="#1e2b30" d="M0 147h550v48H0zM0 0h550v23H0z"/>
+<g id="panels"></g><circle id="lamp" cx="59" cy="68" r="12" fill="#ffa55e" opacity=".8"/>
+<circle id="ripple" cx="59" cy="68" r="23" fill="none" stroke="#ffe8be" opacity="0" stroke-width="3"/>
+</svg>
+<div id="status"></div><div id="trace" aria-label="Timing traces for the selected panel"></div>
+<p id="message" role="status"></p>
+<div class="controls"><button id="left">← Walk</button><button id="knock">Knock (Space)</button><button id="right">Walk →</button><button id="high">High ↑</button><button id="low">Low ↓</button><button id="mark">Open (Enter)</button></div>
+<div class="sub"><button id="mute" aria-pressed="false">Mute</button><button id="restart">Restart (R)</button></div><p><a href="../">Back to the arcade</a></p>
+</main><script type="module" src="game.mjs"></script></html>

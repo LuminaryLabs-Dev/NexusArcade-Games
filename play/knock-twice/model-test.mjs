@@ -1,0 +1,10 @@
+import a from 'node:assert/strict';
+import {action,initial,echo} from './model.mjs';
+a.deepEqual(echo(1,'high'),echo(3,'high'));a.deepEqual(echo(1,'low'),echo(1,'high'));a.notDeepEqual(echo(3,'low'),echo(3,'high'));
+for (const k of [0,2,4]) for(const h of ['high','low']) a.deepEqual(echo(k,h),[0]);
+let s=initial();for(const id of ['right','knock','low','knock','right','right','high','knock','low','knock','mark'])s=action(s,id);
+a.equal(s.last,'open');a.equal(s.left,1);a.equal(s.marks['3:low'][1],290);
+let fake=action(action(initial(),'right'),'mark');a.equal(fake.last,'wrong');
+let out=initial();for(let i=0;i<6;i++)out=action(out,'knock');a.equal(out.last,'out');a.equal(out.left,0);
+a.equal(action(initial(),'left').panel,0);a.deepEqual(initial().marks,{});
+console.log('One real chamber changes echo timing; double-tap joint is a true decoy. Comparison, choice, and exhaustion pass.');
