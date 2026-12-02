@@ -1,0 +1,15 @@
+{
+  "coldLaunch": true,
+  "noInputNoStart": true,
+  "keyboardMoonLanding": true,
+  "touchMoonLanding": true,
+  "twoReedGates": true,
+  "sideCapsizes": true,
+  "centerStrikesReeds": true,
+  "ventRecovers": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "158.0.8127.0",
+  "clock": "virtualized production browser RAF"
+}
