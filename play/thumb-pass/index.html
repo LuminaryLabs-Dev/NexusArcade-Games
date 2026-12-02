@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thumb Pass | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#211f2c;color:#fff1d2;font:1rem system-ui}main{max-width:760px;padding:16px;margin:auto}h1{font:clamp(2rem,8vw,4rem) Georgia;margin:.09em 0}small{color:#edc083;letter-spacing:.14em}p{margin:.6em 0;color:#e4ddd0}svg{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #999098;background:#383547}.bar{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0}button{min-height:46px;padding:7px 11px;border-radius:7px;border:1px solid #a69ba6;background:#51485d;color:#fff2d4;font:inherit;font-weight:750;cursor:pointer}.held,#start,.catch{background:#e8c986;color:#2c2634}button:disabled{opacity:.56}#flick,#damp{touch-action:none;user-select:none}button:focus-visible{outline:3px solid #ffdb8c}#status{font-weight:bold}a{color:#f0c884}
+</style><main><small>NEXUS ARCADE · PEN SPINNING</small><h1>Thumb Pass</h1>
+<p>Spin the pen around your thumb, index and middle fingers. Pass when the gold tip is in the marked arc and the speed is in range. A clean pass keeps the pen spinning.</p>
+<svg id="scene" viewBox="0 0 650 326" role="img" aria-label="A pen rotating around three finger pivots, with a marked receiving arc">
+<defs><pattern id="notebook" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#978caa" stroke-opacity=".28"/></pattern></defs>
+<path d="M35 17H615V306H35Z" fill="url(#notebook)"/><path d="M35 33H615M35 291H615" stroke="#a89aa9" opacity=".35"/>
+<path d="M238 318L225 273q-8-32 15-53l-25-47-26-34q-14-22-2-30 11-9 28 5l34 33 21 19 25-70q7-22 20-18 12 3 10 25l-6 41 31-71q10-20 25-12 12 7 4 24l-16 58 22-41q10-18 24-9 9 6 3 21l-20 58 18-23q10-12 23-6 9 5 3 18l-24 67q-14 47-42 90Z" fill="#be8c76" stroke="#f1bc9b" stroke-width="3"/>
+<path d="M250 213q25-8 43-39m40-6q28 12 36 32m-106 40q42-24 83-14" fill="none" stroke="#835c55" stroke-width="3"/>
+<g id="positions"></g><circle id="sweep" r="59" fill="none" stroke="#e1cfaf" stroke-opacity=".65" stroke-dasharray="4 6"/>
+<path id="window" fill="none" stroke-width="8" stroke-linecap="round"/>
+<g id="pen"><path d="M-52-4H51V4H-52Z" fill="#305b65" stroke="#e4d6be" stroke-width="1.5"/><path d="M48-4L64 0 48 4Z" fill="#ffcb6b"/><path d="M-53-5h12v10h-12Z" fill="#99bab9"/></g>
+</svg>
+<p id="status" role="status"></p><p id="meter"></p>
+<div class="bar"><button id="start">Start</button><button id="flick">Hold flick</button><button id="damp">Hold damp</button><button id="pass">Pass</button><button id="restart">Restart</button></div>
+<p>Enter starts. Hold → to flick or ← to damp. Space passes. R restarts. <a href="../">Arcade</a></p>
+</main><script type="module" src="./game.mjs"></script></html>
