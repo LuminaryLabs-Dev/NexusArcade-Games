@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Second Clock | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#131e25;color:#faf3db;font:1rem system-ui}main{max-width:760px;margin:auto;padding:16px}h1{font:clamp(2.1rem,8vw,4rem) Georgia;margin:.1em 0}small{color:#f4c886;letter-spacing:.16em}p{margin:.65em 0}svg{display:block;width:100%;height:auto;border:1px solid #55707b;border-radius:10px;background:#223b46}svg text{font:700 17px system-ui;fill:#fff0ce;text-anchor:middle}text.hint{fill:#b8f6e9;font-size:14px}.bar{display:flex;flex-wrap:wrap;gap:7px;margin:.75em 0}button{min-height:46px;padding:7px 12px;background:#304955;color:#fff2d5;border:1px solid #7899a4;border-radius:7px;font:700 1rem system-ui;cursor:pointer;touch-action:manipulation}button:disabled{opacity:.45}button:focus-visible{outline:3px solid #ffcd83}a{color:#ffcd83}#readout{color:#b8f6e9}#status{font-weight:750}
+</style><main><small>NEXUS ARCADE · LIFT CROSSING</small><h1>Second Clock</h1>
+<p>Cross three clockwork lifts in 16 beats. The lift under you stops. All vacant lifts move when you jump or wait. You can only jump a vertical difference of one step.</p>
+<svg id="scene" viewBox="0 0 650 326" role="img" aria-label="A side view of three lifts over a ravine; dashed platforms show their next height">
+<defs><linearGradient id="sky" x2="0%" y2="100%"><stop stop-color="#335767"/><stop offset="1" stop-color="#101d26"/></linearGradient><pattern id="ticks" width="12" height="28" patternUnits="userSpaceOnUse"><path d="M1 2h7" stroke="#89a2aa" opacity=".5"/></pattern></defs>
+<rect width="650" height="326" fill="url(#sky)"/><circle cx="532" cy="48" r="28" fill="#b8cbba" opacity=".68"/>
+<path d="M0 255L122 188l88 68 109-81 103 73 117-113 111 106v85H0Z" fill="#1c333f"/>
+<path d="M0 244l49-24 87 39 91-23 67 30 93-18 68 41 103-53 92 32v58H0Z" fill="#192a36"/>
+<path d="M0 248H108v78H0ZM542 220H650v106H542Z" fill="#514a42" stroke="#bdb18c" stroke-width="2"/>
+<path d="M0 248H108M542 220H650" stroke="#f0cb8b" stroke-width="5"/>
+<g id="rails"></g><g id="lifts"></g><text x="50" y="300">Start</text><text x="599" y="269">Exit</text>
+<g id="runner"><circle cy="-23" r="7" fill="#ffdc91"/><path d="M0-16V-7m-9-5H9m-9 5-7 7m7-7 7 7" stroke="#ffdc91" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+</svg>
+<p id="status" role="status"></p><p id="readout"></p>
+<div class="bar"><button id="left">← Jump</button><button id="wait">Wait</button><button id="right">Jump →</button><button id="restart">Restart</button></div>
+<p>← / → jump, W or Space waits, R restarts. Dashed marks show next lift positions. <a href="../">Arcade</a></p></main>
+<script type="module" src="./game.mjs"></script></html>
