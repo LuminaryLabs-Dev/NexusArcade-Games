@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Weatherbox Run | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#15282a;color:#fff0d4;font:1rem system-ui}main{max-width:790px;padding:16px;margin:auto}h1{font:clamp(2rem,8vw,4rem) Georgia;margin:.1em 0}small{color:#f8ca87;letter-spacing:.14em}p{color:#dce7d8;margin:.6em 0}svg{display:block;width:100%;height:auto;border:1px solid #84a8a3;border-radius:10px;background:#6b9f9e}.bar{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0}button{min-height:46px;padding:6px 11px;border:1px solid #86b1a9;border-radius:7px;background:#2a5050;color:#f9eccc;font:inherit;font-weight:750;cursor:pointer}button.disabled,button:disabled{opacity:.56}.held,#start{background:#e4d9a0;color:#203a36}#left,#right,#hoist{touch-action:none;user-select:none}button:focus-visible{outline:3px solid #ffdd9b}#status{font-weight:bold}a{color:#ffda9a}
+</style><main><small>NEXUS ARCADE · FLOOD COURIER</small><h1>Weatherbox Run</h1>
+<p>Steer across the current and recover three rooftop log boxes. Hold the hoist inside a dashed pocket until the box comes up. Release it to regain speed before the flood closes the exit.</p>
+<svg id="scene" viewBox="0 0 650 238" role="img" aria-label="Skiff, three rooftop pickup pockets and the downstream exit">
+<defs><pattern id="exit-ribbon" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="10" fill="#f5d89d"/></pattern></defs>
+<path d="M0 0H650V42Q548 49 474 26T292 38T139 28T0 42ZM0 206Q102 194 181 214T355 203T542 210T650 197V238H0Z" fill="#405d4c"/>
+<path id="flow" d="M13 71H184 M211 71H310 M383 75H595 M5 103H146 M219 124H430 M460 116H625 M13 167H216 M309 177H606" stroke="#cae3c6" stroke-width="2.5" stroke-dasharray="28 17" stroke-opacity=".48"/>
+<g id="sites"></g><line id="tether" stroke="#fff3b6" stroke-width="2.5" stroke-dasharray="4 2"/><g id="cargo"></g>
+<g id="boat"><path d="M-26 12Q-17 5-9 5m-17-17q9 7 17 7" fill="none" stroke="#e4edc3" stroke-width="2"/><path d="M-15-8H9L17 0 9 8H-15Z" fill="#e3ad68" stroke="#62452f" stroke-width="2.5"/><path d="M-10-4H7L12 0 7 4H-10Z" fill="#68583f"/><circle cx="-1" cy="0" r="3.5" fill="#d5dec2"/></g>
+</svg>
+<p id="status" role="status"></p><p id="count"></p>
+<div class="bar"><button id="start">Start run</button><button id="left">← Cross left</button><button id="right">Cross right →</button><button id="hoist">Hold hoist</button><button id="restart">Restart</button></div>
+<p>Enter starts. Hold ← / → to cross the river, Space to hoist. R restarts. <a href="../">Arcade</a></p></main><script type="module" src="./game.mjs"></script></html>
