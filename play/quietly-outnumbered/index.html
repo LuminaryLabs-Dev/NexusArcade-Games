@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quietly Outnumbered</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111526;color:#fff1b6;font:16px system-ui}main{max-width:680px;margin:auto;padding:14px}a{color:#91d6df}h1{font-size:clamp(26px,6vw,44px);margin:.25em 0}p{margin:.45em 0}svg{display:block;width:100%;background:#1c263e;border-radius:12px;border:2px solid #38435c}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}button{background:#293a58;border:1px solid #62748c;color:#fff4c5;border-radius:8px;min-height:44px;padding:8px 14px;font:inherit;touch-action:none;user-select:none}button:active{background:#536a85}button:disabled{opacity:.5}#pad{display:grid;grid-template-columns:repeat(3,52px);gap:5px}#pad button{padding:0}#status{min-height:2.6em;color:#fff}small{display:block;color:#c6d7e5;margin:6px 0}.eye{stroke:#f9eec4;stroke-width:.65}
+</style>
+<main><a href="../">All games</a><h1>Quietly Outnumbered</h1><p>One toy can spot you. Two will raise the alarm. Reach the green door.</p>
+<svg id="scene" viewBox="0 0 106 68" role="img" aria-label="Toy-room floor, two sweeping spotlights, and a green exit">
+<defs><pattern id="floor" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M4 0H0V4" fill="none" stroke="#53617d" stroke-width=".18"/></pattern></defs>
+<rect width="106" height="68" fill="url(#floor)"/><g id="cones"></g><g id="props"></g><g id="eyes"></g><circle id="player" r="1.6" fill="#fff1b6" stroke="#151825" stroke-width=".5"/>
+</svg>
+<p id="status">Slip between the toy shelves. Save the wind-up lure for the crossing between the lights.</p>
+<div class="actions"><button id="start">Start</button><button id="lure" disabled>Wind lure</button><button id="restart">Restart</button></div>
+<div id="pad" aria-label="Hold a direction"></div><small>Hold arrows or WASD to move. Space winds the lure once. Enter starts, R restarts.</small></main><script type="module" src="./game.mjs"></script></html>

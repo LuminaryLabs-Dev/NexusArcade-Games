@@ -1,0 +1,13 @@
+{
+  "coldLaunch": true,
+  "noInputNoStart": true,
+  "keyboardWin": true,
+  "touchWin": true,
+  "sameRouteWithoutLureLoses": true,
+  "timeout": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "158.0.8127.0",
+  "clock": "virtualized production browser RAF"
+}
