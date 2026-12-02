@@ -1,0 +1,15 @@
+import a from 'node:assert/strict';
+import {fresh,step,surface,maxTicks,limit} from './model.mjs';
+const run=play=>{let s=fresh();while(['ready','rolling'].includes(s.phase))s=step(s,{start:true,...play(s.tick)});return s;};
+const f=fresh();a.strictEqual(step(f,{dir:1}),f);
+for(const dir of [-1,1])a.equal(run(()=>({dir})).phase,'lost');
+a.equal(run(()=>({})).tick,maxTicks);
+a.equal(run(()=>({})).phase,'draw');
+const route=hop=>run(t=>({dir:t<10?1:-1,hop:hop&&t===10}));
+a.equal(route(true).phase,'won');a.equal(route(true).tick,35);
+a.notEqual(route(false).phase,'won');a(Math.abs(route(true).me)<limit);
+const rock={...f,phase:'rolling',tick:20,omega:1.7};
+a(Math.abs(step(rock,{crouch:true}).omega)<Math.abs(step(rock).omega));
+const hopped=step(rock,{hop:true});a.equal(hopped.air,8);a.equal(step(hopped,{hop:true}).air,7);
+a.deepEqual(surface(f),{me:false,op:true});
+console.log('Counterstep and hop win; no-hop and both constant paths fail, time draws, wet and crouch state checked.');

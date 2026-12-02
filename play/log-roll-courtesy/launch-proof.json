@@ -1,0 +1,15 @@
+{
+  "coldLaunch": true,
+  "noInputNoStart": true,
+  "keyboardDuelWin": true,
+  "touchDuelWin": true,
+  "constantDirectionLoses": true,
+  "hopChangesOutcome": true,
+  "crouchDamps": true,
+  "timeoutDraw": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "158.0.8127.0",
+  "clock": "virtualized production browser RAF"
+}

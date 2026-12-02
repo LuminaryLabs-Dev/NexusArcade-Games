@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Log Roll Courtesy | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#172824;color:#fff0ce;font:1rem system-ui}main{max-width:820px;margin:auto;padding:16px}h1{font:clamp(2rem,8vw,4rem) Georgia;margin:.12em 0}small{color:#f3cc89;letter-spacing:.14em}p{margin:.65em 0}svg{display:block;width:100%;height:auto;border:1px solid #809f91;border-radius:10px;background:#3a534f}svg text{fill:#fff0cf;font:750 17px system-ui;text-anchor:middle;paint-order:stroke;stroke:#283b37;stroke-width:3px}.bar{display:flex;flex-wrap:wrap;gap:6px;margin:.65em 0}button{min-height:46px;padding:7px 11px;border:1px solid #93a79a;border-radius:7px;color:#fff2d2;background:#435a4e;font:750 1rem system-ui;touch-action:manipulation;cursor:pointer}button.hold{touch-action:none;user-select:none}button.on,#start{background:#e9c688;color:#343428}button:disabled{opacity:.4}button:focus-visible{outline:3px solid #ffd38b}#status{font-weight:750}#readout{color:#d3e2bc}a{color:#ffd28b}
+</style><main><small>NEXUS ARCADE · RIVER DUEL</small><h1>Log Roll Courtesy</h1>
+<p>Stay on the log longer than your rival. Stepping turns it. Crouch to damp the roll or hop to let it move under you. Holding one direction can send you in.</p>
+<svg id="scene" viewBox="0 0 650 326" role="img" aria-label="Two log rollers above a river with separate balance markers and a rotating cross-section of the log">
+<defs><linearGradient id="water" x2="0%" y2="100%"><stop stop-color="#466f6e"/><stop offset="1" stop-color="#234245"/></linearGradient><pattern id="ripples" width="70" height="24" patternUnits="userSpaceOnUse"><path d="M4 6h19m22 11h18" stroke="#aec7b2" stroke-opacity=".28" stroke-width="2"/></pattern><clipPath id="bark"><rect x="72" y="163" width="506" height="39" rx="17"/></clipPath></defs>
+<rect width="650" height="326" fill="url(#water)"/><path d="M0 109l61-43 69 29 83-48 95 49 125-56 76 55 79-53 62 44v30H0Z" fill="#3c5550"/>
+<rect y="115" width="650" height="211" fill="url(#ripples)"/>
+<rect x="72" y="163" width="506" height="39" rx="17" fill="#9a6950" stroke="#e5b387" stroke-width="3"/><g id="bark-lines" clip-path="url(#bark)"></g>
+<g id="you"></g><g id="rival"></g><g id="balance"></g>
+<circle cx="326" cy="277" r="24" fill="#97664b" stroke="#f2c38c" stroke-width="3"/><g id="drum"><path d="M326 254a23 23 0 0 1 16 7m-16 39a23 23 0 0 1-16-7" fill="none" stroke="#94decb" stroke-width="5"/><path d="M326 257v19l15 10" fill="none" stroke="#f3d8a3" stroke-width="3"/></g>
+</svg>
+<p id="status" role="status"></p><p id="readout"></p>
+<div class="bar"><button id="start">Start</button><button id="left" class="hold">Hold ←</button><button id="right" class="hold">Hold →</button><button id="crouch" class="hold">Crouch</button><button id="hop">Hop</button><button id="restart">Restart</button></div>
+<p>Enter starts, ← / → step, ↓ crouches, Space hops, R restarts. <a href="../">Arcade</a></p></main><script type="module" src="./game.mjs"></script></html>
