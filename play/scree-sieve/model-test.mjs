@@ -1,0 +1,13 @@
+import a from 'node:assert/strict';
+import {advance,fresh,maxPulses} from './model.mjs';
+const run=(...moves)=>moves.reduce(advance,fresh());
+a.equal(run('right','knock').last,'crushed');
+a.equal(run('left','tap').last,'spill');
+a.equal(run(...Array(maxPulses).fill('tap')).last,'empty');
+const first=run('right','tap');
+a.equal(first.grains[0].deck,'lower');a.equal(first.grains[2].x,1);
+const done=run('right',...Array(5).fill('tap'),'left','knock','knock');
+a.equal(done.phase,'won');a.equal(done.pulses,7);
+a.deepEqual(done.grains.map(g=>[g.deck,g.x]),[['bin',0],['bin',3],['bin',-3]]);
+a.strictEqual(advance(done,'knock'),done);
+console.log('Five right taps, two left knocks, three separated fractions; early crush, spill and exhausted pulses distinct.');

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scree Sieve | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#242019;color:#fff4de;font:1rem system-ui}main{max-width:780px;margin:auto;padding:16px}h1{margin:.12em 0;font:clamp(2.25rem,8vw,4rem) Georgia}small{color:#ffcf86;letter-spacing:.14em}p{margin:.65em 0}svg{width:100%;height:auto;display:block;background:#352d25;border:1px solid #987e67;border-radius:10px}svg text{fill:#fff2d5;font:750 18px system-ui;text-anchor:middle}#frame{transform-origin:300px 96px;transition:transform .15s ease}#controls{display:flex;flex-wrap:wrap;gap:6px;margin:.7em 0}button{min-height:46px;padding:7px 11px;border-radius:7px;border:1px solid #b2997a;background:#58463b;color:#fff4de;font:750 1rem system-ui;touch-action:manipulation;cursor:pointer}button[aria-pressed=true]{background:#f1c384;color:#38261e}button:disabled{opacity:.43}button:focus-visible{outline:3px solid #ffce79}a{color:#ffd494}#status{font-weight:bold}#readout{color:#ecd3a8}@media(prefers-reduced-motion:reduce){#frame{transition:none}}
+</style><main><small>NEXUS ARCADE · NESTED SCREENS</small><h1>Scree Sieve</h1>
+<p>Sort a rubble sample into three bins. Tap to move loose grains. Knock to move the rock, but only after the fragile fines leave the top screen.</p>
+<svg id="scene" viewBox="0 0 600 330" role="img" aria-label="Cutaway of a nested sieve, with upper and lower decks and coarse, fine and grit bins">
+<defs><pattern id="grain" width="31" height="21" patternUnits="userSpaceOnUse"><path d="M2 2h2m10 9h1m11-8h2m-9 17h2" stroke="#d9ac85" opacity=".25"/></pattern><pattern id="mesh" width="11" height="8" patternUnits="userSpaceOnUse"><path d="M0 0l11 8m0-8L0 8" stroke="#c8ae93" stroke-width="2"/></pattern></defs>
+<rect width="600" height="330" fill="url(#grain)"/>
+<g id="frame">
+<path d="M116 52v162m368-162v162" stroke="#9d8069" stroke-width="8" opacity=".55"/>
+<path d="M130 100h149m42 0h149M130 182h162m16 0h162" stroke="#cdb493" stroke-width="9"/>
+<path d="M279 100h42m-29 82h16" stroke="url(#mesh)" stroke-width="12"/>
+<path d="M132 101v-18m336 18V83m-336 100v-18m336 18v-18" stroke="#cdb493" stroke-width="5"/>
+<path d="M300 106v27m0 56v24" stroke="#dcbf91" stroke-width="3" stroke-dasharray="4 5" opacity=".66"/>
+<text x="300" y="37">TOP SCREEN</text><text x="300" y="145">LOWER SCREEN</text>
+<g id="on-decks"></g>
+</g>
+<path d="M111 202 78 232m411-30 33 30m-222-17v14" fill="none" stroke="#b19274" stroke-width="3" stroke-dasharray="4 5"/>
+<g id="bins"></g><g id="in-bins"></g>
+</svg>
+<p id="status" role="status"></p><p id="readout"></p>
+<div id="controls"><button id="left" aria-pressed="false">← Tilt</button><button id="level" aria-pressed="true">Level</button><button id="right" aria-pressed="false">Tilt →</button><button id="tap">Tap</button><button id="knock">Knock</button><button id="restart">Restart</button></div>
+<p>← / → tilt, ↓ levels, Z taps, X knocks, R restarts. <a href="../">Arcade</a></p>
+</main><script type="module" src="./game.mjs"></script></html>
