@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mirror Escort Coach | Nexus Arcade</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#161f24;color:#fff2db;font:1rem system-ui}main{width:min(48rem,100%);padding:16px;margin:auto}h1{font:clamp(1.95rem,7.2vw,3.65rem) Georgia;margin:.12em 0}small{color:#f7c785;letter-spacing:.12em}p{margin:.65em 0}svg{display:block;width:min(100%,570px);height:auto;background:#2a4144;border:1px solid #78938d;border-radius:10px}svg text{font:700 16px system-ui;text-anchor:middle;fill:#fff6dd;paint-order:stroke;stroke:#263438;stroke-width:3px}.bar{display:flex;flex-wrap:wrap;gap:6px;margin:.65em 0}button{min-height:46px;padding:7px 11px;border-radius:7px;border:1px solid #809991;background:#354f50;color:#fff1da;font:750 1rem system-ui;touch-action:manipulation;cursor:pointer}button:focus-visible{outline:3px solid #ffcf89}button:disabled{opacity:.42}button.ok{background:#f8c678;color:#282825}a{color:#ffd08a}#status{font-weight:750}#readout{color:#c2e7dd}
+</style><main><small>NEXUS ARCADE · COURTYARD OPTICS</small><h1>Mirror Escort Coach</h1>
+<p>Angle the mirrors so the cab’s beam hits the corner diamond, then the guide. Move the guide between refuges. Fold the lower mirror for clearance at the narrow corner.</p>
+<svg id="scene" viewBox="0 0 420 377" role="img" aria-label="Courtyard grid with two turning mirrors, three refuges and a visible beam from the cab">
+<defs><pattern id="tiles" width="48" height="43" patternUnits="userSpaceOnUse"><path d="M0 43V0H48" fill="none" stroke="#6e8b80" opacity=".46"/></pattern></defs>
+<rect x="42" y="26" width="336" height="301" fill="url(#tiles)" stroke="#a2a28b"/>
+<path d="M27 102v145m366-145v145M47 18h325M47 335h325" stroke="#939676" stroke-width="8" stroke-dasharray="15 4"/>
+<g id="wall"></g><g id="refuges"></g><path id="ray" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<g id="marker"></g><g id="mirrors"></g><g id="coach"></g>
+<text x="210" y="359" id="caption"></text>
+</svg>
+<p id="status" role="status"></p><p id="readout"></p>
+<div class="bar"><button id="a">Mirror A</button><button id="b">Mirror B</button><button id="left">← Guide</button><button id="right">Guide →</button><button id="drive">Drive</button><button id="restart">Restart</button></div>
+<p>A / B turn mirrors, ← / → move the guide, Space drives, R restarts. <a href="../">Arcade</a></p></main><script type="module" src="./game.mjs"></script></html>

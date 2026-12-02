@@ -1,0 +1,12 @@
+import a from 'node:assert/strict';
+import {fresh,inspect,advance} from './model.mjs';
+let s=fresh();
+const doIt=k=>s=advance(s,k);
+a.equal(doIt('drive').last,'blind');
+doIt('a');doIt('b');doIt('right');
+a(inspect(s).sight);a.equal(doIt('drive').corner,1);
+a.equal(doIt('drive').last,'clearance');
+doIt('b');a.equal(doIt('drive').last,'blind');
+doIt('left');a(inspect(s).sight);a.equal(doIt('drive').corner,2);
+doIt('b');doIt('left');a.equal(doIt('drive').phase,'won');
+console.log('Three corners, independent clearance/blind rejection, mirrored and folded ray verified.');
