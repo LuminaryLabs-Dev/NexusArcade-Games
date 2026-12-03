@@ -1,0 +1,21 @@
+{
+  "pass": 3,
+  "width": 390,
+  "coldLaunch": true,
+  "keyboardWin": true,
+  "touchWin": true,
+  "positionMiss": true,
+  "spinMiss": true,
+  "sixTryLoss": true,
+  "restartClean": true,
+  "touchCancel": true,
+  "mobileNoOverflow": true,
+  "previewVerified": true,
+  "reducedMotionWin": true,
+  "optionalAudioCue": true,
+  "mutedTouchWin": true,
+  "browser": "Chromium 158.0.8127.0",
+  "renderer": "Canvas2D",
+  "clock": "production 50 ms interval with Playwright virtual time",
+  "sampledGameplayFrames": 55
+}
