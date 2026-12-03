@@ -1,0 +1,21 @@
+{
+  "pass": 3,
+  "width": 390,
+  "coldLaunch": true,
+  "keyboardWin": true,
+  "touchWin": true,
+  "misalignedReject": true,
+  "onlyWinchLoses": true,
+  "onlySwingLoses": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "winTicks": 58,
+  "steadyCue": true,
+  "reducedMotionWin": true,
+  "optionalAudioCue": true,
+  "mutedTouchWin": true,
+  "browser": "Chromium 158.0.8127.0",
+  "renderer": "Canvas2D",
+  "clock": "production interval 100 ms; Playwright virtual time",
+  "sampledGameplayFrames": 40
+}
