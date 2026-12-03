@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Long Way In · Nexus Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#172022;color:#faf0d9;font:16px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:16px}h1{font-size:clamp(2rem,6vw,3.6rem);margin:.2em 0 0;letter-spacing:-.04em}p{margin:.4em 0 .75em}a{color:#b8ddd1}svg{display:block;width:100%;max-height:57vh;background:#283536;border:1px solid #80958e;border-radius:8px}
+.controls{display:flex;flex-wrap:wrap;gap:5px;align-items:center}.pad{display:grid;grid-template-columns:repeat(4,minmax(45px,1fr));gap:5px}.rot{display:grid;grid-template-columns:repeat(2,minmax(45px,1fr));gap:5px}button{min-height:44px;touch-action:none;user-select:none;padding:7px 10px;background:#304541;border:1px solid #839b8b;border-radius:5px;color:#fff;font:inherit}button:focus-visible{outline:2px solid #ffcb79;outline-offset:2px}button[data-held=true],#start{color:#232623;background:#f6c578}#start:disabled{opacity:.55}.status{min-height:2.4em;color:#ffdfaa}small{display:block;margin-top:.5em;color:#bdd4c6}
+</style></head><body><main><a href="../">Nexus Arcade</a><h1>Long Way In</h1><p>Carry the bench through both doorframes. Turn it to fit, then park the entire bench inside the marked bay.</p>
+<svg id="rig" viewBox="0 0 100 84" role="img" aria-label="Overhead view of a bench and two loading doors">
+<defs><pattern id="floor" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#31403d"/><path d="M0 0h7v7" fill="none" stroke="#879585" stroke-width=".12"/></pattern><pattern id="stripe" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#423c2e"/><rect width=".8" height="2" fill="#e9ad57"/></pattern></defs>
+<rect width="100" height="84" fill="url(#floor)"/>
+<path d="M1 1h98v82H1z" stroke="#92a89b" stroke-width=".38" fill="none"/>
+<rect id="bay" fill="#4e735d" stroke="#b8e2a4" stroke-dasharray="1.3 .8" stroke-width=".38"/>
+<g id="walls"></g><path d="M46 23v12M75 49h11" stroke="#ffd188" stroke-width=".36" stroke-dasharray=".8 .9"/>
+<g fill="#d9e7cf" font-family="monospace" font-size="2.4" letter-spacing=".14"><text x="6" y="10">LOADING</text><text x="52" y="10">TURNING AREA</text><text x="51" y="58">DELIVERY</text><text x="77" y="81">BAY</text></g>
+<g id="bench"><rect x="-13.25" y="-1.25" width="26.5" height="2.5" rx="1.15" fill="#d99755" stroke="#111b19" stroke-width=".23"/><path d="M-11 .1h22" stroke="#87582e" stroke-width=".24"/><circle cx="-12" cy="0" r=".65" fill="#ffe6a3"/><circle cx="12" cy="0" r=".65" fill="#ff8f73"/></g></svg>
+<p class="status" id="status" role="status">The first opening is wide enough for the bench end, not its side.</p>
+<div class="controls"><button id="start">Start</button><div class="pad" aria-label="Move"><button id="left" aria-label="Hold to move left">←</button><button id="up" aria-label="Hold to move up">↑</button><button id="down" aria-label="Hold to move down">↓</button><button id="right" aria-label="Hold to move right">→</button></div><div class="rot" aria-label="Turn"><button id="ccw" aria-label="Hold to turn counterclockwise">↶</button><button id="cw" aria-label="Hold to turn clockwise">↷</button></div><button id="restart">Reset</button></div>
+<small>Enter starts · Arrows move · Q/E turn · R resets</small>
+<script type="module" src="./game.mjs"></script></main></body></html>
