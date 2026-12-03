@@ -1,0 +1,21 @@
+{
+  "coldLaunch": true,
+  "keyboardWin": true,
+  "touchWin": true,
+  "fastLoses": true,
+  "slowLoses": true,
+  "straightLoses": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "winTicks": 86,
+  "width": 390,
+  "pass": 3,
+  "browser": "Chromium 158.0.8127.0",
+  "renderer": "Canvas2D",
+  "clock": "production interval 115 ms, browser virtual time",
+  "bendCueVerified": true,
+  "reducedMotionWin": true,
+  "optionalAudioCue": true,
+  "mutedTouchWin": true,
+  "sampledGameplayFrames": 55
+}
