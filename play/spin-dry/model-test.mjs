@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {initial,imbalance,step} from './model.mjs';
+const run=(s,n,i)=>{while(n--)s=step(s,i);return s;};
+const top=(s,n)=>{while(s.top!==n)s=step(s,{turn:1});return s;};
+const move=(s,a,b)=>step(top(step(top(s,a),{handle:true}),b),{handle:true});
+let s=run(initial(),16,{spin:true});assert.equal(s.phase,'cutoff');s=step(s);assert.equal(s.last,'recovered');
+s=step(s,{spin:true});assert.equal(step(s,{handle:true}).last,'stop before touching');s=run(s,3,{});
+s=move(move(s,2,5),4,7);assert.ok(imbalance(s.slots)<1e-6);
+s=run(s,25,{spin:true});assert.equal(s.load,1);
+s=move(move(s,6,8),3,4);assert.ok(imbalance(s.slots)<1e-6);
+s=run(s,25,{spin:true});assert.equal(s.phase,'won');assert.equal(s.speed,0);assert.deepEqual(step(s,{reset:true}),initial());
+console.log('Two radial balance solutions dry their loads; moving handling is refused and cutoff recovers.');

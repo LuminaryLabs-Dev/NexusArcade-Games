@@ -1,0 +1,18 @@
+{
+  "coldLaunch": true,
+  "keyboardWin": true,
+  "touchWin": true,
+  "cutoffRecovers": true,
+  "blocksMovingHandling": true,
+  "heldBundlePreventsSpin": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "pass": 3,
+  "browser": "Chromium 158.0.8127.0",
+  "renderer": "SVG",
+  "clock": "production RAF fixed 120 ms, browser virtual time",
+  "directionCueVerified": true,
+  "reducedMotionWin": true,
+  "sampledGameplayFrames": 105
+}
