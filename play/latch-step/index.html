@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Latch Step | Nexus Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#202b3a;color:#f5eedf;font:16px system-ui}main{max-width:620px;margin:auto;padding:16px}h1{margin:4px 0}p{margin:8px 0;line-height:1.35}small,a{color:#d0dfdf}.wall{position:relative;aspect-ratio:600/430;background:#627d8b;border-radius:8px;overflow:hidden;margin:10px 0}.wall svg{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}.pad{position:absolute;transform:translate(-50%,-50%);width:44px;height:44px;padding:0;font-size:12px;border-radius:50%;background:#223948;border:2px solid #d1e5df;color:#fff;line-height:1}.pad[data-ready=true]{background:#33706a}.pad.selected{outline:3px solid #ffdea2;outline-offset:1px}.pad[data-wear="0"]{border-style:dashed;color:#e1abb0}.pad span{display:block;font-size:11px;margin-top:2px}.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:8px 0}button{min-height:43px;border:1px solid #b8c8c8;border-radius:5px;background:#cbdad7;color:#233841;font:700 14px system-ui}button:focus-visible{outline:3px solid #f4e2a8}button[aria-pressed=true]:not(.pad){background:#f2d5a2}button:disabled{opacity:.55}
+</style><main><small>NEXUS ARCADE / GLASS WALL</small><h1>Latch Step</h1><p>Move one cup while the other holds your weight. Each reach spends one grip on the supporting pad. Clip both cups to the top rail.</p>
+<div id="wall" class="wall">
+<svg viewBox="0 0 600 430" role="img" aria-label="Glass wall and two suction-grip cables">
+<path d="M103 0v430m130-430v430m130-430v430m130-430v430M0 108h600M0 206h600M0 304h600" stroke="#9db6ba" opacity=".55" stroke-width="3"/>
+<path d="M0 310L500 0h100v23L0 420Z" fill="#c9dee2" opacity=".12"/>
+<path d="M136 40h285" stroke="#ffdc9e" stroke-width="9" stroke-linecap="round"/>
+<path id="leftCable" stroke="#ffc290" stroke-width="6" fill="none"/><path id="rightCable" stroke="#b8f3ed" stroke-width="6" fill="none"/>
+<circle id="body" r="13" fill="#f9e3b5" stroke="#293b49" stroke-width="4"/>
+</svg>
+</div>
+<p id="meter"></p><p id="status" role="status"></p>
+<div class="controls"><button id="hand0" aria-pressed="true">Left cup (Q)</button><button id="latch">Latch (Space)</button><button id="hand1" aria-pressed="false">Right cup (E)</button><button id="prev">Previous pad (←)</button><button id="restart">Restart (R)</button><button id="next">Next pad (→)</button></div>
+<p><small>Tap a pad or use the arrows to select it, then latch.</small></p><a href="../">Back to the arcade</a></main><script type="module" src="game.mjs"></script></html>

@@ -1,0 +1,10 @@
+import a from 'node:assert/strict';
+import {initial,latch} from './model.mjs';
+const run=(ops)=>ops.reduce((s,[h,i])=>latch(s,h,i),initial());
+const start=initial();
+const miss=latch(start,0,11);a.equal(miss.last,'out of reach');a.deepEqual(miss.uses,start.uses);
+a.equal(latch(start,0,1).last,'occupied');
+const worn=run([[0,3],[1,5],[1,4]]);a.equal(worn.last,'support gave way');a.equal(worn.phase,'lost');
+const won=run([[0,3],[1,5],[0,8],[1,10],[0,11]]);a.equal(won.phase,'won');a.equal(won.moves,5);
+a.equal(initial().holds.join(','),'0,1');
+console.log('Five latches reach the rail; occupied and overlong refusal, weak-pad failure, and fresh reset verified.');

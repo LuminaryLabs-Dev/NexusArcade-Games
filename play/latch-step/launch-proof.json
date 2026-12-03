@@ -1,0 +1,13 @@
+{
+  "coldLaunch": true,
+  "keyboardWin": true,
+  "touchWin": true,
+  "topRailFiveMoves": true,
+  "wornSupportFailure": true,
+  "outOfReachNoCost": true,
+  "occupiedRefused": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "browser": "158.0.8127.0"
+}
