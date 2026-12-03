@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Crosswind Hall · Nexus Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121b20;color:#f6ead3;font:16px system-ui,sans-serif}main{max-width:960px;margin:auto;padding:18px}a{color:#add8de}h1{margin:10px 0 4px;font-size:clamp(2rem,6vw,4rem);letter-spacing:-.04em}p{margin:.4em 0 .9em}.eyebrow{color:#dfba76;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase}.board{border:1px solid #648089;border-radius:10px;overflow:hidden;background:#26373e}svg{display:block;width:100%;height:auto;aspect-ratio:118/90}.readout,.controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.readout{justify-content:space-between;margin:10px 0;font-variant-numeric:tabular-nums}.status{min-height:2.9em;color:#fff1cc}button{touch-action:none;user-select:none;background:#30454e;color:white;border:1px solid #819da5;padding:9px 13px;border-radius:6px;min-height:44px;font:inherit}button:focus-visible{outline:3px solid #eed081;outline-offset:3px}button[data-held=true]{background:#e9bf72;color:#19232a}#start:disabled{opacity:.56}#start{background:#e9bf72;color:#19232a;font-weight:700}small{color:#c1d4d9}@media(min-width:561px){svg{max-height:63vh}}@media(max-width:560px){svg{aspect-ratio:65/90}}
+</style></head>
+<body><main><a href="../">Nexus Arcade</a><h1>Crosswind Hall</h1><p class="eyebrow">Indoor glider trial</p><p>Clear three striped gates. Pull up for height, dive for speed, and release to level out.</p>
+<div class="board"><svg id="air" viewBox="-4 0 122 90" xmlns="http://www.w3.org/2000/svg" aria-label="Side view of the glider and three gate openings" role="img">
+<defs>
+<linearGradient id="hall" x2="0" y2="1"><stop stop-color="#192930"/><stop offset=".54" stop-color="#45616b"/><stop offset="1" stop-color="#17292e"/></linearGradient>
+<pattern id="panels" width="14" height="90" patternUnits="userSpaceOnUse"><path d="M1 7v75M3 7v75M0 14h14M0 34h14M0 56h14" stroke="#a4bdc1" stroke-width=".32" opacity=".35"/><path d="M5 13h6v9H5z" fill="#d3e6d9" opacity=".14"/></pattern>
+<pattern id="stripe" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="3" fill="#35484e"/><rect width="1.1" height="3" fill="#dea451"/></pattern>
+</defs>
+<rect x="-8" width="136" height="90" fill="url(#hall)"/><rect x="-8" width="136" height="90" fill="url(#panels)"/>
+<path d="M-8 7h136M-8 83h136" stroke="#a7baba" stroke-width=".45"/><path d="M-8 5h136M-8 86h136" stroke="#354b54" stroke-width="3"/>
+<g id="wind"/><g id="gates"/><path id="trail" fill="none" stroke="#e6f5f1" stroke-width=".44" opacity=".54"/>
+<g id="craft"><path d="M-3.3 .3L-2.2 -.25-2.85 -1.4-2.15 -1.45-.9 -.55.2 -.7-1.15 -2.15.2 -2 2.33 -.3 3.3 .12 1.7 .62-.15 .8-1.7 1.7-2.35 1.5-1.6 .66z" fill="#ffd17c" stroke="#172325" stroke-width=".26" stroke-linejoin="round"/><path d="M.7 -.67l1.1 .2.55 .36-1.65 .02z" fill="#ecfcf5"/></g>
+</svg></div>
+<div class="readout" id="rig" aria-hidden="true"><span id="count">Gate 0 / 3</span><span id="speed">Speed 1.70</span></div>
+<div class="controls"><button id="start">Launch</button><button id="pull" aria-label="Hold to pull up">↑ Pull</button><button id="dive" aria-label="Hold to dive">↓ Dive</button><button id="restart">Reset</button><small>Enter · ↑/↓ · R</small></div>
+<p class="status" id="status" role="status">Gate 1 is above you. The amber band pushes down; the teal one lifts.</p>
+<script type="module" src="./game.mjs"></script></main></body></html>
