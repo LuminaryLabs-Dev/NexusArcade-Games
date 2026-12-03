@@ -1,0 +1,19 @@
+{
+  "coldLaunch": true,
+  "keyboardWin": true,
+  "touchWin": true,
+  "afterflowRequired": true,
+  "movingSpills": true,
+  "lateReleaseOverflows": true,
+  "restartClean": true,
+  "mobileNoOverflow": true,
+  "width": 390,
+  "pass": 3,
+  "browser": "Chromium 158.0.8127.0",
+  "renderer": "SVG",
+  "clock": "production RAF fixed 140 ms, browser virtual time",
+  "projectedFillVerified": true,
+  "audioTriggers": true,
+  "mutedTouchWin": true,
+  "sampledGameplayFrames": 41
+}
