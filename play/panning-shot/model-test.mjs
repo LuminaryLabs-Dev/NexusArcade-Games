@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {initial,step} from './model.mjs';
+const until=(s,x,fn)=>{while(s.bike<x&&s.phase!=='won'&&s.phase!=='lost')s=step(s,fn(s));return s;};
+const follow=s=>({pan:1,pace:Number(s.bike>=47)});
+let s=until(initial(),24,follow);
+s=step(s,{...follow(s),shoot:true});
+s=until(s,34,follow);
+assert.deepEqual(s.shots,[true,false]);
+s=until(s,69,follow);
+s=step(s,{...follow(s),shoot:true});
+s=until(s,80,follow);assert.deepEqual(s.shots,[true,true]);assert.equal(s.phase,'won');
+let blurred=until(initial(),24,follow);
+blurred=step(blurred,{pan:0,shoot:true});
+blurred=until(blurred,29,()=>({pan:0}));assert.equal(blurred.last,'motion blur');
+let miss=until(initial(),24,()=>({pan:0}));
+miss=step(miss,{shoot:true});miss=until(miss,29,()=>({pan:0}));assert.equal(miss.last,'off center');
+miss=until(miss,105,()=>({pan:0}));assert.equal(miss.phase,'lost');
+console.log('Matching both panning speeds wins; early stationary framing blurs and late stationary framing misses.');
