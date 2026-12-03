@@ -1,0 +1,14 @@
+import a from 'node:assert/strict';
+import {initial,step,limit} from './model.mjs';
+const run=(s,n,c={})=>{while(n-->0)s=step(s,c);return s;};
+const charged=run(initial(),20,{wind:true});a.equal(charged.spin,1);
+a.ok(step(charged,{left:true,right:true}).spin<step(charged,{left:true}).spin);
+a.equal(step(charged,{wind:true,left:true}).spin,step(charged,{left:true}).spin);
+a.equal(run(initial(),limit,{left:true,wind:true}).last,'shift ended');
+a.equal(run(charged,100,{left:true}).last,'left overshoot');a.equal(run(charged,100,{right:true}).last,'right overshoot');
+let s=run(charged,17,{left:true});a.equal(s.tins[1].x,7);a.ok(s.tins[0].x<51&&s.tins[0].v>0);
+s=run(s,25);a.equal(s.tins[0].done,true);
+s=run(run(s,20,{wind:true}),24,{right:true});a.ok(s.tins[1].x<67&&s.tins[1].v>0);
+s=run(s,50);a.equal(s.phase,'won');a.equal(s.tick,124);
+a.equal(initial().spin,0);
+console.log('Two unloads coast into their bays. Holding either lever overshoots. No-wind shift fails.');

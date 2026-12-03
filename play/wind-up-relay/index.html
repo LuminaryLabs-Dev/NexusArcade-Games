@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wind-Up Relay | Nexus Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#292923;color:#f0eada;font:16px system-ui}main{max-width:660px;margin:auto;padding:17px}h1{margin:4px 0}p{margin:8px 0;line-height:1.35}small,a{color:#d4dcae}svg{width:100%;height:auto;display:block;margin:10px 0;border-radius:8px;background:#47473e}button{touch-action:none;user-select:none;min-height:44px;border:1px solid #d6c6a8;border-radius:6px;background:#e5d6b7;color:#3e382e;font:700 14px system-ui;padding:3px 6px}button[aria-pressed=true]{background:#d5e7a0}button:focus-visible{outline:2px solid white}button:disabled{opacity:.55}.bar{display:flex;gap:7px;margin:7px 0}.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:8px 0}#meter{font-variant-numeric:tabular-nums}
+</style><main><small>NEXUS ARCADE / CLOCKWORK SHOP</small><h1>Wind-Up Relay</h1><p>Wind the flywheel and power each belt in turn. Release the clutch before the tin reaches its bay so it can coast to a stop.</p>
+<svg id="rig" viewBox="0 0 600 285" role="img" aria-label="A shared flywheel drives two horizontal belts, each with a different stopping bay">
+<path d="M20 105h560M20 192h560" stroke="#2b2d28" stroke-width="28" stroke-linecap="round"/>
+<path id="belt0" d="M20 105h560" stroke="#938568" stroke-width="5" stroke-dasharray="7 7"/><path id="belt1" d="M20 192h560" stroke="#938568" stroke-width="5" stroke-dasharray="7 7"/>
+<rect id="bay0" x="294" y="71" width="39" height="52" fill="#aeba7955" stroke="#bdca86" stroke-width="2"/>
+<rect id="bay1" x="382" y="158" width="33" height="52" fill="#aeba7955" stroke="#bdca86" stroke-width="2"/>
+<g fill="#eee5d3" font-size="15"><text x="17" y="65">LEFT BELT</text><text x="17" y="152">RIGHT BELT</text><text x="291" y="65">BAY</text><text x="381" y="152">BAY</text></g>
+<g id="wheel" transform="rotate(0 64 248)"><circle cx="64" cy="248" r="28" fill="#47473d" stroke="#ddb584" stroke-width="7"/><path d="M64 222v52m-26-26h52m-44-18 36 36m0-36-36 36" stroke="#ce9a60" stroke-width="4"/><circle cx="64" cy="248" r="7" fill="#ded39b"/></g>
+<rect x="112" y="240" width="199" height="16" rx="4" fill="#292d26"/><rect id="spinFill" x="112" y="240" width="0" height="16" rx="4" fill="#c8db88"/><text x="329" y="253" fill="#eee5d3" font-size="16">FLYWHEEL</text>
+<g id="drop0"><rect x="-12" y="-29" width="24" height="25" rx="4" fill="#f5bd82" stroke="#3a3435" stroke-width="3"/><path d="M-8-20h16" stroke="#815945" stroke-width="2"/></g>
+<g id="drop1"><rect x="-12" y="-29" width="24" height="25" rx="4" fill="#a5c9bb" stroke="#3a3435" stroke-width="3"/><path d="M-8-20h16" stroke="#527570" stroke-width="2"/></g>
+<line id="ghost0" y1="73" y2="105" stroke="#fff2a6" stroke-width="3" stroke-dasharray="3 3"/><line id="ghost1" y1="160" y2="192" stroke="#fff2a6" stroke-width="3" stroke-dasharray="3 3"/>
+</svg>
+<div id="meter"></div><p id="status" role="status"></p>
+<div class="bar"><button id="start">Start (Enter)</button><button id="restart">Restart (R)</button></div>
+<div class="controls"><button id="left" aria-pressed="false">Left belt (A)</button><button id="wind" aria-pressed="false">Wind (Space)</button><button id="right" aria-pressed="false">Right belt (D)</button></div>
+<p><small>The dotted line estimates where a moving tin would stop if you let go.</small></p><a href="../">Back to the arcade</a></main><script type="module" src="game.mjs"></script></html>
