@@ -3,6 +3,7 @@ import { execFile } from "node:child_process";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
+import { validateNativePayload, gameEntry } from "./game-entry.mjs";
 import { buildGameManifest } from "./build-game-manifest.mjs";
 import { assertPublishablePath, fileRecord, hashDirectory } from "./hash-game-files.mjs";
 
@@ -63,6 +64,13 @@ async function build() {
       }
       source = { repository: LOCAL_REPOSITORY, ref: lock.localSourceRef, basePath: buildPath };
       files = await localFiles(lock.localSourceRef, slug);
+      if (gameEntry(metadata) === "game.nexus") {
+        const covered = new Set(files.map(file => file.path));
+        await validateNativePayload(metadata, async relative => {
+          if (!covered.has(relative)) throw new Error(`${metadata.id}: pinned native file is not in the installer manifest: ${relative}`);
+          return gitBytes(lock.localSourceRef, `${buildPath}/${relative}`);
+        });
+      }
     }
     const manifest = buildGameManifest({ metadata, source, files });
     manifests.set(metadata.id, manifest);

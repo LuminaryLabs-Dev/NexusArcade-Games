@@ -1,3 +1,4 @@
+import { gameEntry, validateNativeBuild } from "./game-entry.mjs";
 import assert from "node:assert/strict";
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
@@ -22,6 +23,10 @@ for (const entry of gameDirs) {
   assert.match(metadata.id, /^NXA-[0-9]{6}$/);
   if (metadata.source && typeof metadata.source === "object") {
     assert.match(metadata.source.ref, /^[a-f0-9]{40}$/i, `${entry.name} must use an immutable external source ref`);
+    continue;
+  }
+  if (gameEntry(metadata) === "game.nexus") {
+    await validateNativeBuild(metadata, path.join(ROOT, base, "build"));
     continue;
   }
   const html = await read(`${base}/build/index.html`);

@@ -1,3 +1,5 @@
+import { gameEntry } from "./game-entry.mjs";
+
 const ID_RE = /^NXA-[0-9]{6}$/;
 const SHA_RE = /^[a-f0-9]{40}$/;
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -10,7 +12,8 @@ export function buildGameManifest({ metadata, source, files }) {
   if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(source.repository || "")) throw new Error(`${metadata.id}: invalid source repository`);
   if (!SHA_RE.test(source.ref || "")) throw new Error(`${metadata.id}: source ref must be a full commit SHA`);
   if (!source.basePath || source.basePath.startsWith("/") || source.basePath.split("/").includes("..")) throw new Error(`${metadata.id}: unsafe source base path`);
-  if (!files.length || !files.some((file) => file.path === "index.html")) throw new Error(`${metadata.id}: install files must include index.html`);
+  const entry = gameEntry(metadata);
+  if (!files.length || !files.some((file) => file.path === entry)) throw new Error(`${metadata.id}: install files must include ${entry}`);
   const uniquePaths = new Set(files.map((file) => file.path));
   if (uniquePaths.size !== files.length) throw new Error(`${metadata.id}: duplicate install path`);
   const manifest = {
@@ -18,8 +21,8 @@ export function buildGameManifest({ metadata, source, files }) {
     id: metadata.id,
     slug: metadata.slug,
     version: metadata.version,
-    entry: "index.html",
-    offlineReady: metadata.offlineReady !== false,
+    entry,
+    offlineReady: entry === "game.nexus" ? false : metadata.offlineReady !== false,
     source,
     files: [...files].sort((a, b) => a.path.localeCompare(b.path)),
   };

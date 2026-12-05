@@ -1,3 +1,4 @@
+import { gameEntry, validateNativeBuild } from "./game-entry.mjs";
 import { access, cp, mkdir, mkdtemp, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -52,7 +53,7 @@ function gameFrom(metadata, slug, sourceType) {
     accent: optionalString(metadata.accent) || "cyan",
     sortOrder: Number.isFinite(metadata.sortOrder) ? metadata.sortOrder : 9999,
     sourceType,
-    launchUrl: `./games/${slug}/`,
+    launchUrl: gameEntry(metadata) === "game.nexus" ? `https://luminarylabs-dev.github.io/NexusArcade/?game=${encodeURIComponent(slug)}` : `./games/${slug}/`,
   };
 }
 async function noSecrets(root, slug) {
@@ -140,7 +141,9 @@ async function loadGame(entry) {
     game.sourceRef = fetched.ref;
   } else {
     const buildDir = path.join(root, "build");
-    if (!(await exists(path.join(buildDir, "index.html")))) fail(`${slug}: build/index.html is missing`);
+    const launch = gameEntry(metadata);
+    if (!(await exists(path.join(buildDir, launch)))) fail(`${slug}: build/${launch} is missing`);
+    if (launch === "game.nexus") await validateNativeBuild(metadata, buildDir);
     await noSecrets(buildDir, slug);
     await thumbnail(game, metadata, buildDir, slug);
     await cp(buildDir, path.join(GAMES_OUT, slug), { recursive: true });

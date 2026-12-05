@@ -95,3 +95,14 @@ npm run build:registry
 npm run build
 npm test
 ```
+
+## Native scene packages
+
+For a local game using the configured-scene player, set `"entry": "game.nexus"`
+in `install/game.json`, and include the manifest-covered `game.nexus` descriptor
+and its start scene in `build/`. The descriptor's ID and version must match the
+game metadata. Declare the pinned browser runtime dependencies; native packages
+are treated as online-only. The console serves these games from
+`https://luminarylabs-dev.github.io/NexusArcade/?game=<slug>`, after the
+normal immutable registry promotion. A legacy game that omits `entry` still
+publishes and launches its existing `index.html` as before.
