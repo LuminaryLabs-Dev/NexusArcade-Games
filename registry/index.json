@@ -288,6 +288,23 @@
         "Touch: hold the on-screen flight controls"
       ],
       "manifestPath": "registry/games/NXA-000016.json"
+    },
+    {
+      "id": "NXA-000020",
+      "slug": "slip-cast-firing-line",
+      "title": "Slip Cast: Firing Line",
+      "description": "Roll a clay ball along a wide firing shelf or take the narrow slip rib, stamp the clay twice and reach the kiln.",
+      "genre": "Arcade / Precision Rolling",
+      "version": "0.1.0",
+      "status": "playable",
+      "featured": false,
+      "sortOrder": 20,
+      "controls": [
+        "WASD / arrows: roll",
+        "On-screen directions: roll",
+        "R / Restart: try again"
+      ],
+      "manifestPath": "registry/games/NXA-000020.json"
     }
   ]
 }

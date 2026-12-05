@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000020",
+  "slug": "slip-cast-firing-line",
+  "version": "0.1.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "4e09d5a97311b54c081018a321f2ca50346d8478",
+    "basePath": "games/slip-cast-firing-line/build"
+  },
+  "files": [
+    {
+      "path": "game.nexus",
+      "bytes": 405,
+      "sha256": "255b4d85b3d3031298d0ae9234b867c6b3c3f04549a86b70e83c3ff8748fab29"
+    },
+    {
+      "path": "scene.json",
+      "bytes": 6264426,
+      "sha256": "7dce32891cfb601f43880631795289a6998c6dc5fa32cab8cab878f842a3e0ec"
+    }
+  ],
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ]
+}
