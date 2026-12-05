@@ -1,0 +1,20 @@
+{
+  "id": "NXA-000020",
+  "title": "Slip Cast: Firing Line",
+  "slug": "slip-cast-firing-line",
+  "description": "Roll a clay ball along a wide firing shelf or take the narrow slip rib, stamp the clay twice and reach the kiln.",
+  "genre": "Arcade / Precision Rolling",
+  "status": "playable",
+  "version": "0.1.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ],
+  "controls": [
+    "WASD / arrows: roll",
+    "On-screen directions: roll",
+    "R / Restart: try again"
+  ],
+  "sortOrder": 20
+}
