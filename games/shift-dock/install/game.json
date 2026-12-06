@@ -1,0 +1,20 @@
+{
+  "id": "NXA-000022",
+  "title": "Shift Dock",
+  "slug": "shift-dock",
+  "description": "Ride two moving shuttles across the canal, or take the longer catwalk first. Earn both seals and reach the dispatch pad.",
+  "genre": "Arcade / Timing and Traversal",
+  "status": "playable",
+  "version": "0.1.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ],
+  "controls": [
+    "WASD / arrows: steer",
+    "On-screen arrows: steer on touch",
+    "R / Restart: try again"
+  ],
+  "sortOrder": 22
+}
