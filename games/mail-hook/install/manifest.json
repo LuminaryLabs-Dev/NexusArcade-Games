@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000021",
+  "slug": "mail-hook",
+  "version": "0.1.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "649ecc4963866f96e680a6a98fe3e76f4497aca2",
+    "basePath": "games/mail-hook/build"
+  },
+  "files": [
+    {
+      "path": "game.nexus",
+      "bytes": 380,
+      "sha256": "9a742dd17e90935ca459fb6f929e65170032992b7379e8fe4df43840f7c8da61"
+    },
+    {
+      "path": "scene.json",
+      "bytes": 1021933,
+      "sha256": "b0bc3ed36d21dc540985b969160dce78f5845baa11cbc24e4a8bf925c71230fa"
+    }
+  ],
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ]
+}

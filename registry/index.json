@@ -305,6 +305,23 @@
         "R / Restart: try again"
       ],
       "manifestPath": "registry/games/NXA-000020.json"
+    },
+    {
+      "id": "NXA-000021",
+      "slug": "mail-hook",
+      "title": "Mail Hook",
+      "description": "Jump to catch passing mail pouches or steer through the grounded satchels, then bring six points of mail through the dispatch arch.",
+      "genre": "Arcade / Timing and Delivery",
+      "version": "0.1.0",
+      "status": "playable",
+      "featured": false,
+      "sortOrder": 21,
+      "controls": [
+        "WASD / arrows: steer",
+        "Space / Jump: hop into a moving pouch",
+        "R / Restart: try again"
+      ],
+      "manifestPath": "registry/games/NXA-000021.json"
     }
   ]
 }
