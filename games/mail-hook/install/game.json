@@ -1,0 +1,20 @@
+{
+  "id": "NXA-000021",
+  "title": "Mail Hook",
+  "slug": "mail-hook",
+  "description": "Jump to catch passing mail pouches or steer through the grounded satchels, then bring six points of mail through the dispatch arch.",
+  "genre": "Arcade / Timing and Delivery",
+  "status": "playable",
+  "version": "0.1.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ],
+  "controls": [
+    "WASD / arrows: steer",
+    "Space / Jump: hop into a moving pouch",
+    "R / Restart: try again"
+  ],
+  "sortOrder": 21
+}
