@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000023",
+  "slug": "counterweight",
+  "version": "0.1.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "3034943c1e06b72cbdc225f3c72934f545f85d5f",
+    "basePath": "games/counterweight/build"
+  },
+  "files": [
+    {
+      "path": "game.nexus",
+      "bytes": 388,
+      "sha256": "1d1d8d090dd25080ca08cb2e3662a5704289fabcf5c2190e28848197831427d8"
+    },
+    {
+      "path": "scene.json",
+      "bytes": 2194250,
+      "sha256": "2ca09217e49aa82f8a9672141578cf6ed68bfed3259e4f8fab93d3a628f3848b"
+    }
+  ],
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ]
+}

@@ -339,6 +339,23 @@
         "R / Restart: try again"
       ],
       "manifestPath": "registry/games/NXA-000022.json"
+    },
+    {
+      "id": "NXA-000023",
+      "slug": "counterweight",
+      "title": "Counterweight",
+      "description": "Time two moving lifts, collect a gallery stamp and a roof stamp, then reach the roof dispatch. A middle checkpoint keeps your first stamp after a fall.",
+      "genre": "Arcade / Precision traversal",
+      "version": "0.1.0",
+      "status": "playable",
+      "featured": false,
+      "sortOrder": 23,
+      "controls": [
+        "WASD / arrows: steer",
+        "On-screen arrows: steer on touch",
+        "R / Restart: try again"
+      ],
+      "manifestPath": "registry/games/NXA-000023.json"
     }
   ]
 }
