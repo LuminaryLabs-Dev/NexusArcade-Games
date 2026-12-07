@@ -1,0 +1,7 @@
+# Scene Change | Native Nexus Arcade
+Push a brass cue trolley through a theatre at changeover. Time two physical lifting scenery flats on the fast stage route and collect two two-point cues, or take the longer backstage aisle for four one-point cues. Bring the cues to the callboard. No jump input; the choreography is the obstacle, not a reskin of a jumping or ride-the-platform loop.
+- World: amber-footlit stage, wine-coloured wood flats, roped wings, blackout stage base, clearly striped safe wait lines; fixed overhead camera.
+- Categories: stage/gantry/flats → two distinct speed and dwell instances; stage/cue marks → short stage pair and four backstage receipts; feedback/dispatch → true callboard finish, reset, read gate motion without hue.
+- Passes: scene and static open-gate baseline; bind real moving barriers and prove stop/wait/cross; replace flats and frame with exact Blender geometry and compare both inputs and restart. Release only through the canonical shared installer after the scoped main approvals, not this private review harness.
+
+Pass 04 · Environment → sightline and clearance → fly loft notch plates → two paired instances, one at each existing flat. As the flat rises, read physical daylight under it and compare its lower edge to the cream arrow tips, not the red paint or an audio cue. The plate is not a sensor, changes no mover/collider rules, and does not guarantee the flat will stay up. Both cue routes, scoring, and restart are unchanged.

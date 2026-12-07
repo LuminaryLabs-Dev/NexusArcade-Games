@@ -1,0 +1,20 @@
+{
+  "id": "NXA-000024",
+  "title": "Scene Change",
+  "slug": "scene-change",
+  "description": "Read the moving scenery flats or use the backstage route. Collect four cues, then reach the physical callboard.",
+  "genre": "Arcade / Precision traversal",
+  "status": "playable",
+  "version": "0.1.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ],
+  "controls": [
+    "WASD / arrows: steer",
+    "On-screen arrows: steer on touch",
+    "R / Restart: reset"
+  ],
+  "sortOrder": 24
+}
