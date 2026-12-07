@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000024",
+  "slug": "scene-change",
+  "version": "0.1.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "aa7771b15a532d9d6d9cc03dfd63b7549415c534",
+    "basePath": "games/scene-change/build"
+  },
+  "files": [
+    {
+      "path": "game.nexus",
+      "bytes": 375,
+      "sha256": "299b89325eae9e901cc9e61e06ce5d2f9abfcf095da9da14e8d1d36307785d9b"
+    },
+    {
+      "path": "scene.json",
+      "bytes": 6583103,
+      "sha256": "ff3eb0f31af288a2734793293e1804d5f2a72875ee8565ba9c8e42c3e5816edf"
+    }
+  ],
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ]
+}

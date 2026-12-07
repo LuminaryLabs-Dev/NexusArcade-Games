@@ -356,6 +356,23 @@
         "R / Restart: try again"
       ],
       "manifestPath": "registry/games/NXA-000023.json"
+    },
+    {
+      "id": "NXA-000024",
+      "title": "Scene Change",
+      "slug": "scene-change",
+      "description": "Read the moving scenery flats or use the backstage route. Collect four cues, then reach the physical callboard.",
+      "genre": "Arcade / Precision traversal",
+      "status": "playable",
+      "version": "0.1.0",
+      "controls": [
+        "WASD / arrows: steer",
+        "On-screen arrows: steer on touch",
+        "R / Restart: reset"
+      ],
+      "sortOrder": 24,
+      "featured": false,
+      "manifestPath": "registry/games/NXA-000024.json"
     }
   ]
 }
