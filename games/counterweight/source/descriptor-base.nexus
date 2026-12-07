@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-999909",
+  "version": "0.0.0",
+  "scenes": [
+    "scene.json"
+  ],
+  "startScene": "scene.json",
+  "assets": [],
+  "inputActions": [
+    "move-up",
+    "move-down",
+    "move-left",
+    "move-right",
+    "restart"
+  ],
+  "saveNamespace": "fixture-slip-cast-local-only",
+  "requiredCapabilities": [
+    "configured-scene"
+  ],
+  "title": "Slip Cast"
+}

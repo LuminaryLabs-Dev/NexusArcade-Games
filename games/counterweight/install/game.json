@@ -1,0 +1,20 @@
+{
+  "id": "NXA-000023",
+  "title": "Counterweight",
+  "slug": "counterweight",
+  "description": "Time two moving lifts, collect a gallery stamp and a roof stamp, then reach the roof dispatch. A middle checkpoint keeps your first stamp after a fall.",
+  "genre": "Arcade / Precision traversal",
+  "status": "playable",
+  "version": "0.1.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ],
+  "controls": [
+    "WASD / arrows: steer",
+    "On-screen arrows: steer on touch",
+    "R / Restart: try again"
+  ],
+  "sortOrder": 23
+}

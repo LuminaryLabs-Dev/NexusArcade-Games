@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000023",
+  "version": "0.1.0",
+  "scenes": [
+    "scene.json"
+  ],
+  "startScene": "scene.json",
+  "assets": [],
+  "inputActions": [
+    "move-up",
+    "move-down",
+    "move-left",
+    "move-right",
+    "restart"
+  ],
+  "saveNamespace": "nxa-000023-counterweight",
+  "requiredCapabilities": [
+    "configured-scene"
+  ],
+  "title": "Counterweight"
+}
