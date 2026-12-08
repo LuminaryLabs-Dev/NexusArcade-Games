@@ -373,6 +373,23 @@
       "sortOrder": 24,
       "featured": false,
       "manifestPath": "registry/games/NXA-000024.json"
+    },
+    {
+      "id": "NXA-000025",
+      "slug": "skip-current",
+      "title": "Skip Current",
+      "description": "Jump between three docks to collect two storm relays and reach Dispatch.",
+      "genre": "Arcade / Precision traversal",
+      "status": "playable",
+      "version": "0.1.0",
+      "controls": [
+        "WASD / arrows: steer",
+        "Space / Jump: hop",
+        "R / Restart: reset"
+      ],
+      "sortOrder": 25,
+      "featured": false,
+      "manifestPath": "registry/games/NXA-000025.json"
     }
   ]
 }
