@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000025",
+  "version": "0.1.0",
+  "scenes": [
+    "scene.json"
+  ],
+  "startScene": "scene.json",
+  "assets": [],
+  "inputActions": [
+    "move-up",
+    "move-down",
+    "move-left",
+    "move-right",
+    "jump",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade-skip-current",
+  "requiredCapabilities": [
+    "configured-scene"
+  ],
+  "title": "Skip Current"
+}
