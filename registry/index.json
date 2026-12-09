@@ -381,7 +381,7 @@
       "description": "Jump between three docks to collect two storm relays and reach Dispatch.",
       "genre": "Arcade / Precision traversal",
       "status": "playable",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "controls": [
         "WASD / arrows: steer",
         "Space / Jump: hop",
