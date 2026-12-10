@@ -1,0 +1,21 @@
+{
+  "id": "NXA-000025",
+  "slug": "skip-current",
+  "title": "Skip Current",
+  "description": "Jump between three docks to collect two storm relays and reach Dispatch.",
+  "genre": "Arcade / Precision traversal",
+  "status": "playable",
+  "version": "0.2.0",
+  "controls": [
+    "WASD / arrows: steer",
+    "Space / Jump: hop",
+    "R / Restart: reset"
+  ],
+  "sortOrder": 25,
+  "featured": false,
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ]
+}
