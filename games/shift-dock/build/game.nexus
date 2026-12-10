@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000022",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "scenes": [
     "scene.json"
   ],
