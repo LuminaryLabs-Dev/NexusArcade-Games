@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "id": "NXA-000022",
   "slug": "shift-dock",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "entry": "game.nexus",
   "offlineReady": false,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "8dcc7108b511f99d492df6bda39af6248cdec6f6",
+    "ref": "eafdd46b2184329b06cff5ba8e26da0ac6992a79",
     "basePath": "games/shift-dock/build"
   },
   "files": [
     {
       "path": "game.nexus",
       "bytes": 382,
-      "sha256": "5b6c3455733dc3df3e00df6b31d7012bdafec75c07976397986440455748b71b"
+      "sha256": "f7d96af0aad0efe508e75b540ec7b3f2062e6353688eea3ef64fa84d525ad2e2"
     },
     {
       "path": "scene.json",
-      "bytes": 2378936,
-      "sha256": "e24b67a3b02c771ca53a5d5df0d40a4002f97dbfc3a4d8aeffd5e0b569b85b08"
+      "bytes": 2438831,
+      "sha256": "22f15faaacbfc719dbd301de225243bb404c55480506e32511ce362d12ce7fce"
     }
   ],
   "runtimeDependencies": [

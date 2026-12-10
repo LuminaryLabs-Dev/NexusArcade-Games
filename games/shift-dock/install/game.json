@@ -5,7 +5,7 @@
   "description": "Ride two moving shuttles across the canal, or take the longer catwalk first. Earn both seals and reach the dispatch pad.",
   "genre": "Arcade / Timing and Traversal",
   "status": "playable",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "entry": "game.nexus",
   "offlineReady": false,
   "runtimeDependencies": [
