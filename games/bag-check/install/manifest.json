@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000026",
+  "slug": "bag-check",
+  "version": "0.1.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "a7edc9b72d1acad74090bf84e26bd109504d0bd5",
+    "basePath": "games/bag-check/build"
+  },
+  "files": [
+    {
+      "path": "game.nexus",
+      "bytes": 304,
+      "sha256": "1e1b7beeb1c7cdad3c1971164d2df89175330b6fb34cd1d8fa7ffd4f84b49cce"
+    },
+    {
+      "path": "scene.json",
+      "bytes": 824231,
+      "sha256": "244b88b9b85ff7e8aef48ece843152e7161e49f0c37cec44a65ee6ed084a7676"
+    }
+  ],
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ]
+}

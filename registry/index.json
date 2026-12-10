@@ -390,6 +390,22 @@
       "sortOrder": 25,
       "featured": false,
       "manifestPath": "registry/games/NXA-000025.json"
+    },
+    {
+      "id": "NXA-000026",
+      "slug": "bag-check",
+      "title": "Bag Check",
+      "description": "Claim moving bags at the uncovered scanner; choose one oversize case or two split cases to finish.",
+      "genre": "Arcade / Timing",
+      "version": "0.1.0",
+      "status": "playable",
+      "featured": false,
+      "sortOrder": 26,
+      "controls": [
+        "Click or tap a bag through an open scanner",
+        "Restart: reset"
+      ],
+      "manifestPath": "registry/games/NXA-000026.json"
     }
   ]
 }
