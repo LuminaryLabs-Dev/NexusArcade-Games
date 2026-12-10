@@ -1,0 +1,19 @@
+{
+  "id": "NXA-000026",
+  "title": "Bag Check",
+  "slug": "bag-check",
+  "description": "Claim moving bags at the uncovered scanner; choose one oversize case or two split cases to finish.",
+  "genre": "Arcade / Timing",
+  "status": "playable",
+  "version": "0.1.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ],
+  "controls": [
+    "Click or tap a bag through an open scanner",
+    "Restart: reset"
+  ],
+  "sortOrder": 26
+}
