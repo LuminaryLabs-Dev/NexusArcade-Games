@@ -17,6 +17,7 @@ export class UIManager {
     this.labelWave = document.getElementById('label-wave');
     this.livesContainer = document.getElementById('lives-container');
     this.previewList = document.getElementById('preview-list');
+    this.expressBanner = document.getElementById('express-contract');
 
     // Bottom Controls
     this.btnSigN = document.getElementById('btn-sig-n');
@@ -429,7 +430,14 @@ export class UIManager {
     }
   }
 
+  expressSummary() {
+    const { station, delivered, required, reward } = this.sim.express;
+    const result = delivered === required ? `+${reward} pts` : `${delivered}/${required} turbo arrivals`;
+    return `${station.label} Express · ${result}`;
+  }
+
   showWaveClear(bonus) {
+    document.getElementById('wave-clear-desc').textContent = this.expressSummary();
     document.getElementById('wc-deliveries').textContent = `${this.sim.waveDeliveredCount} / ${this.sim.waveTotalTrains}`;
     document.getElementById('wc-bonus').textContent = `+${bonus}`;
     document.getElementById('wc-streak').textContent = `x${this.sim.streak}`;
@@ -438,6 +446,8 @@ export class UIManager {
   }
 
   showVictory() {
+    this.panelVictory.querySelector('.panel-subtitle').textContent =
+      `All ten waves complete. ${this.expressSummary()}`;
     document.getElementById('vic-score').textContent = this.sim.score.toLocaleString();
     this.showPanel(this.panelVictory);
   }
@@ -468,6 +478,20 @@ export class UIManager {
       h.classList.toggle('heart-lost', idx >= this.sim.lives);
     });
 
+    const contract = this.sim.express;
+    this.expressBanner.hidden = !contract;
+    if (contract) {
+      const { station, delivered, required, reward } = contract;
+      const complete = delivered === required;
+      const goal = complete ? 'Complete' : `Turbo arrivals ${delivered}/${required}`;
+      const label = `${station.symbol} ${station.label} EXPRESS · ${goal} · +${reward}`;
+      if (this.expressBanner.textContent !== label) {
+        this.expressBanner.textContent = label;
+        this.expressBanner.style.borderColor = complete ? '#86efac' : station.color;
+        this.expressBanner.classList.toggle('complete', complete);
+      }
+    }
+
     // Incoming Queue Preview list (next 2 scheduled trains)
     const upcoming = this.sim.spawnSchedule.filter(s => !s.spawned).slice(0, 2);
     let html = '';
@@ -483,7 +507,10 @@ export class UIManager {
     if (upcoming.length === 0 && this.sim.state === 'PLAYING') {
       html = '<span style="font-size: 11px; color: #64748b;">Schedule Finished</span>';
     }
-    this.previewList.innerHTML = html;
+    if (html !== this.lastPreview) {
+      this.previewList.innerHTML = html;
+      this.lastPreview = html;
+    }
 
     this.updateControlsUI();
   }

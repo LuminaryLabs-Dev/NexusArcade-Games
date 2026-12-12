@@ -58,6 +58,44 @@ export function runChecks() {
     sim.resolveStationArrival(t); const score=sim.score; sim.resolveStationArrival(t);
     assert(score===900 && sim.score===score && sim.waveResolvedCount===1 && sim.streak===6);
   });
+  check('Each schedule visits every unlocked station and supports its Express target', () => {
+    const { sim } = fixture();
+    for (let wave = 1; wave <= 20; wave++) {
+      sim.setupWave(wave);
+      const stops = sim.spawnSchedule.map(item => item.destination);
+      assert(new Set(stops).size === (wave < 3 ? 2 : wave < 5 ? 3 : 4));
+      assert(stops.filter(stop => stop === sim.express.station).length >= sim.express.required);
+    }
+  });
+  check('Express requires correct turbo arrivals, pays once and resets on retry', () => {
+    const { sim } = fixture();
+    sim.startStandardRun();
+    const arrive = (stop, branch, turbo) => {
+      const train = new Train('express', 'N', stop, 100);
+      train.committedBranchA = 0;
+      train.committedBranchFinal = branch;
+      train.isTurbo = turbo;
+      sim.resolveStationArrival(train);
+    };
+    arrive(STATIONS.CYAN, 0, true);
+    arrive(STATIONS.CYAN, 1, false);
+    arrive(STATIONS.AMBER, 0, true);
+    assert(sim.express.delivered === 0);
+    const before = sim.score;
+    arrive(STATIONS.CYAN, 1, true);
+    assert(sim.score === before + 170 + 200);
+    arrive(STATIONS.CYAN, 1, true);
+    assert(sim.score === before + 170 + 200 + 180);
+    sim.restartWave();
+    assert(sim.score === 0 && sim.express.delivered === 0);
+    sim.setupWave(5);
+    arrive(STATIONS.CYAN, 1, true);
+    assert(sim.score === 150 && sim.express.delivered === 1);
+    arrive(STATIONS.CYAN, 1, true);
+    assert(sim.score === 150 + 160 + 400);
+    sim.startTutorial();
+    assert(!sim.express);
+  });
   check('Wrong destination costs exactly one life', () => {
     const {sim}=fixture(); sim.state='PLAYING'; const t=new Train('wrong','N',STATIONS.LIME,100);t.committedBranchA=0;t.committedBranchFinal=0;
     sim.resolveStationArrival(t);sim.resolveStationArrival(t);assert(sim.lives===2&&sim.waveResolvedCount===1);

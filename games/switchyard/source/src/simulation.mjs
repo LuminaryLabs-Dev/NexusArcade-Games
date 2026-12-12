@@ -661,7 +661,9 @@ export class GameSimulation {
       }
       entranceToggle = entranceToggle === 'N' ? 'S' : 'N';
 
-      const destIdx = (i * 3 + waveNum) % availableDestinations.length;
+      // Step backwards through every unlocked station, even with three tracks.
+      const count = availableDestinations.length;
+      const destIdx = (waveNum + i * (count - 1)) % count;
       const destination = availableDestinations[destIdx];
 
       this.spawnSchedule.push({
@@ -673,9 +675,19 @@ export class GameSimulation {
         spawned: false
       });
     }
+
+    // The first scheduled destination always has enough departures for the goal.
+    const required = waveNum < 5 ? 1 : 2;
+    this.express = {
+      station: this.spawnSchedule[0].destination,
+      required,
+      delivered: 0,
+      reward: 200 * required
+    };
   }
 
   startTutorial() {
+    this.express = null;
     this.state = 'TUTORIAL';
     this.tutorialStep = 1;
     this.score = 0;
@@ -922,6 +934,17 @@ export class GameSimulation {
       let points = 100 + streakBonus;
       if (train.isTurbo) points += 50; // Speedrun reward
       if (isFever) points *= 2; // Rush Hour Fever 2x multiplier
+
+      const contract = this.express;
+      const expressArrival = this.state === 'PLAYING' && train.isTurbo &&
+        contract?.station.id === reachedStationId && contract.delivered < contract.required;
+      if (expressArrival) {
+        contract.delivered++;
+        if (contract.delivered === contract.required) {
+          this.score += contract.reward;
+          this.spawnFloatingText(`EXPRESS +${contract.reward}`, train.destination.x - 80, train.destination.y - 36, '#86efac');
+        }
+      }
 
       this.score += points;
       this.streak++;
