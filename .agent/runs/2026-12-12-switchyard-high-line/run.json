@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "runId": "2026-12-12-switchyard-high-line",
+  "stage": "candidate-tested-locally",
+  "game": "switchyard",
+  "nxaId": "NXA-000017",
+  "ideaId": null,
+  "baseCommit": "c8ae07638d0441ce894cd38cb0784e6ed2596453",
+  "authority": "Nexus Arcade product loop, verified changes to main. No registry advancement in this change.",
+  "releasedVersion": "0.2.0",
+  "candidate": {
+    "version": "0.3.0",
+    "location": "Assembled separately. Not included in this commit.",
+    "sourceDigest": "492f827605325e4f9b58747cadc4ff3b867d748b10618db6db4739f924ad38ec",
+    "bundleSha256": "fae1e1b0da00effe8fe9afef9dab3e6f6d23a8b8c9b87f3c15a9033e25b3fbdb",
+    "candidateCommit": null
+  },
+  "reuse": {
+    "engine": "4906076837d4020ff2e22fe98723e0922ea6af62",
+    "core": "Existing Engine fixed ticks and queued commands",
+    "gameSpecific": "Route commitments, train grades, scene layout and projected hit testing remain game-owned.",
+    "rendering": "Candidate uses the MIT Three.js modules from games/_loose-change-pass-06/stage/three. No shared Kit extraction."
+  },
+  "evidence": [
+    "tests/switchyard-lifecycle.mjs"
+  ],
+  "browserCheck": {
+    "command": "node tests/switchyard-lifecycle.mjs",
+    "mode": "Local Chromium with accelerated Engine ticks, DOM button actions, no direct simulation state edits. Isolated storage.",
+    "tested": [
+      "0.2.0 Renderer2D",
+      "0.3.0 Yard candidate"
+    ],
+    "waves": [
+      6,
+      6,
+      8,
+      8,
+      10,
+      10,
+      12,
+      12,
+      14,
+      14
+    ],
+    "score": 38800,
+    "lives": 3,
+    "outcome": "Unattended failure, retry, ten-wave victory, Endless launch, reload, best record and Endless relaunch passed on both builds."
+  },
+  "knownBlockers": [
+    "Candidate uses browser bootstrap with a project descriptor, not the configured-scene player.",
+    "Physical Quest and two-player input isolation are unverified.",
+    "Canonical Spine reconciliation pending."
+  ],
+  "nextAction": "Verify scene compatibility and device controls against the exact candidate before publishing any new package or registry pointer."
+}
