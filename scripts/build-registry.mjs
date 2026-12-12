@@ -57,18 +57,20 @@ async function build() {
       source = { repository: metadata.source.repository, ref: metadata.source.ref, basePath: metadata.source.deployPath };
       files = await hashDirectory(path.join(ROOT, "_site", "games", slug), (relative) => !metadata.source.publishPaths?.length || metadata.source.publishPaths.some((allowed) => relative === allowed || relative.startsWith(`${allowed}/`)));
     } else {
+      const sourceRef = lock.gameSourceRefs?.[slug] ?? lock.localSourceRef;
+      if (!/^[a-f0-9]{40}$/.test(sourceRef)) throw new Error('Invalid locked source for ' + slug);
       const buildPath = `games/${slug}/build`;
-      if (!(await gitExists(lock.localSourceRef, buildPath))) {
-        console.log(`registry pending: ${metadata.id} ${slug} has no build at ${lock.localSourceRef}`);
+      if (!(await gitExists(sourceRef, buildPath))) {
+        console.log(`registry pending: ${metadata.id} ${slug} has no build at ${sourceRef}`);
         continue;
       }
-      source = { repository: LOCAL_REPOSITORY, ref: lock.localSourceRef, basePath: buildPath };
-      files = await localFiles(lock.localSourceRef, slug);
+      source = { repository: LOCAL_REPOSITORY, ref: sourceRef, basePath: buildPath };
+      files = await localFiles(sourceRef, slug);
       if (gameEntry(metadata) === "game.nexus") {
         const covered = new Set(files.map(file => file.path));
         await validateNativePayload(metadata, async relative => {
           if (!covered.has(relative)) throw new Error(`${metadata.id}: pinned native file is not in the installer manifest: ${relative}`);
-          return gitBytes(lock.localSourceRef, `${buildPath}/${relative}`);
+          return gitBytes(sourceRef, `${buildPath}/${relative}`);
         });
       }
     }
@@ -87,6 +89,7 @@ async function build() {
       controls: Array.isArray(metadata.controls) ? metadata.controls : [],
       manifestPath: `registry/games/${metadata.id}.json`,
     };
+    if (manifest.entry !== "index.html") game.entry = manifest.entry;
     const thumbnail = thumbnailUrl(source, metadata.thumbnail);
     if (thumbnail) game.thumbnail = thumbnail;
     games.push(game);

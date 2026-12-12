@@ -1,3 +1,13 @@
 {
-  "localSourceRef": "75919a8287201044193ce59095634a43044c0b92"
+  "localSourceRef": "75919a8287201044193ce59095634a43044c0b92",
+  "gameSourceRefs": {
+    "switchyard": "c0d89e6d04b2c7b55ec2e715d40f31f376457685",
+    "slip-cast-firing-line": "4e09d5a97311b54c081018a321f2ca50346d8478",
+    "mail-hook": "649ecc4963866f96e680a6a98fe3e76f4497aca2",
+    "shift-dock": "eafdd46b2184329b06cff5ba8e26da0ac6992a79",
+    "counterweight": "3034943c1e06b72cbdc225f3c72934f545f85d5f",
+    "scene-change": "aa7771b15a532d9d6d9cc03dfd63b7549415c534",
+    "skip-current": "de3a2f4a001e67d597facab87870b405c6ec9acf",
+    "bag-check": "a7edc9b72d1acad74090bf84e26bd109504d0bd5"
+  }
 }

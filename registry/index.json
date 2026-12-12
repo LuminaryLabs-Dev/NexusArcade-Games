@@ -290,6 +290,27 @@
       "manifestPath": "registry/games/NXA-000016.json"
     },
     {
+      "id": "NXA-000017",
+      "title": "Switchyard",
+      "slug": "switchyard",
+      "description": "Route trains through three switches and four stations. Time a turbo arrival at the Express station for a bonus across ten waves and an unlockable endless yard.",
+      "genre": "Railway Dispatch",
+      "status": "playable",
+      "version": "0.2.0",
+      "featured": false,
+      "sortOrder": 17,
+      "controls": [
+        "A / B / C: switch routes",
+        "1 / 2: entrance signals",
+        "E: emergency brake",
+        "W: turbo whistle",
+        "Space / Escape: pause",
+        "M: mute",
+        "Pointer / touch: railway controls and on-screen buttons"
+      ],
+      "manifestPath": "registry/games/NXA-000017.json"
+    },
+    {
       "id": "NXA-000020",
       "slug": "slip-cast-firing-line",
       "title": "Slip Cast: Firing Line",
@@ -304,7 +325,8 @@
         "On-screen directions: roll",
         "R / Restart: try again"
       ],
-      "manifestPath": "registry/games/NXA-000020.json"
+      "manifestPath": "registry/games/NXA-000020.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000021",
@@ -321,7 +343,8 @@
         "Space / Jump: hop into a moving pouch",
         "R / Restart: try again"
       ],
-      "manifestPath": "registry/games/NXA-000021.json"
+      "manifestPath": "registry/games/NXA-000021.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000022",
@@ -338,7 +361,8 @@
         "On-screen arrows: steer on touch",
         "R / Restart: try again"
       ],
-      "manifestPath": "registry/games/NXA-000022.json"
+      "manifestPath": "registry/games/NXA-000022.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000023",
@@ -355,7 +379,8 @@
         "On-screen arrows: steer on touch",
         "R / Restart: try again"
       ],
-      "manifestPath": "registry/games/NXA-000023.json"
+      "manifestPath": "registry/games/NXA-000023.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000024",
@@ -372,7 +397,8 @@
       ],
       "sortOrder": 24,
       "featured": false,
-      "manifestPath": "registry/games/NXA-000024.json"
+      "manifestPath": "registry/games/NXA-000024.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000025",
@@ -389,7 +415,8 @@
       ],
       "sortOrder": 25,
       "featured": false,
-      "manifestPath": "registry/games/NXA-000025.json"
+      "manifestPath": "registry/games/NXA-000025.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000026",
@@ -405,7 +432,8 @@
         "Click or tap a bag through an open scanner",
         "Restart: reset"
       ],
-      "manifestPath": "registry/games/NXA-000026.json"
+      "manifestPath": "registry/games/NXA-000026.json",
+      "entry": "game.nexus"
     }
   ]
 }

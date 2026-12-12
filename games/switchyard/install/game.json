@@ -2,10 +2,10 @@
   "id": "NXA-000017",
   "title": "Switchyard",
   "slug": "switchyard",
-  "description": "Dispatch miniature trains through a branching railway. Hold entrance signals, commit routes safely, and guide each train to its matching station across ten waves and an unlockable endless yard.",
+  "description": "Route trains through three switches and four stations. Time a turbo arrival at the Express station for a bonus across ten waves and an unlockable endless yard.",
   "genre": "Railway Dispatch",
-  "status": "prototype",
-  "version": "0.1.0",
+  "status": "playable",
+  "version": "0.2.0",
   "featured": false,
   "sortOrder": 17,
   "offlineReady": true,
@@ -18,6 +18,5 @@
     "Space / Escape: pause",
     "M: mute",
     "Pointer / touch: railway controls and on-screen buttons"
-  ],
-  "registryPending": true
+  ]
 }

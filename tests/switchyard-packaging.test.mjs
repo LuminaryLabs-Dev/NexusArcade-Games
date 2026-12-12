@@ -10,7 +10,13 @@ test('Switchyard permanent ID is unique across every repository game',async()=>{
   if(!e.isDirectory()||e.name.startsWith('_'))continue;
   const m=JSON.parse(await readFile(`games/${e.name}/install/game.json`));assert.ok(!ids.has(m.id),`duplicate ${m.id}`);ids.add(m.id);
  } assert.ok(ids.has('NXA-000017'));
- const m=JSON.parse(await readFile(`${base}/install/game.json`));assert.equal(m.registryPending,true);assert.equal(m.status,'prototype');
+ const m=JSON.parse(await readFile(`${base}/install/game.json`));assert.equal(m.registryPending,undefined);
+ assert.equal(m.status,'playable');
+ const manifest=JSON.parse(await readFile(`${base}/install/manifest.json`));
+ assert.deepEqual(manifest,JSON.parse(await readFile('registry/games/NXA-000017.json')));
+ assert.equal(manifest.version,m.version);
+ assert.equal(manifest.entry,'index.html');
+ assert.equal(manifest.source.ref,JSON.parse(await readFile('registry/source-lock.json')).gameSourceRefs.switchyard);
 });
 test('Switchyard source and packaged payload have identical bytes and local module imports',async()=>{
  const names=await files(`${base}/source`);assert.deepEqual(await files(`${base}/build`),names);

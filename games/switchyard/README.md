@@ -1,6 +1,6 @@
 # Switchyard
 
-NXA-000017 · version0.1.0 · prototype · registry promotion pending
+NXA-000017 · version 0.2.0 · browser game · Express contracts
 
 Dispatch miniature trains through two entrances, one shared merge, three switches and four stations. Preserve a route after its train commits and wait for the rear carriage to clear before changing it. The supplied ten-wave Standard Shift, tutorial, unlockable Endless Yard, emergency braking, turbo whistle, streak/fever/close-call feedback, settings and procedural railway presentation remain game-owned.
 
