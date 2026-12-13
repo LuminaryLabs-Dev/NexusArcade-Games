@@ -1,4 +1,4 @@
-import {embedded,makeOverlay} from './cabinet.mjs';
+import {makeOverlay} from './cabinet.mjs';
 import * as T from '../vendor/three/three.module.js';
 import {createArboriaView as fallback} from './view.mjs';
 
@@ -9,10 +9,13 @@ const palette = {oak:0x80df42,pine:0x15bd81,cherry:0xff75a0,willow:0xffc143};
 
 export function createArboriaView(canvas,options){
   const context=canvas.getContext('webgl2',{antialias:true,alpha:false});
-  if(!context)return fallback(canvas,options);
+  if(!context){
+    if(options.direct)throw Error('This scene requires WebGL 2');
+    return fallback(canvas,options);
+  }
   const renderer=new T.WebGLRenderer({canvas,context});
   canvas.dataset.renderer='webgl2';
-  const overlay=embedded?makeOverlay():null;
+  const overlay=options.embedded?makeOverlay(options.menu):null;
   const scene=new T.Scene(), planet=new T.Group(), camera=new T.PerspectiveCamera(40,1,.1,40);
   scene.add(planet);
   const sun=new T.DirectionalLight(0xffefd3,2.25);
@@ -136,6 +139,7 @@ export function createArboriaView(canvas,options){
   }
   function resize(){
     const {width:w,height:h}=canvas.getBoundingClientRect();
+    if(!w||!h)return;
     renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.setSize(w,h,false);
     camera.aspect=w/h;camera.updateProjectionMatrix();
   }
@@ -144,26 +148,44 @@ export function createArboriaView(canvas,options){
     const id=hit(x/canvas.clientWidth*2-1,1-y/canvas.clientHeight*2);
     if(id!==null)options.onSelect(id);return id;
   }
-  canvas.addEventListener('pointerdown',e=>{
+  const listen=(type,fn,opts)=>canvas.addEventListener(type,fn,{...opts,signal:options.signal});
+  listen('pointerdown',e=>{
     if(!e.isPrimary)return;
     drag={x:e.clientX,y:e.clientY,yaw,pitch,moved:false};canvas.setPointerCapture(e.pointerId);
   });
-  canvas.addEventListener('pointermove',e=>{
+  listen('pointermove',e=>{
     if(!drag||!e.isPrimary)return;
     const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
     if(Math.hypot(dx,dy)>5)drag.moved=true;
     if(drag.moved){yaw=drag.yaw;pitch=drag.pitch;rotate(-dx*.006/zoom,dy*.006/zoom)}
   });
-  canvas.addEventListener('pointercancel',()=>drag=null);
-  canvas.addEventListener('pointerup',e=>{
+  listen('pointercancel',()=>drag=null);
+  listen('pointerup',e=>{
     if(!drag||!e.isPrimary)return;
     const r=canvas.getBoundingClientRect();
     if(!drag.moved)pick(e.clientX-r.left,e.clientY-r.top);
     else options.onFocus(hit(0,0));
     drag=null;
   });
-  canvas.addEventListener('wheel',e=>{e.preventDefault();zoom=clamp(zoom*Math.exp(-e.deltaY*.001),.72,1.85)},{passive:false});
-  return {render,resize,pick,rotate,focusCenter(game){const id=hit(0,0);if(id!==null)game.select(id);return id},
+  listen('wheel',e=>{e.preventDefault();zoom=clamp(zoom*Math.exp(-e.deltaY*.001),.72,1.85)},{passive:false});
+  return {render,resize,pick,rotate,
+    zoomBy(delta){zoom=clamp(zoom*Math.exp(delta),.72,1.85)},
+    dispose(){
+      overlay?.dispose();
+      const resources=new Set();
+      scene.traverse(node=>{
+        if(node.geometry)resources.add(node.geometry);
+        for(const material of [node.material].flat().filter(Boolean)){
+          resources.add(material);
+          for(const value of Object.values(material))if(value?.isTexture)resources.add(value);
+        }
+      });
+      for(const item of resources)item.dispose();
+      scene.clear();
+      renderer.dispose();
+      renderer.forceContextLoss();
+    },
+    focusCenter(game){const id=hit(0,0);if(id!==null)game.select(id);return id},
     faceGrove(game,focus){
       const s=game.snapshot(),id=focus??s.startingCells[0],[x,y,z]=s.cells[id].normal;
       yaw=Math.atan2(x,z);pitch=Math.atan2(y,Math.hypot(x,z));zoom=1;drag=null;prior='';game.select(id);

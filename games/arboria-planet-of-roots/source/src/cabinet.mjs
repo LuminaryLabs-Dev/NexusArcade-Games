@@ -3,8 +3,8 @@
 import * as T from '../vendor/three/three.module.js';
 export const embedded=window.frameElement?.classList.contains('arcade-game')===true;
 export const tools=['Find soil','Next tree','Water','Rain','Pause'];
-export const menu={index:-1};
-export function makeOverlay(){
+
+export function makeOverlay(menu){
   const canvas=document.createElement('canvas');
   canvas.width=960;canvas.height=540;
   const ctx=canvas.getContext('2d'),map=new T.CanvasTexture(canvas);
@@ -16,7 +16,7 @@ export function makeOverlay(){
     ctx.font='bold '+size+'px system-ui';ctx.textAlign='center';ctx.fillStyle=color;ctx.fillText(text,480,y,915);
   }
   let prior='';
-  return (renderer,s)=>{
+  const draw=(renderer,s)=>{
     const c=s.cells[s.selectedCell],tree=s.species[s.selectedSpecies];
     const task=c.unlocked?(c.isWater?'Ocean':c.treeId!==null?'Occupied':'Plant '+tree.name+' · '+tree.cost):c.neighbors.some(i=>s.cells[i].unlocked)?'Claim · 15':'Out of reach';
     const key=[menu.index,task,s.mode,s.score,Math.ceil(s.remaining),s.energy,s.missionIndex,tree.name,s.raining,s.events.at(-1)?.message].join('|');
@@ -46,4 +46,10 @@ export function makeOverlay(){
     }
     renderer.autoClear=false;renderer.render(scene,camera);renderer.autoClear=true;
   };
+  draw.dispose=()=>{
+    map.dispose();
+    scene.children[0].geometry.dispose();
+    scene.children[0].material.dispose();
+  };
+  return draw;
 }

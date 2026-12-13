@@ -1,15 +1,18 @@
+import { checkSessionMetadata, validateOfflineSession } from "./offline-session.mjs";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
 export const CONSOLE_ENGINE_REF = "491677d17082ef5567eb3368b629e4f5b2468bfd";
 
 export function gameEntry(metadata) {
+  if (metadata.offlineSessionDigest !== undefined) checkSessionMetadata(metadata);
   const entry = metadata.entry ?? "index.html";
   if (entry !== "index.html" && entry !== "game.nexus") throw new Error(`${metadata.id}: unsupported game entry`);
   if (entry === "game.nexus" && metadata.source) throw new Error(`${metadata.id}: native entries must use a local build`);
   return entry;
 }
 export async function validateNativeBuild(metadata, directory) {
+  if (metadata.offlineSessionDigest !== undefined) return validateOfflineSession(metadata, directory);
   return validateNativePayload(metadata, async relative => readFile(path.join(directory, relative), "utf8"));
 }
 export async function validateNativePayload(metadata, readBytes) {

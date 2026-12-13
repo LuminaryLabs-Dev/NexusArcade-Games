@@ -1,3 +1,4 @@
+import { checkSessionInventory } from "./offline-session.mjs";
 import { gameEntry } from "./game-entry.mjs";
 
 const ID_RE = /^NXA-[0-9]{6}$/;
@@ -16,13 +17,21 @@ export function buildGameManifest({ metadata, source, files }) {
   if (!files.length || !files.some((file) => file.path === entry)) throw new Error(`${metadata.id}: install files must include ${entry}`);
   const uniquePaths = new Set(files.map((file) => file.path));
   if (uniquePaths.size !== files.length) throw new Error(`${metadata.id}: duplicate install path`);
+  const preview = metadata.offlineSessionDigest !== undefined;
+  if (preview) {
+    if (source.repository !== "LuminaryLabs-Dev/NexusArcade-Games" ||
+        source.basePath !== "games/" + metadata.slug + "/build") {
+      throw Error(metadata.id + ": invalid session source");
+    }
+    checkSessionInventory(metadata, files);
+  }
   const manifest = {
     schemaVersion: 1,
     id: metadata.id,
     slug: metadata.slug,
     version: metadata.version,
     entry,
-    offlineReady: entry === "game.nexus" ? false : metadata.offlineReady !== false,
+    offlineReady: entry === "game.nexus" ? preview : metadata.offlineReady !== false,
     source,
     files: [...files].sort((a, b) => a.path.localeCompare(b.path)),
   };

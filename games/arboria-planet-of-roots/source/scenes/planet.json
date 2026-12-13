@@ -3,6 +3,7 @@
   "seed": 76123,
   "cells": 642,
   "ruleSet": "restoration",
+  "session": "src/session.mjs",
   "entry": "src/main.mjs",
   "rain": {
     "rule": "scenes/rain.camel",

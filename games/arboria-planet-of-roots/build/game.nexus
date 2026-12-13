@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000012",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "startScene": "scenes/planet.json",
   "scenes": [
     "scenes/planet.json"
@@ -16,6 +16,7 @@
     "src/globe.mjs",
     "src/load.mjs",
     "src/main.mjs",
+    "src/session.mjs",
     "src/rain.mjs",
     "src/sound.mjs",
     "src/view.mjs",
@@ -49,6 +50,7 @@
   "inputActions": [
     "rotate",
     "primary",
+    "secondary",
     "cycle-species",
     "water",
     "rain",
