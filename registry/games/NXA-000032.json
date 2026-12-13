@@ -2,15 +2,20 @@
   "schemaVersion": 1,
   "id": "NXA-000032",
   "slug": "border-colors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
+    "ref": "219f158005a186fd7cdff0abe3727e856234d294",
     "basePath": "games/border-colors/build"
   },
   "files": [
+    {
+      "path": "cabinet-input.mjs",
+      "bytes": 597,
+      "sha256": "1a578271ffb8653c5a2b437e7e9f7b7d5d08addf771e735fec6a6ca240fb360f"
+    },
     {
       "path": "game.mjs",
       "bytes": 6390,
@@ -18,13 +23,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 477,
-      "sha256": "8667832b65176dff55afecceb7132e25fb3f83b1f569480f0db623a933adc236"
+      "bytes": 502,
+      "sha256": "6087f809190480d4045cf17a1a0a276627747f9da03e75ca8b240bcd6035f632"
     },
     {
       "path": "main.scene.json",
-      "bytes": 3705,
-      "sha256": "3064a94db4e7992198dcfe388e261636c00924450ed7de113fd2599ffc06a2a2"
+      "bytes": 9108,
+      "sha256": "5a670d90fb4d137b302e258bdba69d9c9fb6d29a6cc961f58ed87c669cdf6827"
     },
     {
       "path": "rules.mjs",

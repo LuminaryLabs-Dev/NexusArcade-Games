@@ -12,11 +12,6 @@
   },
   "files": [
     {
-      "path": "NEXUSENGINE-LICENSE",
-      "bytes": 1070,
-      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
-    },
-    {
       "path": "engine.mjs",
       "bytes": 1804041,
       "sha256": "0963a807820a59695bcb68979b9c5d105a12b3bcc2671ffdb078926cf8e8e907"
@@ -35,6 +30,11 @@
       "path": "main.scene.json",
       "bytes": 1627,
       "sha256": "6abb407338b0123ae802af29a933f745aa247d3c7da0a02c7fea5d4ca99f7f33"
+    },
+    {
+      "path": "NEXUSENGINE-LICENSE",
+      "bytes": 1070,
+      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
     },
     {
       "path": "score.mjs",

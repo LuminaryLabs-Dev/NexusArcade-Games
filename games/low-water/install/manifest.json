@@ -12,11 +12,6 @@
   },
   "files": [
     {
-      "path": "NEXUSENGINE-LICENSE",
-      "bytes": 1070,
-      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
-    },
-    {
       "path": "artifacts/manifest.json",
       "bytes": 16762,
       "sha256": "3912e8c6feff4aa50d14d2859e1990a55cf5684748be68adf09ff9a6b5cfe7bb"
@@ -50,6 +45,11 @@
       "path": "main.scene.json",
       "bytes": 15608,
       "sha256": "403059cf99955087b5c58e085edb3b7a795ace46509687e9403b5b9369889501"
+    },
+    {
+      "path": "NEXUSENGINE-LICENSE",
+      "bytes": 1070,
+      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
     }
   ],
   "runtimeDependencies": []

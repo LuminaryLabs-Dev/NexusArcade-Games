@@ -5,7 +5,7 @@
   "description": "Pilot a rescue aircraft through a five-minute city evacuation. Glide between rooftops to save fuel, collect survivors, and land at the marked pad to unload, refuel, and repair.",
   "genre": "Arcade Flight Rescue",
   "status": "prototype",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "featured": false,
   "sortOrder": 16,
   "offlineReady": true,
