@@ -141,12 +141,53 @@ function drawRun(){const p=state.player;const camera=worldRenderer.drawGround(ct
   for(const b of state.projectiles){ctx.fillStyle=b.color;const x=b.x-camX,y=b.y-camY;ctx.fillRect(x-3,y-3,6,6);}
   for(const f of state.effects){const x=f.x-camX,y=f.y-camY;ctx.save();ctx.globalAlpha=clamp(f.life*4,0,1);if(f.kind==='particle'){ctx.fillStyle=f.color;ctx.fillRect(x-2,y-2,4,4);}else if(f.kind==='ring'){ctx.strokeStyle=f.color;ctx.lineWidth=3;ctx.beginPath();ctx.arc(x,y,f.r,0,TAU);ctx.stroke();}else if(f.kind==='chain'){ctx.strokeStyle=f.color;ctx.lineWidth=3;ctx.setLineDash([7,5]);ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(f.x2-camX,f.y2-camY);ctx.stroke();}else{ctx.strokeStyle=f.color;ctx.lineWidth=8;ctx.beginPath();ctx.arc(x,y,64,f.a-.6,f.a+.6);ctx.stroke();}ctx.restore();}
   worldRenderer.drawRoofs(ctx,buildings,roofOpacity,camX,camY);drawTether(ctx,p,state.timer,animation,camX,camY);
+  drawInteractionHint(p.x-camX,p.y-camY);
 }
 function draw(){ctx.imageSmoothingEnabled=false;ctx.clearRect(0,0,W,H);if(state.mode==='run'||state.mode==='result')drawRun();else drawAttract();}
 function updateHud(){const p=state.player;if(!p)return;const min=Math.floor(state.timer/60),sec=Math.floor(state.timer%60);ui.timer.textContent=`${min}:${String(sec).padStart(2,'0')}`;ui.timer.style.color=state.timer<20?'#f15a66':'';const distance=Math.round(Math.hypot(p.x,p.y)/WORLD_CONFIG.tileSize);ui.wave.textContent=state.wave===6?`Final recall · ${state.region}`:`${state.town||state.region} · ${distance} tiles from Spire`;ui.gold.textContent=state.runGold;ui.kills.textContent=state.runKills;ui.hp.style.width=`${clamp(p.hp/p.maxHp*100,0,100)}%`;ui.fury.style.width=`${p.fury}%`;document.querySelectorAll('[data-skill]').forEach(el=>el.classList.toggle('cool',p.cool[Number(el.dataset.skill)]>0));}
 function frame(now){const dt=(now-last)/1000;last=now;animation+=dt;state.frames++;state.fpsClock+=dt;if(state.fpsClock>=1){state.fps=Math.round(state.frames/state.fpsClock);state.frames=0;state.fpsClock=0;}if(state.mode==='run'&&!state.paused)ticker.consume(dt,update);draw();requestAnimationFrame(frame);}
 
-function interact(){if(state.mode!=='run')return;const props=chunks.activeChunks().flatMap(chunk=>chunk.props).sort((a,b)=>a.id.localeCompare(b.id));const target=props.filter(prop=>prop.kind==='gate'&&!worldState.isShortcutOpen(prop.id)).map(prop=>({prop,distance:Math.hypot(prop.x-state.player.x,prop.y-state.player.y)})).sort((a,b)=>a.distance-b.distance)[0];if(target&&target.distance<78){worldState.openShortcut(target.prop.id);spatial.rebuild(chunks.colliders());say('Permanent shortcut opened');sound('gold');return;}const shrine=props.filter(prop=>prop.kind==='shrine').map(prop=>({prop,distance:Math.hypot(prop.x-state.player.x,prop.y-state.player.y)})).sort((a,b)=>a.distance-b.distance)[0];if(shrine&&shrine.distance<72){worldState.discoverLandmark(shrine.prop.id);say('Landmark remembered');sound('skill');return;}say('Nothing nearby to use');}
+// The prompt and E share the same range, priority and tie-breaking rules.
+function interactionTarget(){
+  const p=state.player;
+  let gate,shrine,gateDistance=78,shrineDistance=72;
+  for(const chunk of chunks.activeChunks())for(const prop of chunk.props){
+    if(prop.kind!=='gate'&&prop.kind!=='shrine')continue;
+    const d=Math.hypot(prop.x-p.x,prop.y-p.y);
+    if(prop.kind==='gate'){
+      if(!worldState.isShortcutOpen(prop.id)&&(d<gateDistance||(gate&&d===gateDistance&&prop.id.localeCompare(gate.id)<0))){
+        gate=prop;gateDistance=d;
+      }
+    }else if(d<shrineDistance||(shrine&&d===shrineDistance&&prop.id.localeCompare(shrine.id)<0)){
+      shrine=prop;shrineDistance=d;
+    }
+  }
+  return gate||shrine;
+}
+function drawInteractionHint(x,y){
+  if(state.mode!=='run'||state.paused)return;
+  const target=interactionTarget();
+  if(!target||(target.kind==='shrine'&&save.world.knownLandmarks.includes(target.id)))return;
+  const label=target.kind==='gate'?'E — Open permanent shortcut':'E — Remember shrine';
+  ctx.save();
+  ctx.font='bold 16px Georgia, serif';
+  ctx.textAlign='center';ctx.textBaseline='middle';
+  const width=Math.ceil(ctx.measureText(label).width)+24;
+  const left=Math.round(x-width/2),top=Math.round(y-86);
+  ctx.fillStyle='rgba(16,12,16,.94)';ctx.fillRect(left,top,width,30);
+  ctx.strokeStyle='#b88a43';ctx.strokeRect(left+.5,top+.5,width-1,29);
+  ctx.fillStyle='#ffe4ad';ctx.fillText(label,left+width/2,top+16);
+  ctx.restore();
+}
+function interact(){
+  if(state.mode!=='run')return;
+  const target=interactionTarget();
+  if(target?.kind==='gate'){
+    worldState.openShortcut(target.id);spatial.rebuild(chunks.colliders());say('Permanent shortcut opened');sound('gold');return;
+  }
+  if(target){worldState.discoverLandmark(target.id);say('Landmark remembered');sound('skill');return;}
+  say('Nothing nearby to use');
+}
 
 addEventListener('keydown',e=>{if(state.mode==='menu'){
   if(e.code==='Escape'){e.preventDefault();menuPane('main');return;}
