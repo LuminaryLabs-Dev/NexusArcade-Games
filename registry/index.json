@@ -352,7 +352,8 @@
         "M: mute",
         "Pointer / touch: on-screen controls"
       ],
-      "manifestPath": "registry/games/NXA-000018.json"
+      "manifestPath": "registry/games/NXA-000018.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/springjack-express/build/cover.jpg"
     },
     {
       "id": "NXA-000019",
@@ -372,7 +373,8 @@
         "Escape: pause",
         "Pointer / touch: menu and movement controls"
       ],
-      "manifestPath": "registry/games/NXA-000019.json"
+      "manifestPath": "registry/games/NXA-000019.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/cargo-crush/build/cover.jpg"
     },
     {
       "id": "NXA-000020",
@@ -390,7 +392,8 @@
         "R / Restart: try again"
       ],
       "manifestPath": "registry/games/NXA-000020.json",
-      "entry": "game.nexus"
+      "entry": "game.nexus",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/slip-cast-firing-line/build/cover.jpg"
     },
     {
       "id": "NXA-000021",
@@ -408,7 +411,8 @@
         "R / Restart: try again"
       ],
       "manifestPath": "registry/games/NXA-000021.json",
-      "entry": "game.nexus"
+      "entry": "game.nexus",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/mail-hook/build/cover.jpg"
     },
     {
       "id": "NXA-000022",
@@ -426,7 +430,8 @@
         "R / Restart: try again"
       ],
       "manifestPath": "registry/games/NXA-000022.json",
-      "entry": "game.nexus"
+      "entry": "game.nexus",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/shift-dock/build/cover.jpg"
     },
     {
       "id": "NXA-000023",
@@ -444,7 +449,8 @@
         "R / Restart: try again"
       ],
       "manifestPath": "registry/games/NXA-000023.json",
-      "entry": "game.nexus"
+      "entry": "game.nexus",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/counterweight/build/cover.jpg"
     },
     {
       "id": "NXA-000024",
@@ -462,7 +468,8 @@
       "sortOrder": 24,
       "featured": false,
       "manifestPath": "registry/games/NXA-000024.json",
-      "entry": "game.nexus"
+      "entry": "game.nexus",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/scene-change/build/cover.jpg"
     },
     {
       "id": "NXA-000025",
@@ -480,7 +487,8 @@
       "sortOrder": 25,
       "featured": false,
       "manifestPath": "registry/games/NXA-000025.json",
-      "entry": "game.nexus"
+      "entry": "game.nexus",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/skip-current/build/cover.jpg"
     },
     {
       "id": "NXA-000026",
@@ -497,7 +505,8 @@
         "Restart: reset"
       ],
       "manifestPath": "registry/games/NXA-000026.json",
-      "entry": "game.nexus"
+      "entry": "game.nexus",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/bag-check/build/cover.jpg"
     },
     {
       "id": "NXA-000027",
@@ -512,7 +521,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000027.json"
+      "manifestPath": "registry/games/NXA-000027.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/after-you/build/cover.jpg"
     },
     {
       "id": "NXA-000028",
@@ -527,7 +537,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000028.json"
+      "manifestPath": "registry/games/NXA-000028.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/back-it-in/build/cover.jpg"
     },
     {
       "id": "NXA-000029",
@@ -542,7 +553,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000029.json"
+      "manifestPath": "registry/games/NXA-000029.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/bellows-child/build/cover.jpg"
     },
     {
       "id": "NXA-000030",
@@ -557,7 +569,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000030.json"
+      "manifestPath": "registry/games/NXA-000030.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/between-the-posts/build/cover.jpg"
     },
     {
       "id": "NXA-000031",
@@ -572,7 +585,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000031.json"
+      "manifestPath": "registry/games/NXA-000031.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/blank-space-slides/build/cover.jpg"
     },
     {
       "id": "NXA-000032",
@@ -587,7 +601,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000032.json"
+      "manifestPath": "registry/games/NXA-000032.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/border-colors/build/cover.jpg"
     },
     {
       "id": "NXA-000033",
@@ -602,7 +617,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000033.json"
+      "manifestPath": "registry/games/NXA-000033.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/borrowed-friction-tray/build/cover.jpg"
     },
     {
       "id": "NXA-000034",
@@ -617,7 +633,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000034.json"
+      "manifestPath": "registry/games/NXA-000034.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/brake-baton/build/cover.jpg"
     },
     {
       "id": "NXA-000035",
@@ -632,7 +649,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000035.json"
+      "manifestPath": "registry/games/NXA-000035.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/brake-trail/build/cover.jpg"
     },
     {
       "id": "NXA-000036",
@@ -647,7 +665,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000036.json"
+      "manifestPath": "registry/games/NXA-000036.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/bridge-or-ferry/build/cover.jpg"
     },
     {
       "id": "NXA-000037",
@@ -662,7 +681,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000037.json"
+      "manifestPath": "registry/games/NXA-000037.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/canopy-catch/build/cover.jpg"
     },
     {
       "id": "NXA-000038",
@@ -677,7 +697,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000038.json"
+      "manifestPath": "registry/games/NXA-000038.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/catch-a-rung/build/cover.jpg"
     },
     {
       "id": "NXA-000039",
@@ -692,7 +713,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000039.json"
+      "manifestPath": "registry/games/NXA-000039.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/chosen-solid/build/cover.jpg"
     },
     {
       "id": "NXA-000040",
@@ -707,7 +729,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000040.json"
+      "manifestPath": "registry/games/NXA-000040.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/clutch-plate/build/cover.jpg"
     },
     {
       "id": "NXA-000041",
@@ -722,7 +745,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000041.json"
+      "manifestPath": "registry/games/NXA-000041.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/cold-corners/build/cover.jpg"
     },
     {
       "id": "NXA-000042",
@@ -737,7 +761,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000042.json"
+      "manifestPath": "registry/games/NXA-000042.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/crosswind-hall/build/cover.jpg"
     },
     {
       "id": "NXA-000043",
@@ -752,7 +777,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000043.json"
+      "manifestPath": "registry/games/NXA-000043.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/debris-boom/build/cover.jpg"
     },
     {
       "id": "NXA-000044",
@@ -767,7 +793,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000044.json"
+      "manifestPath": "registry/games/NXA-000044.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/delicate-bell/build/cover.jpg"
     },
     {
       "id": "NXA-000045",
@@ -782,7 +809,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000045.json"
+      "manifestPath": "registry/games/NXA-000045.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/draft-rider/build/cover.jpg"
     },
     {
       "id": "NXA-000046",
@@ -797,7 +825,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000046.json"
+      "manifestPath": "registry/games/NXA-000046.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/excavation-shade/build/cover.jpg"
     },
     {
       "id": "NXA-000047",
@@ -812,7 +841,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000047.json"
+      "manifestPath": "registry/games/NXA-000047.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/false-compass/build/cover.jpg"
     },
     {
       "id": "NXA-000048",
@@ -827,7 +857,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000048.json"
+      "manifestPath": "registry/games/NXA-000048.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/feed-ring/build/cover.jpg"
     },
     {
       "id": "NXA-000049",
@@ -842,7 +873,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000049.json"
+      "manifestPath": "registry/games/NXA-000049.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/fossil-stride/build/cover.jpg"
     },
     {
       "id": "NXA-000050",
@@ -857,7 +889,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000050.json"
+      "manifestPath": "registry/games/NXA-000050.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/frame-hold/build/cover.jpg"
     },
     {
       "id": "NXA-000051",
@@ -872,7 +905,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000051.json"
+      "manifestPath": "registry/games/NXA-000051.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/hem-line/build/cover.jpg"
     },
     {
       "id": "NXA-000052",
@@ -887,7 +921,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000052.json"
+      "manifestPath": "registry/games/NXA-000052.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/hinge-light/build/cover.jpg"
     },
     {
       "id": "NXA-000053",
@@ -902,7 +937,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000053.json"
+      "manifestPath": "registry/games/NXA-000053.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/inside-line/build/cover.jpg"
     },
     {
       "id": "NXA-000054",
@@ -917,7 +953,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000054.json"
+      "manifestPath": "registry/games/NXA-000054.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/knock-twice/build/cover.jpg"
     },
     {
       "id": "NXA-000055",
@@ -932,7 +969,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000055.json"
+      "manifestPath": "registry/games/NXA-000055.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/latch-step/build/cover.jpg"
     },
     {
       "id": "NXA-000056",
@@ -947,7 +985,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000056.json"
+      "manifestPath": "registry/games/NXA-000056.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/lighthouse-footpath/build/cover.jpg"
     },
     {
       "id": "NXA-000057",
@@ -962,7 +1001,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000057.json"
+      "manifestPath": "registry/games/NXA-000057.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/lodestone-lull/build/cover.jpg"
     },
     {
       "id": "NXA-000058",
@@ -977,7 +1017,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000058.json"
+      "manifestPath": "registry/games/NXA-000058.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/log-roll-courtesy/build/cover.jpg"
     },
     {
       "id": "NXA-000059",
@@ -992,7 +1033,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000059.json"
+      "manifestPath": "registry/games/NXA-000059.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/long-pour/build/cover.jpg"
     },
     {
       "id": "NXA-000060",
@@ -1007,7 +1049,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000060.json"
+      "manifestPath": "registry/games/NXA-000060.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/long-way-in/build/cover.jpg"
     },
     {
       "id": "NXA-000061",
@@ -1022,7 +1065,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000061.json"
+      "manifestPath": "registry/games/NXA-000061.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/loose-change/build/cover.jpg"
     },
     {
       "id": "NXA-000062",
@@ -1037,7 +1081,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000062.json"
+      "manifestPath": "registry/games/NXA-000062.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/low-water/build/cover.jpg"
     },
     {
       "id": "NXA-000063",
@@ -1052,7 +1097,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000063.json"
+      "manifestPath": "registry/games/NXA-000063.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/map-on-a-kite/build/cover.jpg"
     },
     {
       "id": "NXA-000064",
@@ -1067,7 +1113,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000064.json"
+      "manifestPath": "registry/games/NXA-000064.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/mirror-escort-coach/build/cover.jpg"
     },
     {
       "id": "NXA-000065",
@@ -1082,7 +1129,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000065.json"
+      "manifestPath": "registry/games/NXA-000065.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/moles-first-snowman/build/cover.jpg"
     },
     {
       "id": "NXA-000066",
@@ -1097,7 +1145,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000066.json"
+      "manifestPath": "registry/games/NXA-000066.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/moving-horizon/build/cover.jpg"
     },
     {
       "id": "NXA-000067",
@@ -1112,7 +1161,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000067.json"
+      "manifestPath": "registry/games/NXA-000067.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/night-index/build/cover.jpg"
     },
     {
       "id": "NXA-000068",
@@ -1127,7 +1177,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000068.json"
+      "manifestPath": "registry/games/NXA-000068.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/one-bounce/build/cover.jpg"
     },
     {
       "id": "NXA-000069",
@@ -1142,7 +1193,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000069.json"
+      "manifestPath": "registry/games/NXA-000069.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/one-liar/build/cover.jpg"
     },
     {
       "id": "NXA-000070",
@@ -1157,7 +1209,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000070.json"
+      "manifestPath": "registry/games/NXA-000070.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/out-of-plumb/build/cover.jpg"
     },
     {
       "id": "NXA-000071",
@@ -1172,7 +1225,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000071.json"
+      "manifestPath": "registry/games/NXA-000071.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/package-breath/build/cover.jpg"
     },
     {
       "id": "NXA-000072",
@@ -1187,7 +1241,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000072.json"
+      "manifestPath": "registry/games/NXA-000072.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/panning-shot/build/cover.jpg"
     },
     {
       "id": "NXA-000073",
@@ -1202,7 +1257,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000073.json"
+      "manifestPath": "registry/games/NXA-000073.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/print-run/build/cover.jpg"
     },
     {
       "id": "NXA-000074",
@@ -1217,7 +1273,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000074.json"
+      "manifestPath": "registry/games/NXA-000074.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/pulse-freight/build/cover.jpg"
     },
     {
       "id": "NXA-000075",
@@ -1232,7 +1289,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000075.json"
+      "manifestPath": "registry/games/NXA-000075.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/quietly-outnumbered/build/cover.jpg"
     },
     {
       "id": "NXA-000076",
@@ -1247,7 +1305,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000076.json"
+      "manifestPath": "registry/games/NXA-000076.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/ramp-or-roof/build/cover.jpg"
     },
     {
       "id": "NXA-000077",
@@ -1262,7 +1321,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000077.json"
+      "manifestPath": "registry/games/NXA-000077.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/satin-maze/build/cover.jpg"
     },
     {
       "id": "NXA-000078",
@@ -1277,7 +1337,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000078.json"
+      "manifestPath": "registry/games/NXA-000078.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/scree-sieve/build/cover.jpg"
     },
     {
       "id": "NXA-000079",
@@ -1292,7 +1353,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000079.json"
+      "manifestPath": "registry/games/NXA-000079.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/second-clock/build/cover.jpg"
     },
     {
       "id": "NXA-000080",
@@ -1307,7 +1369,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000080.json"
+      "manifestPath": "registry/games/NXA-000080.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/second-spoon/build/cover.jpg"
     },
     {
       "id": "NXA-000081",
@@ -1322,7 +1385,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000081.json"
+      "manifestPath": "registry/games/NXA-000081.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/sideband/build/cover.jpg"
     },
     {
       "id": "NXA-000082",
@@ -1337,7 +1401,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000082.json"
+      "manifestPath": "registry/games/NXA-000082.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/sigh-sail/build/cover.jpg"
     },
     {
       "id": "NXA-000083",
@@ -1352,7 +1417,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000083.json"
+      "manifestPath": "registry/games/NXA-000083.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/slip-cast/build/cover.jpg"
     },
     {
       "id": "NXA-000084",
@@ -1382,7 +1448,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000085.json"
+      "manifestPath": "registry/games/NXA-000085.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/spin-dry/build/cover.jpg"
     },
     {
       "id": "NXA-000086",
@@ -1397,7 +1464,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000086.json"
+      "manifestPath": "registry/games/NXA-000086.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/spool-cut/build/cover.jpg"
     },
     {
       "id": "NXA-000087",
@@ -1412,7 +1480,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000087.json"
+      "manifestPath": "registry/games/NXA-000087.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/stand-up/build/cover.jpg"
     },
     {
       "id": "NXA-000088",
@@ -1427,7 +1496,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000088.json"
+      "manifestPath": "registry/games/NXA-000088.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/swap-weight/build/cover.jpg"
     },
     {
       "id": "NXA-000089",
@@ -1442,7 +1512,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000089.json"
+      "manifestPath": "registry/games/NXA-000089.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/third-bell/build/cover.jpg"
     },
     {
       "id": "NXA-000090",
@@ -1457,7 +1528,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000090.json"
+      "manifestPath": "registry/games/NXA-000090.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/thumb-pass/build/cover.jpg"
     },
     {
       "id": "NXA-000091",
@@ -1472,7 +1544,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000091.json"
+      "manifestPath": "registry/games/NXA-000091.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/tolerance-stack/build/cover.jpg"
     },
     {
       "id": "NXA-000092",
@@ -1487,7 +1560,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000092.json"
+      "manifestPath": "registry/games/NXA-000092.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/warm-start/build/cover.jpg"
     },
     {
       "id": "NXA-000093",
@@ -1502,7 +1576,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000093.json"
+      "manifestPath": "registry/games/NXA-000093.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wave-hello/build/cover.jpg"
     },
     {
       "id": "NXA-000094",
@@ -1517,7 +1592,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000094.json"
+      "manifestPath": "registry/games/NXA-000094.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/weatherbox-run/build/cover.jpg"
     },
     {
       "id": "NXA-000095",
@@ -1532,7 +1608,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000095.json"
+      "manifestPath": "registry/games/NXA-000095.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wet-paint/build/cover.jpg"
     },
     {
       "id": "NXA-000096",
@@ -1547,7 +1624,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000096.json"
+      "manifestPath": "registry/games/NXA-000096.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wind-up-relay/build/cover.jpg"
     },
     {
       "id": "NXA-000097",
@@ -1562,7 +1640,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000097.json"
+      "manifestPath": "registry/games/NXA-000097.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/window-swing/build/cover.jpg"
     },
     {
       "id": "NXA-000098",
@@ -1577,7 +1656,8 @@
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000098.json"
+      "manifestPath": "registry/games/NXA-000098.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wormhole-map/build/cover.jpg"
     },
     {
       "id": "NXA-000099",
@@ -1596,7 +1676,8 @@
         "Touch",
         "Gamepad"
       ],
-      "manifestPath": "registry/games/NXA-000099.json"
+      "manifestPath": "registry/games/NXA-000099.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/orbit-swap/build/cover.jpg"
     },
     {
       "id": "NXA-000100",
@@ -1615,7 +1696,8 @@
         "Touch",
         "Gamepad"
       ],
-      "manifestPath": "registry/games/NXA-000100.json"
+      "manifestPath": "registry/games/NXA-000100.json",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/cloud-pockets/build/cover.jpg"
     }
   ]
 }

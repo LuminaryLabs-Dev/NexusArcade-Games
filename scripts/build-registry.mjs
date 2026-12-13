@@ -91,7 +91,17 @@ async function build() {
       manifestPath: `registry/games/${metadata.id}.json`,
     };
     if (manifest.entry !== "index.html") game.entry = manifest.entry;
-    const thumbnail = thumbnailUrl(source, metadata.thumbnail);
+    // Cover captures can ship between builds without invalidating installed saves
+    // or repinning executable files. Only the local game folder is permitted.
+    const cover = lock.catalogCovers?.[slug];
+    if (cover !== undefined && (source.repository !== LOCAL_REPOSITORY ||
+        !/^[a-f0-9]{40}$/.test(cover) ||
+        !(await gitExists(cover, source.basePath + '/cover.jpg')))) {
+      throw Error('Invalid catalog cover for ' + slug);
+    }
+    const thumbnail = cover
+      ? thumbnailUrl({...source, ref:cover}, 'cover.jpg')
+      : thumbnailUrl(source, metadata.thumbnail);
     if (thumbnail) game.thumbnail = thumbnail;
     games.push(game);
   }
