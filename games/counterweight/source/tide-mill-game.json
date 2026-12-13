@@ -1,0 +1,20 @@
+{
+  "id": "NXA-000023",
+  "title": "Counterweight",
+  "slug": "counterweight",
+  "description": "Ride two freight lifts through a flooded mill. Catch both moving gold stamps, cross the green checkpoint and reach roof dispatch before time runs out.",
+  "genre": "Arcade / Precision traversal",
+  "status": "playable",
+  "version": "0.2.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ],
+  "controls": [
+    "WASD / arrows: steer",
+    "On-screen arrows: steer on touch",
+    "R / Restart: try again"
+  ],
+  "sortOrder": 23
+}
