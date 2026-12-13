@@ -1,0 +1,23 @@
+{
+  "id": "NXA-000001",
+  "title": "Blood Maiden",
+  "slug": "blood-maiden",
+  "description": "Steal crypt flames and return to the Raven Well. Carry more for a larger offering while the Crown closes in.",
+  "genre": "Action RPG",
+  "status": "prototype",
+  "version": "0.4.0",
+  "featured": false,
+  "accent": "crimson",
+  "sortOrder": 3,
+  "controls": [
+    "WASD or arrows to move",
+    "Space to step or select",
+    "P to pause",
+    "R to restart"
+  ],
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ]
+}
