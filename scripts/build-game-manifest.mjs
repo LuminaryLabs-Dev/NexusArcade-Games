@@ -1,4 +1,4 @@
-import { checkSessionInventory } from "./offline-session.mjs";
+import { checkSessionInventory, reviewedRef } from "./offline-session.mjs";
 import { gameEntry } from "./game-entry.mjs";
 
 const ID_RE = /^NXA-[0-9]{6}$/;
@@ -24,6 +24,9 @@ export function buildGameManifest({ metadata, source, files }) {
       throw Error(metadata.id + ": invalid session source");
     }
     checkSessionInventory(metadata, files);
+    if (metadata.registryPending !== true && reviewedRef(metadata) !== source.ref) {
+      throw Error(metadata.id + ": source differs from host review");
+    }
   }
   const manifest = {
     schemaVersion: 1,

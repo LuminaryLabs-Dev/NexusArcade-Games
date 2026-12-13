@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000099",
+  "slug": "orbit-swap",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "86b7ff95080ae7a61519bf3c39afdd6d77c1b18e",
+    "basePath": "games/orbit-swap/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 209,
+      "sha256": "6846a892e46369be2f3e4e822cec6d22c77e1b5e38b72f7de16ebf32103de728"
+    },
+    {
+      "path": "engine.mjs",
+      "bytes": 1804041,
+      "sha256": "0963a807820a59695bcb68979b9c5d105a12b3bcc2671ffdb078926cf8e8e907"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 14611,
+      "sha256": "750ce9a5a43dd4cfb1902ff451a323a5e6ab1f257be173ea509c320debfdb90e"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 564,
+      "sha256": "b2cdb2eef8b0ce5870920d8e0aa5ee34deed0f47e489cd189b7cca1305a46b48"
+    },
+    {
+      "path": "index.html",
+      "bytes": 610,
+      "sha256": "3bd1aebc6076834dcd5e521f534d09e5f3b311564c68f7d356c7606b0789a5d4"
+    },
+    {
+      "path": "NEXUSENGINE-LICENSE",
+      "bytes": 1070,
+      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
+    },
+    {
+      "path": "score.mjs",
+      "bytes": 5102,
+      "sha256": "6e51f87f6d7f5a54b6e7f389708669e3e19865f81cdd3395ac20f2eddd1ecdaa"
+    },
+    {
+      "path": "sim.mjs",
+      "bytes": 5328,
+      "sha256": "e70f21cedf51ec4c4f83c9492e8260deb8aef043cde076f537f1afeec105b3d6"
+    },
+    {
+      "path": "system.json",
+      "bytes": 9601,
+      "sha256": "66c506915f61a514e674cd2cada04751fada23681b76bbe8b759bc06368778c4"
+    },
+    {
+      "path": "three/LICENSE",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "three/three.core.js",
+      "bytes": 1458113,
+      "sha256": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6"
+    },
+    {
+      "path": "three/three.module.js",
+      "bytes": 662772,
+      "sha256": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea"
+    }
+  ],
+  "runtimeDependencies": []
+}

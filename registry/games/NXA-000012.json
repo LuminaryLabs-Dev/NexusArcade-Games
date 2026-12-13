@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000012",
+  "slug": "arboria-planet-of-roots",
+  "version": "0.2.2",
+  "entry": "game.nexus",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "basePath": "games/arboria-planet-of-roots/build",
+    "ref": "0ee1261913cbf703cca810a067500c1d2cf8b782"
+  },
+  "files": [
+    {
+      "path": "composition.json",
+      "bytes": 1555,
+      "sha256": "2d21b0b1b10a51749bbbe970c637af360b7e793270104c4ac2a5bc881208eb69"
+    },
+    {
+      "path": "cover.svg",
+      "bytes": 1752,
+      "sha256": "89e8e3ad75163bea45d9cceed790e5831fa031798219a5e68bba85d32c57aa5f"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 2015,
+      "sha256": "da188daff402f1f1d2a9fda46349c24e6ae1b63c6ad89be99e003b06622f2f83"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3556,
+      "sha256": "b3ad3e923ba514b8d01747fd8709561964eb18ddc07886588477aa85519f90eb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1706,
+      "sha256": "29674e04e146188623b5938842566f11f05e60c5e50c97d90de5248ede1449ef"
+    },
+    {
+      "path": "scenes/planet.json",
+      "bytes": 352,
+      "sha256": "25b651c0c5b90b3ab206dad01053f0576b10ccdd84c4359bb4586b9ebbe94659"
+    },
+    {
+      "path": "scenes/rain.camel",
+      "bytes": 329,
+      "sha256": "82c47c5aced8541691fbf0820b8113b85cb3280c85a9cd20058f8c8d5ff85e1e"
+    },
+    {
+      "path": "src/cabinet.mjs",
+      "bytes": 3182,
+      "sha256": "dea5d413fa24c1ee1663b679b1ec2175297f4946931b83e7a3957b9b57109a41"
+    },
+    {
+      "path": "src/core.mjs",
+      "bytes": 18543,
+      "sha256": "bcf4a7def8ec1e16b050f02ce2eac92fdecb0a00ce1df0d4d748acf582cac622"
+    },
+    {
+      "path": "src/globe.mjs",
+      "bytes": 9292,
+      "sha256": "8b37430b47f2ec973ad7f5e270e29a950f054d75c2dabc4aeafb473e55bd02a7"
+    },
+    {
+      "path": "src/load.mjs",
+      "bytes": 1097,
+      "sha256": "719547e5b8fb1dbcdb2eed0048a5c0e1ba8b59ae6f686b1a0a80e16c8ffe5596"
+    },
+    {
+      "path": "src/main.mjs",
+      "bytes": 11456,
+      "sha256": "52349e6cfeaabc902d2a3532f6b5d5b1e67c5c54e1d41b8313ff580af6764424"
+    },
+    {
+      "path": "src/rain.mjs",
+      "bytes": 2303,
+      "sha256": "df57e32e12e34d8f21e8f713f39240198f74125956d219fe7ac54fad99d05bcf"
+    },
+    {
+      "path": "src/session.mjs",
+      "bytes": 2902,
+      "sha256": "630399cf093e20aba9e919c5fac927f758cdad6434558acd63b45ea0abc167c5"
+    },
+    {
+      "path": "src/sound.mjs",
+      "bytes": 834,
+      "sha256": "1bf6d88cc5948aa948122d7d0f16853a5f2b4fe780991a1e31b60038f040a102"
+    },
+    {
+      "path": "src/view.mjs",
+      "bytes": 5992,
+      "sha256": "43f37fe1c9b04ff89386b83f0b9289c345f0f49ae8a9836c039c1729f6abb239"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 7406,
+      "sha256": "c6b452917efd6fbc5853a926f9a88c9790ae76264d9b3b1b908c77c407849719"
+    },
+    {
+      "path": "vendor/camel/artifacts/browser-integrity.json",
+      "bytes": 299,
+      "sha256": "4d035a6080ff095ce81cc92c540e94edb0025dd6c62a2d8362e896162dc1ab1e"
+    },
+    {
+      "path": "vendor/camel/artifacts/camel-browser.wasm",
+      "bytes": 1577530,
+      "sha256": "0fba715a298d006548c109def880e1dedb0add5e002fc763ba55f4209ad6361f"
+    },
+    {
+      "path": "vendor/camel/asyncify.js",
+      "bytes": 3377,
+      "sha256": "231bc3fd0ba4dbb382bb392e4f93953ad18034a854b7295f68518ab9b9afb5cb"
+    },
+    {
+      "path": "vendor/camel/browser-provenance.json",
+      "bytes": 7490,
+      "sha256": "4d7bbf215ddd994f4a62309e5f172e2469888a9c7e15e4c5fa5bfc01e60d9f6f"
+    },
+    {
+      "path": "vendor/camel/browser-worker.js",
+      "bytes": 1477,
+      "sha256": "b38f7a43d0ab6a46ca16bd6b8db293f57a8792f4c0215e79c5ceca10dade38b0"
+    },
+    {
+      "path": "vendor/camel/browser.js",
+      "bytes": 4627,
+      "sha256": "aca1139c7043bf2f2c25cf64a3123d7c99bfe4538d18458b5693afe4224bca4d"
+    },
+    {
+      "path": "vendor/camel/LICENSE",
+      "bytes": 1070,
+      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
+    },
+    {
+      "path": "vendor/camel/licenses/itoa-1.0.18/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "vendor/camel/licenses/itoa-1.0.18/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "vendor/camel/licenses/memchr-2.8.3/LICENSE-MIT",
+      "bytes": 1081,
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "path": "vendor/camel/licenses/serde_core-1.0.229/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "vendor/camel/licenses/serde_core-1.0.229/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "vendor/camel/licenses/serde_json-1.0.151/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "vendor/camel/licenses/serde_json-1.0.151/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "vendor/camel/licenses/serde-1.0.229/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "vendor/camel/licenses/serde-1.0.229/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "vendor/camel/licenses/zmij-1.0.23/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "vendor/camel/upstream/LICENSE",
+      "bytes": 11324,
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a"
+    },
+    {
+      "path": "vendor/camel/wire.js",
+      "bytes": 2110,
+      "sha256": "25b0f6c0e27f66e692623129000502d179ebe7002a171e81294d3225517777d0"
+    },
+    {
+      "path": "vendor/NexusEngine-LICENSE.txt",
+      "bytes": 1070,
+      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
+    },
+    {
+      "path": "vendor/nexusengine.mjs",
+      "bytes": 1184038,
+      "sha256": "ccee3bb178afdeef69e60b7ed67ed8d930a9a3717c39f333a68cfa2f54ce3f79"
+    },
+    {
+      "path": "vendor/provenance.json",
+      "bytes": 420,
+      "sha256": "eb0604ca0e3a4ba1f1b65e8865c60733942ddd47f82ff2009d9279e4a8c33703"
+    },
+    {
+      "path": "vendor/three/LICENSE",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "vendor/three/three.core.js",
+      "bytes": 1458113,
+      "sha256": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6"
+    },
+    {
+      "path": "vendor/three/three.module.js",
+      "bytes": 662772,
+      "sha256": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea"
+    }
+  ]
+}

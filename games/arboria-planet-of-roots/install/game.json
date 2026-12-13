@@ -22,7 +22,7 @@
     "R: restart"
   ],
   "offlineReady": true,
-  "registryPending": true,
+  "registryPending": false,
   "entry": "game.nexus",
   "offlineSessionDigest": "fbebfce954d540e51bb12f26bed36b2661bffa8bda1388b6d4011144649f4699"
 }

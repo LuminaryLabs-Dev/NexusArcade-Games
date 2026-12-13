@@ -66,7 +66,8 @@ async function build() {
       }
       source = { repository: LOCAL_REPOSITORY, ref: sourceRef, basePath: buildPath };
       files = await localFiles(sourceRef, slug);
-      if (gameEntry(metadata) === "game.nexus") {
+      // Reviewed sessions use a complete inventory digest in buildGameManifest.
+      if (gameEntry(metadata) === "game.nexus" && metadata.offlineSessionDigest === undefined) {
         const covered = new Set(files.map(file => file.path));
         await validateNativePayload(metadata, async relative => {
           if (!covered.has(relative)) throw new Error(`${metadata.id}: pinned native file is not in the installer manifest: ${relative}`);

@@ -1,12 +1,26 @@
-// Candidate validation only. Content integrity never grants permission to execute
+// Validate local and host-reviewed sessions. Content integrity never grants permission to execute
 // a module in a host. Pending sessions remain excluded from registry generation.
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { assertPublishablePath, hashDirectory } from "./hash-game-files.mjs";
 
+// Both deployed hosts already grant this immutable package. The registry
+// cannot grant execution by changing its own metadata or payload digest.
+const hostReview = Object.freeze({
+  id: 'NXA-000012', slug: 'arboria-planet-of-roots', version: '0.2.2',
+  ref: '0ee1261913cbf703cca810a067500c1d2cf8b782',
+  digest: 'fbebfce954d540e51bb12f26bed36b2661bffa8bda1388b6d4011144649f4699'
+});
+export function reviewedRef(metadata) {
+  const p = hostReview;
+  return metadata.registryPending === false && metadata.id === p.id &&
+    metadata.slug === p.slug && metadata.version === p.version &&
+    metadata.offlineSessionDigest === p.digest ? p.ref : null;
+}
+
 export function checkSessionMetadata(metadata) {
-  if (metadata.entry !== "game.nexus" || metadata.registryPending !== true ||
+  if (metadata.entry !== "game.nexus" || (metadata.registryPending !== true && !reviewedRef(metadata)) ||
       metadata.status !== "prototype" || metadata.source || metadata.offlineReady !== true ||
       (metadata.runtimeDependencies !== undefined &&
        (!Array.isArray(metadata.runtimeDependencies) || metadata.runtimeDependencies.length)) ||

@@ -213,6 +213,31 @@
       "manifestPath": "registry/games/NXA-000011.json"
     },
     {
+      "id": "NXA-000012",
+      "slug": "arboria-planet-of-roots",
+      "title": "Arboria: Planet of Roots",
+      "description": "Restore a tiny world in five minutes. Expand territory, grow forests, exploit coastal energy, and bring Arboria back to life.",
+      "genre": "Strategy / Restoration",
+      "version": "0.2.2",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 4,
+      "controls": [
+        "Joystick / Arrows: rotate planet",
+        "A / Enter / Space: claim or plant",
+        "B: cycle tree species",
+        "X: water",
+        "Y: call rain",
+        "Escape / Start: pause",
+        "Mouse: drag, click, wheel",
+        "F: focus nearest available soil",
+        "R: restart"
+      ],
+      "manifestPath": "registry/games/NXA-000012.json",
+      "entry": "game.nexus",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@0ee1261913cbf703cca810a067500c1d2cf8b782/games/arboria-planet-of-roots/build/cover.svg"
+    },
+    {
       "id": "NXA-000013",
       "slug": "salvage-workbench",
       "title": "Salvage Workbench",
@@ -1553,6 +1578,44 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000098.json"
+    },
+    {
+      "id": "NXA-000099",
+      "slug": "orbit-swap",
+      "title": "Orbit Swap",
+      "description": "Turn brass rings to align the gems. Trade with the core to repair a broken sequence without bringing the forbidden shape inside.",
+      "genre": "Orbital Puzzle",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 99,
+      "controls": [
+        "Arrows or WASD",
+        "Space to swap",
+        "Enter to pause",
+        "Touch",
+        "Gamepad"
+      ],
+      "manifestPath": "registry/games/NXA-000099.json"
+    },
+    {
+      "id": "NXA-000100",
+      "slug": "cloud-pockets",
+      "title": "Cloud Pockets",
+      "description": "Catch sparks on the wings of a rain cloud. Squeeze out showers to keep five treetops alive through a rising firestorm.",
+      "genre": "Weather Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 100,
+      "controls": [
+        "Arrows or WASD",
+        "Space for rain",
+        "Enter to pause",
+        "Touch",
+        "Gamepad"
+      ],
+      "manifestPath": "registry/games/NXA-000100.json"
     }
   ]
 }
