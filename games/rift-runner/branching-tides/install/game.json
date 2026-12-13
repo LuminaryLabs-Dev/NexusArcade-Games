@@ -1,0 +1,27 @@
+{
+  "id": "NXA-000007",
+  "title": "Rift Runner",
+  "slug": "rift-runner",
+  "description": "High-speed over-the-shoulder wave-runner arcade shooter.",
+  "genre": "Arcade Shooter",
+  "status": "prototype",
+  "version": "0.2.0",
+  "featured": true,
+  "thumbnail": "cover.webp",
+  "accent": "cyan",
+  "sortOrder": 1,
+  "controls": [
+    "WASD",
+    "Mouse",
+    "Keyboard",
+    "Gamepad",
+    "T toggles aim assist",
+    "Release fire, steer and fire again at a gate",
+    "Cabinet stick steers, A starts and fires, B dodges, A + B uses overdrive"
+  ],
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "registryPending": true,
+  "entry": "game.nexus",
+  "offlineSessionDigest": "f45350967bcb2f76859a23a86763761abfd7110751632f07d12c3e9df6d0535f"
+}

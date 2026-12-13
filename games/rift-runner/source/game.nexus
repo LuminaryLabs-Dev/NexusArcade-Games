@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000007",
+  "version": "0.2.0",
+  "startScene": "gates.json",
+  "scenes": [
+    "gates.json"
+  ],
+  "assets": [
+    "cover.webp",
+    "session.mjs",
+    "tide.html",
+    "vendor/three/addons/postprocessing/EffectComposer.js",
+    "vendor/three/addons/postprocessing/MaskPass.js",
+    "vendor/three/addons/postprocessing/OutputPass.js",
+    "vendor/three/addons/postprocessing/Pass.js",
+    "vendor/three/addons/postprocessing/RenderPass.js",
+    "vendor/three/addons/postprocessing/ShaderPass.js",
+    "vendor/three/addons/postprocessing/UnrealBloomPass.js",
+    "vendor/three/addons/shaders/CopyShader.js",
+    "vendor/three/addons/shaders/LuminosityHighPassShader.js",
+    "vendor/three/addons/shaders/OutputShader.js",
+    "vendor/three/three.module.js"
+  ],
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "aim",
+    "overdrive"
+  ],
+  "saveNamespace": "nexus-arcade:rift-runner:records:v1",
+  "requiredCapabilities": []
+}

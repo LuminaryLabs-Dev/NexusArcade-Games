@@ -1,0 +1,5 @@
+{
+  "id": "rift-runner",
+  "session": "session.mjs",
+  "entry": "tide.html"
+}
