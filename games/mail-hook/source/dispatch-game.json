@@ -1,0 +1,20 @@
+{
+  "id": "NXA-000021",
+  "title": "Mail Hook",
+  "slug": "mail-hook",
+  "description": "Catch two overhead pouches, collect three floor parcels or combine one pouch with the moving express parcel. Deliver six points through the gold arch.",
+  "genre": "Arcade / Timing and Delivery",
+  "status": "playable",
+  "version": "0.2.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ],
+  "controls": [
+    "WASD / arrows: steer",
+    "Space / Jump: hop into a moving pouch",
+    "R / Restart: try again"
+  ],
+  "sortOrder": 21
+}
