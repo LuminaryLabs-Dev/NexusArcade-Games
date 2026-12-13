@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000017",
+  "version": "0.2.1",
+  "startScene": "main.scene.json",
+  "scenes": [
+    "main.scene.json"
+  ],
+  "assets": [
+    "src/app.mjs",
+    "src/audio.mjs",
+    "src/checks.mjs",
+    "src/constants.mjs",
+    "src/renderer.mjs",
+    "src/runtime.mjs",
+    "src/simulation.mjs",
+    "src/storage.mjs",
+    "src/ui.mjs",
+    "style.css",
+    "vendor/NexusEngine-LICENSE.txt",
+    "vendor/nexusengine.mjs",
+    "vendor/provenance.json"
+  ],
+  "requiredCapabilities": [
+    "arcade-interface-v1"
+  ],
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade:switchyard"
+}

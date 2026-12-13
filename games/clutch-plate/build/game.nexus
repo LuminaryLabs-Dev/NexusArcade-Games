@@ -1,20 +1,24 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000040",
-  "version": "0.1.0",
-  "startScene": "browser.json",
+  "version": "0.1.1",
+  "startScene": "main.scene.json",
   "scenes": [
-    "browser.json"
+    "main.scene.json"
   ],
   "assets": [
-    "bridge.mjs",
     "game.mjs",
-    "index.html",
     "model.mjs"
   ],
   "requiredCapabilities": [
-    "browser-module"
+    "arcade-interface-v1"
   ],
-  "saveNamespace": "nexus-arcade:clutch-plate",
-  "inputActions": []
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade:clutch-plate"
 }

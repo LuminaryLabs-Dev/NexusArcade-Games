@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000010",
+  "version": "0.2.1",
+  "startScene": "main.scene.json",
+  "scenes": [
+    "main.scene.json"
+  ],
+  "assets": [
+    "content/difficulty.json",
+    "content/encounters.json",
+    "cover.webp",
+    "opening.css",
+    "src/audio.mjs",
+    "src/director.mjs",
+    "src/elevator.mjs",
+    "src/factory-worker.mjs",
+    "src/game.mjs",
+    "src/input.mjs",
+    "src/main.mjs",
+    "src/scene.mjs",
+    "src/storage.mjs",
+    "src/ui.mjs",
+    "styles.css",
+    "vendor/factory-kits/LICENSE",
+    "vendor/factory-kits/src/contracts.js",
+    "vendor/factory-kits/src/domain.js",
+    "vendor/factory-kits/src/domains/factory/material/procedural/kits/distressed-kit/index.js",
+    "vendor/factory-kits/src/domains/factory/object/creature/kits/horror-kit/index.js",
+    "vendor/factory-kits/src/domains/factory/object/structure/kits/liminal-kit/index.js",
+    "vendor/factory-kits/src/foundation/distressed.js",
+    "vendor/factory-kits/src/foundation/geometry.js",
+    "vendor/factory-kits/src/foundation/glb.js",
+    "vendor/factory-kits/src/foundation/hash.js",
+    "vendor/factory-kits/src/foundation/random.js",
+    "vendor/factory-kits/src/foundation/raster/png.js",
+    "vendor/factory-kits/src/foundation/raster/surface.js",
+    "vendor/factory-kits/src/foundation/sculpt-kit.js",
+    "vendor/factory-kits/src/foundation/sculpt.js",
+    "vendor/three/LICENSE",
+    "vendor/three/three.module.js"
+  ],
+  "requiredCapabilities": [
+    "arcade-interface-v1"
+  ],
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade:wrong-floor"
+}

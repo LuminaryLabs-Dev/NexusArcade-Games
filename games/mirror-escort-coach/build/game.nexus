@@ -1,27 +1,26 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000064",
-  "version": "0.1.1",
-  "startScene": "browser.json",
+  "version": "0.1.2",
+  "startScene": "main.scene.json",
   "scenes": [
-    "browser.json"
+    "main.scene.json"
   ],
   "assets": [
-    "bridge.mjs",
     "cabinet.mjs",
     "cover.jpg",
     "game.mjs",
-    "index.html",
     "model.mjs"
   ],
   "requiredCapabilities": [
-    "browser-module"
+    "arcade-interface-v1"
   ],
-  "saveNamespace": "nexus-arcade:mirror-escort-coach:v1",
   "inputActions": [
     "move",
     "primary",
-    "confirm",
-    "select-action"
-  ]
+    "secondary",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade:mirror-escort-coach:v1"
 }

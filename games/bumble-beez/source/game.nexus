@@ -1,24 +1,29 @@
 {
-  "id": "NXA-000003",
-  "title": "Bumble Beez",
-  "version": "0.3.0",
   "schemaVersion": 1,
-  "startScene": "scene.json",
+  "id": "NXA-000003",
+  "version": "0.2.1",
+  "startScene": "main.scene.json",
   "scenes": [
-    "scene.json"
+    "main.scene.json"
   ],
-  "assets": [],
+  "assets": [
+    "cover.png",
+    "game.mjs",
+    "generated/bee-sheet.png",
+    "generated/icon-sheet.png",
+    "generated/sniper-sheet.png",
+    "generated/world.json",
+    "style.css"
+  ],
+  "requiredCapabilities": [
+    "arcade-interface-v1"
+  ],
   "inputActions": [
-    "left",
-    "right",
-    "up",
-    "down",
-    "dash",
+    "move",
+    "primary",
+    "secondary",
     "pause",
     "restart"
   ],
-  "saveNamespace": "nexus-arcade-bumble-beez-honey",
-  "requiredCapabilities": [
-    "configured-scene"
-  ]
+  "saveNamespace": "nexus-arcade:bumble-beez"
 }

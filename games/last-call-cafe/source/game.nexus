@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000015",
+  "version": "0.1.1",
+  "startScene": "main.scene.json",
+  "scenes": [
+    "main.scene.json"
+  ],
+  "assets": [
+    "THIRD-PARTY-LICENSES.txt",
+    "composition.json",
+    "src/app.mjs",
+    "src/core.mjs",
+    "src/engine-runtime.mjs",
+    "style.css",
+    "tests/core.test.mjs"
+  ],
+  "requiredCapabilities": [
+    "arcade-interface-v1"
+  ],
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade:last-call-cafe"
+}

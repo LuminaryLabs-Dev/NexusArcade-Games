@@ -1,24 +1,23 @@
 {
-  "id": "NXA-000001",
-  "title": "Blood Maiden",
-  "version": "0.4.0",
   "schemaVersion": 1,
-  "startScene": "scene.json",
+  "id": "NXA-000001",
+  "version": "0.3.1",
+  "startScene": "main.scene.json",
   "scenes": [
-    "scene.json"
+    "main.scene.json"
   ],
-  "assets": [],
+  "assets": [
+    "program-0.js"
+  ],
+  "requiredCapabilities": [
+    "arcade-interface-v1"
+  ],
   "inputActions": [
-    "move-up",
-    "move-down",
-    "move-left",
-    "move-right",
-    "step",
+    "move",
+    "primary",
+    "secondary",
     "pause",
     "restart"
   ],
-  "saveNamespace": "nexus-arcade-blood-maiden-well",
-  "requiredCapabilities": [
-    "configured-scene"
-  ]
+  "saveNamespace": "nexus-arcade:blood-maiden"
 }

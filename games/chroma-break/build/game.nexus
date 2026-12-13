@@ -1,24 +1,23 @@
 {
-  "id": "NXA-000004",
-  "title": "Chroma Break",
-  "version": "0.2.0",
   "schemaVersion": 1,
-  "startScene": "scene.json",
+  "id": "NXA-000004",
+  "version": "0.1.1",
+  "startScene": "main.scene.json",
   "scenes": [
-    "scene.json"
+    "main.scene.json"
   ],
-  "assets": [],
+  "assets": [
+    "program-0.js"
+  ],
+  "requiredCapabilities": [
+    "arcade-interface-v1"
+  ],
   "inputActions": [
-    "left",
-    "right",
-    "launch",
-    "swap",
-    "purge",
+    "move",
+    "primary",
+    "secondary",
     "pause",
     "restart"
   ],
-  "saveNamespace": "nexus-arcade-chroma-break:prism-spire:v1",
-  "requiredCapabilities": [
-    "configured-scene"
-  ]
+  "saveNamespace": "nexus-arcade:chroma-break"
 }

@@ -1,15 +1,14 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000007",
-  "version": "0.2.0",
-  "startScene": "gates.json",
+  "version": "0.1.3",
+  "startScene": "main.scene.json",
   "scenes": [
-    "gates.json"
+    "main.scene.json"
   ],
   "assets": [
     "cover.webp",
-    "session.mjs",
-    "tide.html",
+    "program-1.mjs",
     "vendor/three/addons/postprocessing/EffectComposer.js",
     "vendor/three/addons/postprocessing/MaskPass.js",
     "vendor/three/addons/postprocessing/OutputPass.js",
@@ -22,14 +21,15 @@
     "vendor/three/addons/shaders/OutputShader.js",
     "vendor/three/three.module.js"
   ],
+  "requiredCapabilities": [
+    "arcade-interface-v1"
+  ],
   "inputActions": [
     "move",
     "primary",
     "secondary",
     "pause",
-    "aim",
-    "overdrive"
+    "restart"
   ],
-  "saveNamespace": "nexus-arcade:rift-runner:records:v1",
-  "requiredCapabilities": []
+  "saveNamespace": "nexus-arcade:rift-runner"
 }

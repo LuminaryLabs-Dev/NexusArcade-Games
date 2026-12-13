@@ -1,0 +1,23 @@
+{
+  "id": "NXA-000002",
+  "title": "Bubble Raft Assault",
+  "version": "0.4.0",
+  "schemaVersion": 1,
+  "startScene": "scene.json",
+  "scenes": [
+    "scene.json"
+  ],
+  "assets": [],
+  "inputActions": [
+    "left",
+    "right",
+    "inflate",
+    "release",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade-bubble-raft-assault-gale",
+  "requiredCapabilities": [
+    "configured-scene"
+  ]
+}

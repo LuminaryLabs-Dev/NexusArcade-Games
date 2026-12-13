@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000062",
-  "version": "0.1.0",
-  "startScene": "browser.json",
+  "version": "0.1.1",
+  "startScene": "main.scene.json",
   "scenes": [
-    "browser.json"
+    "main.scene.json"
   ],
   "assets": [
     "NEXUSENGINE-LICENSE",
@@ -12,13 +12,17 @@
     "artifacts/nexusgl.mjs",
     "artifacts/nexusgl.wasm",
     "boot.mjs",
-    "bridge.mjs",
-    "game.mjs.gz",
-    "index.html"
+    "game.mjs.gz"
   ],
   "requiredCapabilities": [
-    "browser-module"
+    "arcade-interface-v1"
   ],
-  "saveNamespace": "nexus-arcade:low-water",
-  "inputActions": []
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade:low-water"
 }

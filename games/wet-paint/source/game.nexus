@@ -1,16 +1,14 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000095",
-  "version": "0.1.0",
-  "startScene": "browser.json",
+  "version": "0.1.1",
+  "startScene": "main.scene.json",
   "scenes": [
-    "browser.json"
+    "main.scene.json"
   ],
   "assets": [
     "NEXUSENGINE-LICENSE",
-    "bridge.mjs",
     "engine.mjs",
-    "index.html",
     "play.mjs",
     "scene.json.gz",
     "score-runtime/arcade-score-engine-kit.mjs",
@@ -25,8 +23,14 @@
     "score-runtime/score-mechanics/wet-paint.mjs"
   ],
   "requiredCapabilities": [
-    "browser-module"
+    "arcade-interface-v1"
   ],
-  "saveNamespace": "nexus-arcade:wet-paint",
-  "inputActions": []
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade:wet-paint"
 }

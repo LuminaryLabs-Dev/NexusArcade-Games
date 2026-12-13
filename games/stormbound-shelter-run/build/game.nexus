@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000009",
+  "version": "0.1.1",
+  "startScene": "main.scene.json",
+  "scenes": [
+    "main.scene.json"
+  ],
+  "assets": [
+    "program-2.js"
+  ],
+  "requiredCapabilities": [
+    "arcade-interface-v1"
+  ],
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade:stormbound-shelter-run"
+}

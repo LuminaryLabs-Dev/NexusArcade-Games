@@ -1,17 +1,15 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000100",
-  "version": "0.1.0",
-  "startScene": "browser.json",
+  "version": "0.1.1",
+  "startScene": "main.scene.json",
   "scenes": [
-    "browser.json"
+    "main.scene.json"
   ],
   "assets": [
     "NEXUSENGINE-LICENSE",
-    "bridge.mjs",
     "engine.mjs",
     "game.mjs",
-    "index.html",
     "score.mjs",
     "sim.mjs",
     "system.json",
@@ -19,14 +17,15 @@
     "three/three.core.js",
     "three/three.module.js"
   ],
-  "saveNamespace": "nexus-arcade:cloud-pockets:v1",
+  "requiredCapabilities": [
+    "arcade-interface-v1"
+  ],
   "inputActions": [
     "move",
     "primary",
+    "secondary",
     "pause",
     "restart"
   ],
-  "requiredCapabilities": [
-    "browser-module"
-  ]
+  "saveNamespace": "nexus-arcade:cloud-pockets:v1"
 }

@@ -1,21 +1,19 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000061",
-  "version": "0.1.0",
-  "startScene": "browser.json",
+  "version": "0.1.1",
+  "startScene": "main.scene.json",
   "scenes": [
-    "browser.json"
+    "main.scene.json"
   ],
   "assets": [
     "NEXUSENGINE-LICENSE",
     "baseline-world.mjs",
-    "bridge.mjs",
     "course-view.mjs",
     "drive.mjs",
     "engine.mjs",
     "fringe.mjs",
     "game.mjs",
-    "index.html",
     "pilot.mjs",
     "prefabs.json",
     "protocol.mjs",
@@ -29,8 +27,14 @@
     "world.mjs"
   ],
   "requiredCapabilities": [
-    "browser-module"
+    "arcade-interface-v1"
   ],
-  "saveNamespace": "nexus-arcade:loose-change",
-  "inputActions": []
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade:loose-change"
 }

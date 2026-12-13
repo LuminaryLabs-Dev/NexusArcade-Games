@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000013",
+  "version": "0.1.2",
+  "startScene": "main.scene.json",
+  "scenes": [
+    "main.scene.json"
+  ],
+  "assets": [
+    "THIRD-PARTY-LICENSES.txt",
+    "composition.json",
+    "program-0.mjs",
+    "src/engine-runtime.mjs",
+    "src/main.mjs",
+    "src/stage-state.mjs",
+    "src/three-runtime.mjs",
+    "tests/runtime.test.mjs",
+    "tests/stage-state.test.mjs"
+  ],
+  "requiredCapabilities": [
+    "arcade-interface-v1"
+  ],
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade:salvage-workbench"
+}

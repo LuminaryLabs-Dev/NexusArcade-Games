@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000019",
+  "version": "0.3.2",
+  "startScene": "main.scene.json",
+  "scenes": [
+    "main.scene.json"
+  ],
+  "assets": [
+    "media/part-00.js",
+    "media/part-01.js",
+    "media/part-02.js",
+    "media/part-03.js",
+    "media/part-04.js",
+    "media/part-05.js",
+    "media/part-06.js",
+    "media/part-07.js",
+    "media/part-08.js",
+    "program-0.js",
+    "program-10.mjs"
+  ],
+  "requiredCapabilities": [
+    "arcade-interface-v1"
+  ],
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade:cargo-crush"
+}
