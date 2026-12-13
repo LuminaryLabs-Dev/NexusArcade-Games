@@ -1,0 +1,24 @@
+{
+  "id": "NXA-000003",
+  "title": "Bumble Beez",
+  "version": "0.3.0",
+  "schemaVersion": 1,
+  "startScene": "scene.json",
+  "scenes": [
+    "scene.json"
+  ],
+  "assets": [],
+  "inputActions": [
+    "left",
+    "right",
+    "up",
+    "down",
+    "dash",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "nexus-arcade-bumble-beez-honey",
+  "requiredCapabilities": [
+    "configured-scene"
+  ]
+}

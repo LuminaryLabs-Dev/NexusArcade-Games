@@ -1,0 +1,24 @@
+{
+  "id": "NXA-000003",
+  "title": "Bumble Beez",
+  "slug": "bumble-beez",
+  "description": "Gather pollen in a floating garden. Deliver bouquets to the hive and dash through summer showers.",
+  "genre": "Arcade / Foraging",
+  "status": "prototype",
+  "version": "0.3.0",
+  "featured": false,
+  "accent": "gold",
+  "sortOrder": 6,
+  "thumbnail": "cover.png",
+  "controls": [
+    "WASD or stick to fly",
+    "Space or A to dash",
+    "P or B pauses",
+    "R restarts on web"
+  ],
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ]
+}
