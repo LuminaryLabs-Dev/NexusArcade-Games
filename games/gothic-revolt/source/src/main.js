@@ -101,19 +101,28 @@ function damageEnemy(e,amount,knock=0,angle=0){if(e.hp<=0)return;const low=e.hp/
 function killEnemy(e){const rooted=e.root>0;e.hp=0;state.runKills++;state.player.fury=clamp(state.player.fury+8+(e.boss?35:0),0,100);state.corpses.push({x:e.x,y:e.y,life:7,type:e.type});const gold=Math.round(ENEMIES[e.type].gold*(e.boss?4:1)*stats().gold);state.drops.push({x:e.x,y:e.y,gold,item:(e.boss||roll()<.08+state.elapsed/2200)?makeItem(hash32(`${state.worldSeed}/${e.id}/${state.runKills}`),1+Math.floor(state.elapsed/90)):null,life:20});if(e.boss){state.bossKilled=true;worldState.discoverLandmark(`boss:${state.region}`);say('Revolt knight destroyed');}if(skillRank('burst'))areaDamage(e.x,e.y,45+skillRank('burst')*12,15+skillRank('burst')*6,null,'#bcb5e6');if(skillRank('seed')&&e.poison>0)state.player.hp=Math.min(state.player.maxHp,state.player.hp+2*skillRank('seed'));if(rooted&&skillRank('forest')){const radius=90+skillRank('forest')*28;for(const other of state.enemies)if(other!==e&&other.hp>0&&Math.hypot(other.x-e.x,other.y-e.y)<radius)other.root=Math.max(other.root,.65+skillRank('forest')*.45);state.effects.push({kind:'ring',x:e.x,y:e.y,r:5,max:radius,life:.42,color:'#9fb757'});}}
 function burst(x,y,color,count=8){for(let i=0;i<count&&state.effects.length<160;i++){const a=roll()*TAU,s=30+roll()*100;state.effects.push({kind:'particle',x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:.25+roll()*.35,color});}}
 function areaDamage(x,y,radius,damage,filter,color='#d34b58'){for(const e of state.enemies)if(e.hp>0&&(!filter||filter(e))&&Math.hypot(e.x-x,e.y-y)<radius+e.radius)damageEnemy(e,damage,12,Math.atan2(e.y-y,e.x-x));state.effects.push({kind:'ring',x,y,r:5,max:radius,life:.32,color});}
-function primary(power=1){const p=state.player;if(p.attackCd>0)return;const st=stats(),fury=1+p.fury*.004;p.attackCd=.4*st.cooldown/(1+skillRank('rush')*.03);p.angle=aim();let hit=0;for(const e of state.enemies){if(e.hp<=0)continue;const dx=e.x-p.x,dy=e.y-p.y,d=Math.hypot(dx,dy),delta=Math.atan2(Math.sin(Math.atan2(dy,dx)-p.angle),Math.cos(Math.atan2(dy,dx)-p.angle));if(d<88+skillRank('cleave')*9+e.radius&&Math.abs(delta)<.7+skillRank('cleave')*.08){damageEnemy(e,st.damage*power*fury,20,p.angle);hit++;}}
+function primary(power=1){if(!activePlayer())return;const p=state.player;if(p.attackCd>0)return;const st=stats(),fury=1+p.fury*.004;p.attackCd=.4*st.cooldown/(1+skillRank('rush')*.03);p.angle=aim();let hit=0;for(const e of state.enemies){if(e.hp<=0)continue;const dx=e.x-p.x,dy=e.y-p.y,d=Math.hypot(dx,dy),delta=Math.atan2(Math.sin(Math.atan2(dy,dx)-p.angle),Math.cos(Math.atan2(dy,dx)-p.angle));if(d<88+skillRank('cleave')*9+e.radius&&Math.abs(delta)<.7+skillRank('cleave')*.08){damageEnemy(e,st.damage*power*fury,20,p.angle);hit++;}}
   if(skillRank('thorns')){for(let i=-skillRank('thorns');i<=skillRank('thorns');i+=2)projectile(p.x,p.y,p.angle+i*.12,360,8+skillRank('thorns')*3,'player','#9cab4e',1.2);}
   state.effects.push({kind:'slash',x:p.x,y:p.y,a:p.angle,life:.16,color:'#e6ddbe'});sound(hit?'hit':'swing');}
 function projectile(x,y,a,speed,damage,owner,color,life=2,type='bolt'){state.projectiles.push({x,y,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed,damage,owner,color,life,type,pierce:type==='lance'?1:0,chained:false});}
-function cast(index){const p=state.player,st=stats();if(p.cool[index]>0)return;p.angle=aim();if(index===1){primary(1.35);p.cool[1]=1.8*st.cooldown;}
+function cast(index){if(!activePlayer())return;const p=state.player,st=stats();if(p.cool[index]>0)return;p.angle=aim();if(index===1){primary(1.35);p.cool[1]=1.8*st.cooldown;}
   if(index===2){projectile(p.x,p.y,p.angle,520,30+skillRank('lance')*10+equipBonus('damage'),'player','#d8cea6',1.3,'lance');p.cool[2]=(4.4-skillRank('lance')*.35)*st.cooldown;sound('skill');}
   if(index===3){const x=p.x+Math.cos(p.angle)*115,y=p.y+Math.sin(p.angle)*115;areaDamage(x,y,72+skillRank('root')*10,12+skillRank('spore')*5,null,'#92a44c');for(const e of state.enemies)if(Math.hypot(e.x-x,e.y-y)<95){e.root=1+skillRank('root')*.45+skillRank('prison')*.65;e.poison=3+skillRank('spore');}if(skillRank('totem'))state.totems.push({x,y,life:6+skillRank('totem')*2,shotCd:0});p.cool[3]=(7-skillRank('root')*.45)*st.cooldown;sound('skill');}
   if(index===4){areaDamage(p.x,p.y,115+skillRank('whirl')*8,35+skillRank('whirl')*12+equipBonus('damage'),null,'#e05264');p.cool[4]=(9-skillRank('whirl')*.55)*st.cooldown;sound('skill');}}
-function dash(){const p=state.player;if(p.dashCd>0)return;p.dashCd=2.1*stats().cooldown;p.dashTime=.18;p.invuln=.3;p.angle=aim();if(skillRank('decoy'))state.decoys.push({x:p.x,y:p.y,life:1.2+skillRank('decoy')*.65,maxLife:1.2+skillRank('decoy')*.65});if(skillRank('lunge'))areaDamage(p.x,p.y,48,12+skillRank('lunge')*9,null,'#d9c16e');sound('skill');}
+function dash(){if(!activePlayer())return;const p=state.player;if(p.dashCd>0)return;p.dashCd=2.1*stats().cooldown;p.dashTime=.18;p.invuln=.3;p.angle=aim();if(skillRank('decoy'))state.decoys.push({x:p.x,y:p.y,life:1.2+skillRank('decoy')*.65,maxLife:1.2+skillRank('decoy')*.65});if(skillRank('lunge'))areaDamage(p.x,p.y,48,12+skillRank('lunge')*9,null,'#d9c16e');sound('skill');}
 
 function hurt(amount,source){const p=state.player;if(p.invuln>0||state.mode!=='run')return;p.hp-=amount*(1-stats().armor);p.invuln=.45;burst(p.x,p.y,'#d94759',10);sound('hurt');if(skillRank('counter')){const a=Math.atan2(source.y-p.y,source.x-p.x);projectile(p.x,p.y,a,440,skillRank('counter')*11,'player','#e7c968',.8);}if(p.hp<=0){p.hp=0;extract('death');}}
 function navBlocked(cellX,cellY){const size=WORLD_CONFIG.navCellSize,x=cellX*size+size/2,y=cellY*size+size/2;return spatial.queryCircle(x,y,11).some(rect=>x+11>rect.x&&x-11<rect.x+rect.width&&y+11>rect.y&&y-11<rect.y+rect.height);}
-function updatePlayer(dt){const p=state.player;let x=(keys.has('KeyD')?1:0)-(keys.has('KeyA')?1:0)+touchMove.x,y=(keys.has('KeyS')?1:0)-(keys.has('KeyW')?1:0)+touchMove.y,l=Math.hypot(x,y)||1;x/=l;y/=l;p.angle=aim();const speed=p.dashTime>0?620:stats().speed;p.vx+=(p.dashTime>0?Math.cos(p.angle):x)*speed*10*dt;p.vy+=(p.dashTime>0?Math.sin(p.angle):y)*speed*10*dt;p.vx*=Math.pow(.0007,dt);p.vy*=Math.pow(.0007,dt);moveCircle(p,p.vx*dt,p.vy*dt,18,spatial);p.attackCd=Math.max(0,p.attackCd-dt);p.dashCd=Math.max(0,p.dashCd-dt);p.dashTime=Math.max(0,p.dashTime-dt);p.invuln=Math.max(0,p.invuln-dt);for(let i=1;i<=4;i++)p.cool[i]=Math.max(0,p.cool[i]-dt);const tempest=skillRank('tempest');if(tempest){p.tempestClock-=dt;if(p.tempestClock<=0){areaDamage(p.x,p.y,92+tempest*12,7+tempest*7,null,'#c8c0e8');p.tempestClock=Math.max(.9,2.8-tempest*.5);}}if(pointer.down)primary();}
+function updatePlayer(dt){const p=state.player;let x=(keys.has('KeyD')?1:0)-(keys.has('KeyA')?1:0)+touchMove.x,y=(keys.has('KeyS')?1:0)-(keys.has('KeyW')?1:0)+touchMove.y,l=Math.hypot(x,y)||1;x/=l;y/=l;p.angle=aim();const speed=p.dashTime>0?620:stats().speed;p.vx+=(p.dashTime>0?Math.cos(p.angle):x)*speed*10*dt;p.vy+=(p.dashTime>0?Math.sin(p.angle):y)*speed*10*dt;p.vx*=Math.pow(.0007,dt);p.vy*=Math.pow(.0007,dt);moveCircle(p,p.vx*dt,p.vy*dt,18,spatial);p.attackCd=Math.max(0,p.attackCd-dt);p.dashCd=Math.max(0,p.dashCd-dt);p.dashTime=Math.max(0,p.dashTime-dt);p.invuln=Math.max(0,p.invuln-dt);for(let i=1;i<=4;i++)p.cool[i]=Math.max(0,p.cool[i]-dt);const tempest=skillRank('tempest');if(tempest){p.tempestClock-=dt;if(p.tempestClock<=0){areaDamage(p.x,p.y,92+tempest*12,7+tempest*7,null,'#c8c0e8');p.tempestClock=Math.max(.9,2.8-tempest*.5);}}if(atCabinet){
+    const closest=state.enemies.filter(e=>e.hp>0).reduce((near,e)=>{
+      const d=Math.hypot(p.x-e.x,p.y-e.y);
+      return d<near.distance?{enemy:e,distance:d}:near
+    },{distance:155});
+    if(closest.enemy){
+      pointer.x=W/2+closest.enemy.x-p.x;pointer.y=H/2+closest.enemy.y-p.y;
+      primary()
+    }else if(x||y){pointer.x=W/2+x*75;pointer.y=H/2+y*75}
+  }else if(pointer.down)primary();}
 function moveEnemy(e,x,y,speed,dt){const flow=flowField.directionAt(e.x,e.y),sep=separation(e,state.enemies);let dx=x,dy=y;if(flow){dx=dx*.42+flow.x*.58;dy=dy*.42+flow.y*.58;}dx+=sep.x*.24;dy+=sep.y*.24;const length=Math.hypot(dx,dy)||1;moveCircle(e,dx/length*speed*dt,dy/length*speed*dt,e.radius,spatial);}
 function updateEnemies(dt){const p=state.player;for(const e of entities.stable(state.enemies)){if(e.hp<=0)continue;e.cool-=dt;e.hit=Math.max(0,e.hit-dt);e.root=Math.max(0,e.root-dt);e.armorBreakTime=Math.max(0,(e.armorBreakTime||0)-dt);if(!e.armorBreakTime)e.armorBreak=0;if(e.poison>0){e.poison-=dt;e.hp-=dt*(2+skillRank('spore')*1.5);if(e.hp<=0)killEnemy(e);}let target=p,nearest=Infinity;for(const decoy of state.decoys){const distance=dist2(e,decoy);if(decoy.life>0&&distance<nearest&&distance<360*360){target=decoy;nearest=distance;}}const dx=target.x-e.x,dy=target.y-e.y,d=Math.hypot(dx,dy)||1,a=Math.atan2(dy,dx),slow=e.root>0?.08:1;
     if(e.type==='archer'){const dir=d>250?1:d<170?-1:0;moveEnemy(e,dx/d*dir,dy/d*dir,e.speed*slow,dt);if(e.cool<=0&&d<360){projectile(e.x,e.y,a,210,e.damage,'enemy','#d8c884',3,'arrow');e.cool=1.8-Math.min(.5,state.elapsed/600);}}
@@ -143,7 +152,21 @@ function drawRun(){const p=state.player;const camera=worldRenderer.drawGround(ct
   worldRenderer.drawRoofs(ctx,buildings,roofOpacity,camX,camY);drawTether(ctx,p,state.timer,animation,camX,camY);
   drawInteractionHint(p.x-camX,p.y-camY);
 }
-function draw(){ctx.imageSmoothingEnabled=false;ctx.clearRect(0,0,W,H);if(state.mode==='run'||state.mode==='result')drawRun();else drawAttract();}
+function activePlayer(){
+  return state.mode==='run' && !state.paused && state.player!=null;
+}
+const atCabinet=window.frameElement?.classList.contains('arcade-game')===true;
+function cabinetStatus(){
+  const playing=activePlayer();
+  const prompt=playing?'A: dash   B: interact   ·   Auto attack':state.mode==='result'?'Run complete   ·   A: retry':'Gothic Revolt   ·   A: begin expedition';
+  ctx.save();
+  ctx.fillStyle='rgba(15,9,24,.86)';
+  ctx.fillRect(0,H-39,W,39);
+  ctx.font='600 18px system-ui';ctx.textAlign='center';ctx.fillStyle='#ffdfad';
+  ctx.fillText(playing?Math.ceil(state.player.hp)+' HP   ·   '+Math.ceil(state.timer)+' s    '+prompt:prompt,W/2,H-13,W-30);
+  ctx.restore()
+}
+function draw(){ctx.imageSmoothingEnabled=false;ctx.clearRect(0,0,W,H);if(state.mode==='run'||state.mode==='result')drawRun();else drawAttract();if(atCabinet)cabinetStatus();}
 function updateHud(){const p=state.player;if(!p)return;const min=Math.floor(state.timer/60),sec=Math.floor(state.timer%60);ui.timer.textContent=`${min}:${String(sec).padStart(2,'0')}`;ui.timer.style.color=state.timer<20?'#f15a66':'';const distance=Math.round(Math.hypot(p.x,p.y)/WORLD_CONFIG.tileSize);ui.wave.textContent=state.wave===6?`Final recall · ${state.region}`:`${state.town||state.region} · ${distance} tiles from Spire`;ui.gold.textContent=state.runGold;ui.kills.textContent=state.runKills;ui.hp.style.width=`${clamp(p.hp/p.maxHp*100,0,100)}%`;ui.fury.style.width=`${p.fury}%`;document.querySelectorAll('[data-skill]').forEach(el=>el.classList.toggle('cool',p.cool[Number(el.dataset.skill)]>0));}
 function frame(now){const dt=(now-last)/1000;last=now;animation+=dt;state.frames++;state.fpsClock+=dt;if(state.fpsClock>=1){state.fps=Math.round(state.frames/state.fpsClock);state.frames=0;state.fpsClock=0;}if(state.mode==='run'&&!state.paused)ticker.consume(dt,update);draw();requestAnimationFrame(frame);}
 
@@ -189,7 +212,16 @@ function interact(){
   say('Nothing nearby to use');
 }
 
-addEventListener('keydown',e=>{if(state.mode==='menu'){
+addEventListener('keydown',e=>{
+  if(state.mode==='loading')return;
+  if(atCabinet && !e.isTrusted && ['Enter','Space'].includes(e.code)){
+    e.preventDefault();
+    if(e.repeat)return;
+    if(['menu','hub','result'].includes(state.mode))startRun();
+    else if(activePlayer()){if(e.code==='Space')dash();else interact()}
+    return;
+  }
+  if(state.mode==='menu'){
   if(e.code==='Escape'){e.preventDefault();menuPane('main');return;}
   const pane=[ui.mainMenu,ui.playMenu,ui.settings].find(node=>!node.hidden),buttons=[...pane.querySelectorAll('button:not([disabled])')],index=Math.max(0,buttons.indexOf(document.activeElement));
   if(['ArrowDown','KeyS','ArrowUp','KeyW'].includes(e.code)){e.preventDefault();const delta=['ArrowDown','KeyS'].includes(e.code)?1:-1;buttons[(index+delta+buttons.length)%buttons.length]?.focus();return;}
