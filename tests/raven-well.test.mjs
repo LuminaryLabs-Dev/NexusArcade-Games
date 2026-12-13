@@ -36,3 +36,9 @@ for(const [key,value] of Object.entries(cfg))assert.deepEqual(scene.arcadeSessio
 for(const [name,h] of Object.entries(scene.arcadeSession.sourceHashes)){
  const data=readFileSync(new URL('source/'+name,dir));assert.equal(createHash('sha256').update(data).digest('hex'),h);
 }
+// Both hosts install from the game's standard build path. Keep the 2D entry intact.
+for(const file of ['game.nexus','scene.json']){
+ const fixture=readFileSync(new URL('build/'+file,dir));
+ for(const target of ['source','build'])
+  assert.deepEqual(readFileSync(new URL('../'+target+'/'+file,dir)),fixture);
+}
