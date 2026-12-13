@@ -2,24 +2,34 @@
   "schemaVersion": 1,
   "id": "NXA-000034",
   "slug": "brake-baton",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
     "basePath": "games/brake-baton/build"
   },
   "files": [
     {
       "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+      "bytes": 1606,
+      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
     },
     {
       "path": "browser.json",
       "bytes": 103,
-      "sha256": "fd76b218a582ffd7d370421b517b8a8b097e21d2b177489b4460265386bd8a07"
+      "sha256": "5b63231909079866e821f246854530d564d29333eaab49c0c59724e22c661738"
+    },
+    {
+      "path": "cabinet.mjs",
+      "bytes": 5853,
+      "sha256": "7f3068ffff830ef70c9535a851e9908448a7af674e4f4fa76dfcaffafa9be041"
+    },
+    {
+      "path": "cover.jpg",
+      "bytes": 94726,
+      "sha256": "d8cafa84124be5bfccd5686850d36e4a2864fe28466d1006999ac030e9a85b8d"
     },
     {
       "path": "game.mjs",
@@ -28,8 +38,8 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 349,
-      "sha256": "6efa67a82c3774b1e41770a56cfd97035fba591754aadb4a3440011da0b776dc"
+      "bytes": 453,
+      "sha256": "595d988feeca6de5bf79ec579a1ac4a523ec2d0cdc5968600db1f8e6b00b772b"
     },
     {
       "path": "index.html",

@@ -2,24 +2,34 @@
   "schemaVersion": 1,
   "id": "NXA-000027",
   "slug": "after-you",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
     "basePath": "games/after-you/build"
   },
   "files": [
     {
       "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+      "bytes": 1606,
+      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
     },
     {
       "path": "browser.json",
       "bytes": 103,
-      "sha256": "87b7af6f876522ba9f69ac745fcaf8b30a58ef9ae5c20ef30cc7ac1ca13856f8"
+      "sha256": "f9f82394edde334a62189df7dfd2ea0806704019294343837e0545eb6a8b126a"
+    },
+    {
+      "path": "cabinet.mjs",
+      "bytes": 5853,
+      "sha256": "7f3068ffff830ef70c9535a851e9908448a7af674e4f4fa76dfcaffafa9be041"
+    },
+    {
+      "path": "cover.jpg",
+      "bytes": 78547,
+      "sha256": "990d3123236424ab195014802615618fecd6c93f4e5eeac0eb761e4c044aef09"
     },
     {
       "path": "game.mjs",
@@ -28,8 +38,8 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 347,
-      "sha256": "558bcb87c59ee80ac4e9871c429c04fda44f76708bb9a6ebeae22cdd87cbb32c"
+      "bytes": 451,
+      "sha256": "8b26063c164f8f4f4fee9308f28e56da8ccadaffa1ab36fd37f97da6cd41353c"
     },
     {
       "path": "index.html",

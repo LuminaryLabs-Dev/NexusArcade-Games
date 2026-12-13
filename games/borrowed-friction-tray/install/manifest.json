@@ -2,24 +2,34 @@
   "schemaVersion": 1,
   "id": "NXA-000033",
   "slug": "borrowed-friction-tray",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
     "basePath": "games/borrowed-friction-tray/build"
   },
   "files": [
     {
       "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+      "bytes": 1606,
+      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
     },
     {
       "path": "browser.json",
       "bytes": 103,
-      "sha256": "4d1b7d363dcee2ec216cd42ea31c311a63b207f9823c8e57927cfae85c7a15ed"
+      "sha256": "6fab6cf3475231c3d71a09ec4e1edf7cba7db6abf1ff24bb816bf9527cdbbe31"
+    },
+    {
+      "path": "cabinet.mjs",
+      "bytes": 5853,
+      "sha256": "7f3068ffff830ef70c9535a851e9908448a7af674e4f4fa76dfcaffafa9be041"
+    },
+    {
+      "path": "cover.jpg",
+      "bytes": 112008,
+      "sha256": "acc7166a9ef6b40044dd896c31ff8e9d4ebf24fd62570dc47291ab62655a297e"
     },
     {
       "path": "game.mjs",
@@ -28,8 +38,8 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 360,
-      "sha256": "22d7f6cfeae60d437ef7e68faf5c2072ee7bf365a980a7a476d1407a353dc025"
+      "bytes": 464,
+      "sha256": "95e4c61ae05759258a617628ede2411c76d075ad512a7a9d06b6d296b334e3fe"
     },
     {
       "path": "index.html",

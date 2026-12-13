@@ -2,24 +2,34 @@
   "schemaVersion": 1,
   "id": "NXA-000068",
   "slug": "one-bounce",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
     "basePath": "games/one-bounce/build"
   },
   "files": [
     {
       "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+      "bytes": 1606,
+      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
     },
     {
       "path": "browser.json",
       "bytes": 103,
-      "sha256": "3467114a94daf7573bc9338a6e1552629700663226d832235471bdca6045f6e1"
+      "sha256": "74bcd0ceb2065b5465912208954ed03fd9b4f006f58e1ac443e90f1aaa22d8e8"
+    },
+    {
+      "path": "cabinet.mjs",
+      "bytes": 5853,
+      "sha256": "7f3068ffff830ef70c9535a851e9908448a7af674e4f4fa76dfcaffafa9be041"
+    },
+    {
+      "path": "cover.jpg",
+      "bytes": 85406,
+      "sha256": "f51e01b00d7fdfb875e2d7bbb540c9221d3ad2be010224f7ed3f793f9501c9f5"
     },
     {
       "path": "game.mjs",
@@ -28,8 +38,8 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 348,
-      "sha256": "72699c2d17ab6181c30e12a6209c5447af87122da889bbcc10386c995f209020"
+      "bytes": 452,
+      "sha256": "761e0a8a07173c0492e77f1196bb5a1b72e7f1d9fc0b64cb20e3271b3c24bc72"
     },
     {
       "path": "index.html",

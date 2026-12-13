@@ -2,24 +2,34 @@
   "schemaVersion": 1,
   "id": "NXA-000035",
   "slug": "brake-trail",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
     "basePath": "games/brake-trail/build"
   },
   "files": [
     {
       "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+      "bytes": 1606,
+      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
     },
     {
       "path": "browser.json",
       "bytes": 103,
-      "sha256": "b00f333445a0d99f1199e50552a0662c727720746031a6dc45e23c428c0a5dd9"
+      "sha256": "b94185a0dcb3213ad3c4e329ee86f47e9c567ebdb943d9bd960f7ca154a00fd1"
+    },
+    {
+      "path": "cabinet.mjs",
+      "bytes": 5853,
+      "sha256": "7f3068ffff830ef70c9535a851e9908448a7af674e4f4fa76dfcaffafa9be041"
+    },
+    {
+      "path": "cover.jpg",
+      "bytes": 84300,
+      "sha256": "904c91de64afcabd17db4d3744e074fbc65b3f4dd455aff27dcb4e80215329d6"
     },
     {
       "path": "game.mjs",
@@ -28,8 +38,8 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 349,
-      "sha256": "492760376b13ba03cf59ffccde1a57b2483af0ddd7031f9148cdce4bcbf9f252"
+      "bytes": 453,
+      "sha256": "2e3e4ffbc8153ff9a893198927b59090c79a6ff19d87532d794251209963df2b"
     },
     {
       "path": "index.html",

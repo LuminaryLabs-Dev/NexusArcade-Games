@@ -2,24 +2,34 @@
   "schemaVersion": 1,
   "id": "NXA-000029",
   "slug": "bellows-child",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
     "basePath": "games/bellows-child/build"
   },
   "files": [
     {
       "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+      "bytes": 1606,
+      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
     },
     {
       "path": "browser.json",
       "bytes": 103,
-      "sha256": "9fa4bc0f40d84eb703e579dd4d84424fb44b8605a6bc3adbe948824830ae434f"
+      "sha256": "dd84161631cb0074f8f1652209cfd9a354ed7023b9f2de13f826700e92dd0873"
+    },
+    {
+      "path": "cabinet.mjs",
+      "bytes": 5853,
+      "sha256": "7f3068ffff830ef70c9535a851e9908448a7af674e4f4fa76dfcaffafa9be041"
+    },
+    {
+      "path": "cover.jpg",
+      "bytes": 79927,
+      "sha256": "a0cf80c8305d8e3902d6bf879b77abf810c19f403269eb477474e654c62f0dd8"
     },
     {
       "path": "game.mjs",
@@ -28,8 +38,8 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 351,
-      "sha256": "6ee8da9ce8059cc381e61c3fc53073dbc41f937da10c241e46f9b0969cffcd44"
+      "bytes": 455,
+      "sha256": "df4ec6e6d89e589275702506260a49070d608faafb9ad776524c8b11a5b9a5e5"
     },
     {
       "path": "index.html",

@@ -2,24 +2,34 @@
   "schemaVersion": 1,
   "id": "NXA-000085",
   "slug": "spin-dry",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
     "basePath": "games/spin-dry/build"
   },
   "files": [
     {
       "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+      "bytes": 1606,
+      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
     },
     {
       "path": "browser.json",
       "bytes": 103,
-      "sha256": "c121215c44a21849a906df7c3fd303c11075f236c3019619a0603f7a06d20c59"
+      "sha256": "bb73d0ea6fd7648481334dbd6ded8a7efd251f7b356d82fc9a25fe079df17a16"
+    },
+    {
+      "path": "cabinet.mjs",
+      "bytes": 5853,
+      "sha256": "7f3068ffff830ef70c9535a851e9908448a7af674e4f4fa76dfcaffafa9be041"
+    },
+    {
+      "path": "cover.jpg",
+      "bytes": 81673,
+      "sha256": "10224238287494e1c5a1c6fb6ee5b2890b3ea1c4c0a5575f2c2335b80979cdf6"
     },
     {
       "path": "game.mjs",
@@ -28,8 +38,8 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 346,
-      "sha256": "884a119f13f73343cdb8fce9d563e9dea941b26e90ead95e0b1fe72860759480"
+      "bytes": 450,
+      "sha256": "a2f8cf04bf0a8fef5e768b0fb84748aae8f9cd94573a0650e8106e93bdb91053"
     },
     {
       "path": "index.html",

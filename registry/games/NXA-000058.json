@@ -2,24 +2,34 @@
   "schemaVersion": 1,
   "id": "NXA-000058",
   "slug": "log-roll-courtesy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
     "basePath": "games/log-roll-courtesy/build"
   },
   "files": [
     {
       "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+      "bytes": 1606,
+      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
     },
     {
       "path": "browser.json",
       "bytes": 103,
-      "sha256": "153e47d16ea5c5cffcfe5eb75c4443bfeaed681ffcf3521f90961353038748f7"
+      "sha256": "028fa1a143577f212f0dd0a5a951d8a1bca7c7270ebd8e9d81a14e40644317cb"
+    },
+    {
+      "path": "cabinet.mjs",
+      "bytes": 5853,
+      "sha256": "7f3068ffff830ef70c9535a851e9908448a7af674e4f4fa76dfcaffafa9be041"
+    },
+    {
+      "path": "cover.jpg",
+      "bytes": 100302,
+      "sha256": "8e5594b6e1748c4037effb4daaf80d7b22e331785b82564313ef2a717c29f41b"
     },
     {
       "path": "game.mjs",
@@ -28,8 +38,8 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 355,
-      "sha256": "707e9b8df0f93f017c8cc91e8cdf5bd2359d407d9f98241e9ee41101136b7547"
+      "bytes": 459,
+      "sha256": "5e150445c78664f6064668dc0b5d5eaca8e7f3d1f1b473efd1f6e9283882bdca"
     },
     {
       "path": "index.html",
