@@ -1,0 +1,26 @@
+// Check a provisional handoff against this exact trial and package. No publication authority.
+import {readFile,realpath} from 'node:fs/promises';
+import {join,relative,isAbsolute} from 'node:path';
+import {createHash} from 'node:crypto';
+import {inventory,evaluate} from './submission.mjs';
+import assert from 'node:assert/strict';
+const [folder,bundle]=process.argv.slice(2);
+assert(folder&&bundle,'Use trial-review.mjs TRIAL_FOLDER BUNDLE');
+const root=await realpath(folder),path=await realpath(bundle);
+const rel=relative(root,path);
+assert(!rel.startsWith('..')&&!isAbsolute(rel),'Bundle must be inside this trial');
+const load=async file=>JSON.parse(await readFile(join(root,file),'utf8'));
+const bytes=await readFile(path),hash=createHash('sha256').update(bytes).digest('hex');
+const packet=JSON.parse(bytes),files=inventory(packet),report=evaluate(packet,files);
+const meta=JSON.parse(files.get('install/game.json')),reservation=await load('trial-id.json');
+const spine=await load('Spine.json'),state=await load('state.json');
+const gaps=[...report.gaps];
+const need=(ok,why)=>{if(!ok)gaps.push(why)};
+need(reservation.provisional===true&&reservation.id===meta.id&&meta.id===spine.identity?.id&&spine.identity.provisional===true,'Trial identity mismatch');
+need(state.game===meta.slug&&spine.identity?.slug===meta.slug,'Checkpoint and Spine must name the package slug');
+need(spine.candidateSha256===hash,'Set candidateSha256 to '+hash);
+need(Number.isInteger(spine.revision)&&spine.revision>0&&spine.stage!=='seeded','Record the current revision and stage');
+for(const k of ['intent','decision','originality','nextTest'])need(typeof spine[k]==='string'&&!!spine[k].trim(),'Missing '+k);
+need(Array.isArray(spine.observations)&&spine.observations.some(x=>typeof x==='string'&&x.trim()),'Record actual observations and any missing runtime proof');
+console.log(JSON.stringify({id:meta.id,slug:meta.slug,hash,consistent:!gaps.length,gaps,runtime:'Not assessed',counted:false},null,2));
+if(gaps.length)process.exitCode=2;

@@ -1,0 +1,20 @@
+# Product Loop reports
+
+From the kit root use `node scripts/product-loop.mjs advance FILE REVISION REPORT.json` after each verified phase. Use status FILE to read the current revision. Use restart FILE REVISION "reason" to archive a stale attempt without closing its cycle. Keep a single writer. Legacy checkpoints resume from baseline with previous progress retained but no retroactive media credit.
+
+Every JSON object needs game (slug), gameId (permanent), cycle (integer), phase, observations, evidence (durable proof reference) and nextAction. Use nonempty strings except where noted. Store separate reports and source evidence per attempt.
+
+| Phase | Additional required fields |
+|---|---|
+| spine-baseline | spineRevision (use new if absent), comparison, objective |
+| game-building | candidateSha256 (lowercase SHA-256 of package) |
+| game-updating | candidateSha256, improvement |
+| game-polish | candidateSha256, version, playtest, website, rooftop (proof references), passed (true) |
+| highlight-reel | video (path relative to report), gameplayReview. ffprobe must find 180 seconds within one frame. Read reports["highlight-reel"].media.sha256 and uploadKey from the checkpoint. |
+| content-bank | destination ("Luminary Content Bank"), uploadKey, originalSha256, assetId, url (durable HTTPS), readback (provider proof), verified (true) |
+| spine-update | new spineRevision, stage, gameplay, complexity, scenes, assets, commits, defects (summaries or inventory references), assetId, url, playtest, website, rooftop. Save nextAction as the next objective. |
+| spine-reconciliation | spineRevision, comparison, nextAction matching Spine, discrepancies (empty array), actual (object of independently observed values below) |
+
+Include the polished version and candidateSha256 on every later report. Persist all Spine fields including gameId, cycle, version and candidateSha256. For actual, compare gameId, cycle, version, candidateSha256, assetId, url, stage, gameplay, complexity, scenes, assets, commits, defects, playtest, website and rooftop. Use stable references and inspect the underlying records. Do not copy the expectation into actual. Include separate evidence of readback and project checks. If a destination, permission or required device is unavailable, keep this cycle pending and continue independent authorized work.
+
+Follow the [production review](production-review.md) for the worker trial, current consumer checks, publishability evidence, remote receipts and catalog count.

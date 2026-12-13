@@ -1,0 +1,12 @@
+---
+name: arcade-quality-it
+description: Review a verified game candidate for interaction quality and route concrete failures back through planning.
+---
+
+# arcade-quality-it
+
+Review the exact verified payload hash using tests and actual visual/interaction evidence. Assess clarity, agency, feedback, challenge, recovery, coherence and accessibility. Each verdict needs an observation and evidence files. Label the review inferred-human-factors; never claim human playtesting or enjoyment without actual evidence. Wrong assumptions return to inspect; implementation or design defects return to plan. Missing hardware, permission or evidence blocks. A pass only unlocks authorized registration. Read ../../references/cli.md.
+
+For new games and scene migrations, follow [the live-scene package contract](../../references/live-scenes.md) through packaging, inspection and per-title qualification.
+
+Follow the [production review](../../references/production-review.md) for the worker trial, current consumer checks, publishability evidence, remote receipts and catalog count.

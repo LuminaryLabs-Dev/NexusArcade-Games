@@ -1,0 +1,913 @@
+{
+  "registry": "02cb171aa519109b8ffc18c45ffc6751ba0ed529",
+  "player": {
+    "repository": "LuminaryLabs-Dev/NexusArcade",
+    "ref": "ca0a5c2af82c8ac246173cb742b9a1c342312850",
+    "path": "console/package-player.mjs",
+    "sha256": "c2f09b8f8137431cfb64da63a2d5f9b76293b7d7d845c538dcfd5c87373a4211"
+  },
+  "rooftopTestRevision": "aac64caf29b8dd5424d92174019c9c4df5dbc89f",
+  "status": "launch-tested, device and production review open",
+  "games": [
+    {
+      "id": "NXA-000001",
+      "slug": "blood-maiden",
+      "version": "0.3.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000002",
+      "slug": "bubble-raft-assault",
+      "version": "0.3.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000003",
+      "slug": "bumble-beez",
+      "version": "0.2.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000004",
+      "slug": "chroma-break",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000005",
+      "slug": "gothic-revolt",
+      "version": "0.3.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000006",
+      "slug": "knockout-circuit",
+      "version": "0.4.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000007",
+      "slug": "rift-runner",
+      "version": "0.1.3",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000008",
+      "slug": "the-long-haul",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000009",
+      "slug": "stormbound-shelter-run",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000010",
+      "slug": "wrong-floor",
+      "version": "0.2.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000011",
+      "slug": "moonline-express",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000012",
+      "slug": "arboria-planet-of-roots",
+      "version": "0.2.2",
+      "entry": "game.nexus",
+      "kind": "reviewed session",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000013",
+      "slug": "salvage-workbench",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000014",
+      "slug": "soundstage",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000015",
+      "slug": "last-call-cafe",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000016",
+      "slug": "rooftop-rescue",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000017",
+      "slug": "switchyard",
+      "version": "0.2.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000018",
+      "slug": "springjack-express",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000019",
+      "slug": "cargo-crush",
+      "version": "0.3.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000020",
+      "slug": "slip-cast-firing-line",
+      "version": "0.1.0",
+      "entry": "game.nexus",
+      "kind": "configured scene",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000021",
+      "slug": "mail-hook",
+      "version": "0.1.0",
+      "entry": "game.nexus",
+      "kind": "configured scene",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000022",
+      "slug": "shift-dock",
+      "version": "0.2.0",
+      "entry": "game.nexus",
+      "kind": "configured scene",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000023",
+      "slug": "counterweight",
+      "version": "0.1.0",
+      "entry": "game.nexus",
+      "kind": "configured scene",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000024",
+      "slug": "scene-change",
+      "version": "0.1.0",
+      "entry": "game.nexus",
+      "kind": "configured scene",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000025",
+      "slug": "skip-current",
+      "version": "0.2.0",
+      "entry": "game.nexus",
+      "kind": "configured scene",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000026",
+      "slug": "bag-check",
+      "version": "0.1.0",
+      "entry": "game.nexus",
+      "kind": "configured scene",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000027",
+      "slug": "after-you",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000028",
+      "slug": "back-it-in",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000029",
+      "slug": "bellows-child",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000030",
+      "slug": "between-the-posts",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000031",
+      "slug": "blank-space-slides",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000032",
+      "slug": "border-colors",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000033",
+      "slug": "borrowed-friction-tray",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000034",
+      "slug": "brake-baton",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000035",
+      "slug": "brake-trail",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000036",
+      "slug": "bridge-or-ferry",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000037",
+      "slug": "canopy-catch",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000038",
+      "slug": "catch-a-rung",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000039",
+      "slug": "chosen-solid",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000040",
+      "slug": "clutch-plate",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000041",
+      "slug": "cold-corners",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000042",
+      "slug": "crosswind-hall",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000043",
+      "slug": "debris-boom",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000044",
+      "slug": "delicate-bell",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000045",
+      "slug": "draft-rider",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000046",
+      "slug": "excavation-shade",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000047",
+      "slug": "false-compass",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000048",
+      "slug": "feed-ring",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000049",
+      "slug": "fossil-stride",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000050",
+      "slug": "frame-hold",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000051",
+      "slug": "hem-line",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000052",
+      "slug": "hinge-light",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000053",
+      "slug": "inside-line",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000054",
+      "slug": "knock-twice",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000055",
+      "slug": "latch-step",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000056",
+      "slug": "lighthouse-footpath",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000057",
+      "slug": "lodestone-lull",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000058",
+      "slug": "log-roll-courtesy",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000059",
+      "slug": "long-pour",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000060",
+      "slug": "long-way-in",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000061",
+      "slug": "loose-change",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000062",
+      "slug": "low-water",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000063",
+      "slug": "map-on-a-kite",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000064",
+      "slug": "mirror-escort-coach",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000065",
+      "slug": "moles-first-snowman",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000066",
+      "slug": "moving-horizon",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000067",
+      "slug": "night-index",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000068",
+      "slug": "one-bounce",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000069",
+      "slug": "one-liar",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000070",
+      "slug": "out-of-plumb",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000071",
+      "slug": "package-breath",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000072",
+      "slug": "panning-shot",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000073",
+      "slug": "print-run",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000074",
+      "slug": "pulse-freight",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000075",
+      "slug": "quietly-outnumbered",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000076",
+      "slug": "ramp-or-roof",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000077",
+      "slug": "satin-maze",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000078",
+      "slug": "scree-sieve",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000079",
+      "slug": "second-clock",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000080",
+      "slug": "second-spoon",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000081",
+      "slug": "sideband",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000082",
+      "slug": "sigh-sail",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000083",
+      "slug": "slip-cast",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000084",
+      "slug": "spill-kit",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000085",
+      "slug": "spin-dry",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000086",
+      "slug": "spool-cut",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000087",
+      "slug": "stand-up",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000088",
+      "slug": "swap-weight",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000089",
+      "slug": "third-bell",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000090",
+      "slug": "thumb-pass",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000091",
+      "slug": "tolerance-stack",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000092",
+      "slug": "warm-start",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000093",
+      "slug": "wave-hello",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000094",
+      "slug": "weatherbox-run",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000095",
+      "slug": "wet-paint",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000096",
+      "slug": "wind-up-relay",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000097",
+      "slug": "window-swing",
+      "version": "0.1.1",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000098",
+      "slug": "wormhole-map",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000099",
+      "slug": "orbit-swap",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    },
+    {
+      "id": "NXA-000100",
+      "slug": "cloud-pockets",
+      "version": "0.1.2",
+      "entry": "game.nexus",
+      "kind": "reviewed interface",
+      "websiteReopened": true,
+      "rooftopCanvasReady": true
+    }
+  ]
+}

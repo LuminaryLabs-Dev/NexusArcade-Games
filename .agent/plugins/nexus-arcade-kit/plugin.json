@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nexus-arcade-kit",
+  "version": "0.7.0",
+  "description": "Assemble single-file game submissions, maintain Nexus Arcade, build games, update gameplay, polish presentation or run a continuous product loop.",
+  "author": {
+    "name": "Luminary Labs"
+  },
+  "repository": "https://github.com/LuminaryLabs-Dev/NexusArcade-Games",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Nexus Arcade Kit",
+        "shortDescription": "Maintain the arcade, build, update and polish games"
+      }
+    }
+  }
+}
