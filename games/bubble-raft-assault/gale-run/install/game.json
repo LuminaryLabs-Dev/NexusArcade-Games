@@ -1,0 +1,23 @@
+{
+  "id": "NXA-000002",
+  "title": "Bubble Raft Assault",
+  "slug": "bubble-raft-assault",
+  "description": "Race through the archipelago. Read the wind, collect air in sea gates and spend it to soar through golden rings.",
+  "genre": "Arcade / Racing",
+  "status": "prototype",
+  "version": "0.4.0",
+  "featured": true,
+  "accent": "amber",
+  "sortOrder": 2,
+  "controls": [
+    "Left and right steer",
+    "Hold Space to inflate, release to jump",
+    "P pauses",
+    "R restarts"
+  ],
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ]
+}
