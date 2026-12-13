@@ -1,0 +1,370 @@
+{
+  "bindings": {
+    "cylinder-b43a896c": {
+      "camera": false,
+      "character": false,
+      "characterId": "",
+      "checkpoint": false,
+      "collectible": true,
+      "collider": false,
+      "controlEnabled": true,
+      "finish": false,
+      "fov": 42,
+      "identity": false,
+      "movingPlatform": false,
+      "pauseSeconds": 1,
+      "player": false,
+      "playerId": "",
+      "points": 100,
+      "speed": 4,
+      "travel": [
+        0,
+        0,
+        -6
+      ],
+      "travelSeconds": 3
+    },
+    "sphere-b03e85bf": {
+      "camera": false,
+      "character": false,
+      "characterId": "sphere-b03e85bf",
+      "checkpoint": false,
+      "collectible": false,
+      "collider": false,
+      "controlEnabled": true,
+      "finish": false,
+      "fov": 42,
+      "identity": false,
+      "movingPlatform": false,
+      "pauseSeconds": 1,
+      "player": true,
+      "playerId": "player-sphere-b03e85bf",
+      "points": 1,
+      "speed": 4,
+      "travel": [
+        0,
+        0,
+        -6
+      ],
+      "travelSeconds": 3
+    }
+  },
+  "composition": {
+    "schema": "nexusengine.composition-tree/1",
+    "id": "studio-game",
+    "revision": 1,
+    "registryHash": "sha256:435e0dfc5b067b4c992b724f7827dd5f5d67ec93cd932caa561de614040042f5",
+    "rootNodeId": "root",
+    "nodes": [
+      {
+        "id": "root",
+        "kind": "domain",
+        "registryId": "simulation-domain",
+        "parentNodeId": null,
+        "order": 0,
+        "config": {}
+      },
+      {
+        "id": "d-simulation-motion-domain",
+        "kind": "domain",
+        "registryId": "simulation-motion-domain",
+        "parentNodeId": "root",
+        "order": 1,
+        "config": {}
+      },
+      {
+        "id": "d-simulation-motion-locomotion-domain",
+        "kind": "domain",
+        "registryId": "simulation-motion-locomotion-domain",
+        "parentNodeId": "d-simulation-motion-domain",
+        "order": 2,
+        "config": {}
+      },
+      {
+        "id": "k-action-locomotion-kit",
+        "kind": "kit",
+        "registryId": "action-locomotion-kit",
+        "parentNodeId": "d-simulation-motion-locomotion-domain",
+        "order": 3,
+        "config": {}
+      },
+      {
+        "id": "d-actor-domain",
+        "kind": "domain",
+        "registryId": "actor-domain",
+        "parentNodeId": "root",
+        "order": 4,
+        "config": {}
+      },
+      {
+        "id": "k-actor-registry-kit",
+        "kind": "kit",
+        "registryId": "actor-registry-kit",
+        "parentNodeId": "d-actor-domain",
+        "order": 5,
+        "config": {}
+      },
+      {
+        "id": "d-camera-domain",
+        "kind": "domain",
+        "registryId": "camera-domain",
+        "parentNodeId": "root",
+        "order": 6,
+        "config": {}
+      },
+      {
+        "id": "k-camera-descriptor-kit",
+        "kind": "kit",
+        "registryId": "camera-descriptor-kit",
+        "parentNodeId": "d-camera-domain",
+        "order": 7,
+        "config": {}
+      },
+      {
+        "id": "d-actor-character-domain",
+        "kind": "domain",
+        "registryId": "actor-character-domain",
+        "parentNodeId": "d-actor-domain",
+        "order": 8,
+        "config": {}
+      },
+      {
+        "id": "k-character-registry-kit",
+        "kind": "kit",
+        "registryId": "character-registry-kit",
+        "parentNodeId": "d-actor-character-domain",
+        "order": 9,
+        "config": {}
+      },
+      {
+        "id": "d-actor-creature-domain",
+        "kind": "domain",
+        "registryId": "actor-creature-domain",
+        "parentNodeId": "d-actor-domain",
+        "order": 10,
+        "config": {}
+      },
+      {
+        "id": "k-creature-registry-kit",
+        "kind": "kit",
+        "registryId": "creature-registry-kit",
+        "parentNodeId": "d-actor-creature-domain",
+        "order": 11,
+        "config": {}
+      },
+      {
+        "id": "d-interaction-domain",
+        "kind": "domain",
+        "registryId": "interaction-domain",
+        "parentNodeId": "root",
+        "order": 12,
+        "config": {}
+      },
+      {
+        "id": "d-interaction-input-domain",
+        "kind": "domain",
+        "registryId": "interaction-input-domain",
+        "parentNodeId": "d-interaction-domain",
+        "order": 13,
+        "config": {}
+      },
+      {
+        "id": "k-input-contract-kit",
+        "kind": "kit",
+        "registryId": "input-contract-kit",
+        "parentNodeId": "d-interaction-input-domain",
+        "order": 14,
+        "config": {}
+      },
+      {
+        "id": "k-interaction-kit",
+        "kind": "kit",
+        "registryId": "interaction-kit",
+        "parentNodeId": "d-interaction-domain",
+        "order": 15,
+        "config": {}
+      },
+      {
+        "id": "d-simulation-progression-domain",
+        "kind": "domain",
+        "registryId": "simulation-progression-domain",
+        "parentNodeId": "root",
+        "order": 16,
+        "config": {}
+      },
+      {
+        "id": "d-simulation-progression-lifecycle-domain",
+        "kind": "domain",
+        "registryId": "simulation-progression-lifecycle-domain",
+        "parentNodeId": "d-simulation-progression-domain",
+        "order": 17,
+        "config": {}
+      },
+      {
+        "id": "k-lifecycle-progression-kit",
+        "kind": "kit",
+        "registryId": "lifecycle-progression-kit",
+        "parentNodeId": "d-simulation-progression-lifecycle-domain",
+        "order": 18,
+        "config": {}
+      },
+      {
+        "id": "k-motion-contract-kit",
+        "kind": "kit",
+        "registryId": "motion-contract-kit",
+        "parentNodeId": "d-simulation-motion-domain",
+        "order": 19,
+        "config": {}
+      },
+      {
+        "id": "d-actor-player-domain",
+        "kind": "domain",
+        "registryId": "actor-player-domain",
+        "parentNodeId": "d-actor-domain",
+        "order": 20,
+        "config": {}
+      },
+      {
+        "id": "k-player-authority-kit",
+        "kind": "kit",
+        "registryId": "player-authority-kit",
+        "parentNodeId": "d-actor-player-domain",
+        "order": 21,
+        "config": {}
+      },
+      {
+        "id": "d-runtime-domain",
+        "kind": "domain",
+        "registryId": "runtime-domain",
+        "parentNodeId": "root",
+        "order": 22,
+        "config": {}
+      },
+      {
+        "id": "d-runtime-realtime-domain",
+        "kind": "domain",
+        "registryId": "runtime-realtime-domain",
+        "parentNodeId": "d-runtime-domain",
+        "order": 23,
+        "config": {}
+      },
+      {
+        "id": "k-realtime-runtime-kit",
+        "kind": "kit",
+        "registryId": "realtime-runtime-kit",
+        "parentNodeId": "d-runtime-realtime-domain",
+        "order": 24,
+        "config": {}
+      },
+      {
+        "id": "k-runtime-lifecycle-kit",
+        "kind": "kit",
+        "registryId": "runtime-lifecycle-kit",
+        "parentNodeId": "d-runtime-domain",
+        "order": 25,
+        "config": {}
+      },
+      {
+        "id": "d-world-domain",
+        "kind": "domain",
+        "registryId": "world-domain",
+        "parentNodeId": "root",
+        "order": 26,
+        "config": {}
+      },
+      {
+        "id": "d-world-scene-domain",
+        "kind": "domain",
+        "registryId": "world-scene-domain",
+        "parentNodeId": "d-world-domain",
+        "order": 27,
+        "config": {}
+      },
+      {
+        "id": "k-scene-lifecycle-kit",
+        "kind": "kit",
+        "registryId": "scene-lifecycle-kit",
+        "parentNodeId": "d-world-scene-domain",
+        "order": 28,
+        "config": {}
+      },
+      {
+        "id": "d-simulation-physics-domain",
+        "kind": "domain",
+        "registryId": "simulation-physics-domain",
+        "parentNodeId": "root",
+        "order": 29,
+        "config": {}
+      },
+      {
+        "id": "k-simulation-physics-contract-kit",
+        "kind": "kit",
+        "registryId": "simulation-physics-contract-kit",
+        "parentNodeId": "d-simulation-physics-domain",
+        "order": 30,
+        "config": {}
+      },
+      {
+        "id": "k-simulation-state-kit",
+        "kind": "kit",
+        "registryId": "simulation-state-kit",
+        "parentNodeId": "root",
+        "order": 31,
+        "config": {}
+      },
+      {
+        "id": "d-spatial-domain",
+        "kind": "domain",
+        "registryId": "spatial-domain",
+        "parentNodeId": "root",
+        "order": 32,
+        "config": {}
+      },
+      {
+        "id": "k-spatial-contract-kit",
+        "kind": "kit",
+        "registryId": "spatial-contract-kit",
+        "parentNodeId": "d-spatial-domain",
+        "order": 33,
+        "config": {}
+      },
+      {
+        "id": "d-simulation-physics-world-contact-domain",
+        "kind": "domain",
+        "registryId": "simulation-physics-world-contact-domain",
+        "parentNodeId": "d-simulation-physics-domain",
+        "order": 34,
+        "config": {}
+      },
+      {
+        "id": "k-world-contact-kit",
+        "kind": "kit",
+        "registryId": "world-contact-kit",
+        "parentNodeId": "d-simulation-physics-world-contact-domain",
+        "order": 35,
+        "config": {}
+      },
+      {
+        "id": "k-world-state-kit",
+        "kind": "kit",
+        "registryId": "world-state-kit",
+        "parentNodeId": "d-world-domain",
+        "order": 36,
+        "config": {}
+      }
+    ]
+  },
+  "engine": {
+    "repository": "LuminaryLabs-Dev/NexusEngine",
+    "ref": "491677d17082ef5567eb3368b629e4f5b2468bfd"
+  },
+  "kits": [],
+  "settings": {
+    "bounds": 11,
+    "followCamera": false,
+    "goal": 100,
+    "mode": "proximity",
+    "ocean": false,
+    "seconds": 300
+  }
+}

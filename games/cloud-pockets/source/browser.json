@@ -1,0 +1,10 @@
+{
+  "format": "arcade-browser/1",
+  "id": "NXA-000100",
+  "version": "0.1.0",
+  "module": "game.mjs",
+  "slug": "cloud-pockets",
+  "title": "Cloud Pockets",
+  "geometry": "system.json",
+  "source": "pitch row 89"
+}

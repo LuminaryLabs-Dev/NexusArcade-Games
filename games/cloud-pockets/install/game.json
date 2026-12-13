@@ -1,0 +1,21 @@
+{
+  "id": "NXA-000100",
+  "slug": "cloud-pockets",
+  "title": "Cloud Pockets",
+  "genre": "Weather Arcade",
+  "description": "Catch sparks on the wings of a rain cloud. Squeeze out showers to keep five treetops alive through a rising firestorm.",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "status": "prototype",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 100,
+  "controls": [
+    "Arrows or WASD",
+    "Space for rain",
+    "Enter to pause",
+    "Touch",
+    "Gamepad"
+  ]
+}

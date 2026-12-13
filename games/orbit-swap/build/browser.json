@@ -1,0 +1,10 @@
+{
+  "format": "arcade-browser/1",
+  "id": "NXA-000099",
+  "version": "0.1.0",
+  "module": "game.mjs",
+  "slug": "orbit-swap",
+  "title": "Orbit Swap",
+  "geometry": "system.json",
+  "source": "pitch row 87"
+}
