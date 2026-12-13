@@ -1,0 +1,20 @@
+{
+  "id": "NXA-000026",
+  "title": "Bag Check",
+  "slug": "bag-check",
+  "description": "Claim 25 points through moving shutters. The top five lanes give 18. Finish with the seven-point trunk or both split cases.",
+  "genre": "Arcade / Timing",
+  "status": "playable",
+  "version": "0.2.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ],
+  "controls": [
+    "Click or tap exposed cases",
+    "25 points \u00b7 Trunk or split pair",
+    "R / Restart"
+  ],
+  "sortOrder": 26
+}
