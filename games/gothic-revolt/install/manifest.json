@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "NXA-000005",
   "slug": "gothic-revolt",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "entry": "index.html",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "55773fd54b3c2c2a8d6a05d9f523c73660ce060e",
     "basePath": "games/gothic-revolt/build"
   },
   "files": [
@@ -123,8 +123,8 @@
     },
     {
       "path": "src/main.js",
-      "bytes": 37810,
-      "sha256": "2fc9083304b239d45744a71df05dad4d47c5297236a790da8f6b61251d43d322"
+      "bytes": 40362,
+      "sha256": "4b222d610e289c15d2325602b24583bf01a4546d3886bdbac18b9745692be40f"
     },
     {
       "path": "src/navigation/chunk-portals.js",
