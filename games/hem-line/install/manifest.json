@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000051",
   "slug": "hem-line",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/hem-line/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "e2f4c569075f2b3ee37d9d8d8f62f8128f898579a48c29bd3391b37f6756fd50"
-    },
     {
       "path": "game.mjs",
       "bytes": 7879,
@@ -28,13 +18,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 346,
-      "sha256": "d2f139964ab785a6a5dfbb12e1841a52050ffe7dc944c6b9265fde32717c4db3"
+      "bytes": 395,
+      "sha256": "145a67a5f03e32ee7964e8a19db5151478a57bbf3314f1d11b28f794dcb2125b"
     },
     {
-      "path": "index.html",
-      "bytes": 2256,
-      "sha256": "6992a36c62d7fde0b51b0797151e51e9352e0ad6ea427e9ae29bf2f27d5b9ca1"
+      "path": "main.scene.json",
+      "bytes": 2576,
+      "sha256": "64cd25e026c78fc8187eaf8a014fc79df6e7876f99e0ad157ba87b0a27fc970e"
     },
     {
       "path": "model.mjs",

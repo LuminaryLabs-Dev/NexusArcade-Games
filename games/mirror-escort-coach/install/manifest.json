@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000064",
   "slug": "mirror-escort-coach",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/mirror-escort-coach/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "b40a969691dc57e282dc15192e93f09c5d831e42c6713ea6389961dad6bee4b8"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 461,
-      "sha256": "4ef4dd2700e54b1402f5f8ab6137d5b76baa1c18c07cbed855c33e83e7f8825f"
+      "bytes": 445,
+      "sha256": "2998c842e34917a325620e3a11d4bfc8bba0c99696fbfe424b5ada1f1b80902e"
     },
     {
-      "path": "index.html",
-      "bytes": 2601,
-      "sha256": "d2b3c8285f4c0d0ad6cd93728d53b923ca3cf990b725e483a16ccd092705cd6d"
+      "path": "main.scene.json",
+      "bytes": 3078,
+      "sha256": "4a7393e2b6f12f68ab160d3021e0362d42f82deeaab51b7317e4e723dd25b07b"
     },
     {
       "path": "model.mjs",

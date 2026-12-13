@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "NXA-000016",
   "slug": "rooftop-rescue",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/rooftop-rescue/build"
   },
   "files": [
@@ -17,9 +17,14 @@
       "sha256": "8f04b748ffc318a816feb05781a451d65785bcec4a469c238c219b790f1c1fff"
     },
     {
-      "path": "index.html",
-      "bytes": 3498,
-      "sha256": "244b9972e14a1b59641b686f7f8d1b6ea9808dabf006213f7506a3652f753675"
+      "path": "game.nexus",
+      "bytes": 537,
+      "sha256": "6f045f0a65c8a8c8ad1b38b428b49abf9d8f0387257e1667ba85b0eff3801e0b"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 4195,
+      "sha256": "7d84908de5b6ab645727d142c3e48f36d70d427fab5d95de384242fbb3913dc4"
     },
     {
       "path": "src/app.mjs",

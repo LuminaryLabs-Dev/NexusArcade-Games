@@ -5,7 +5,7 @@
   "description": "A five-minute gothic exploration roguelite set in one infinite, persistent world of roads, towns, enterable buildings, permanent shortcuts, and escalating armies.",
   "genre": "Action Roguelite",
   "status": "prototype",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "featured": false,
   "thumbnail": "cover.webp",
   "accent": "crimson",
@@ -16,5 +16,7 @@
     "E Interact",
     "Keyboard",
     "Touch"
-  ]
+  ],
+  "entry": "game.nexus",
+  "offlineReady": true
 }

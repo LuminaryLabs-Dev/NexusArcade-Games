@@ -8,7 +8,7 @@
       "title": "Blood Maiden",
       "description": "A high-fidelity pixel-art action RPG spanning ten kingdoms, expanding crypts and castles, deep witchcraft progression, varied bosses, and escalating imperial pursuit.",
       "genre": "Action RPG",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 3,
@@ -18,7 +18,8 @@
         "Keyboard",
         "Touch"
       ],
-      "manifestPath": "registry/games/NXA-000001.json"
+      "manifestPath": "registry/games/NXA-000001.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000002",
@@ -26,7 +27,7 @@
       "title": "Bubble Raft Assault",
       "description": "Range long shots through shifting fog, rock needles, and bird flocks across 100 procedurally escalating powder-age engagements.",
       "genre": "Turn-Based Artillery",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "status": "prototype",
       "featured": true,
       "sortOrder": 2,
@@ -36,7 +37,8 @@
         "Hold Space",
         "1–5 weapons"
       ],
-      "manifestPath": "registry/games/NXA-000002.json"
+      "manifestPath": "registry/games/NXA-000002.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000003",
@@ -44,7 +46,7 @@
       "title": "Bumble Beez",
       "description": "Fly a tiny bee through a scrolling pixel garden, gather five pollen, break sniper sightlines with cover, and dash home to the hive.",
       "genre": "Arcade Stealth",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 6,
@@ -56,7 +58,8 @@
         "Escape"
       ],
       "manifestPath": "registry/games/NXA-000003.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@75919a8287201044193ce59095634a43044c0b92/games/bumble-beez/build/cover.png"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@75919a8287201044193ce59095634a43044c0b92/games/bumble-beez/build/cover.png",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000004",
@@ -64,7 +67,7 @@
       "title": "Chroma Break",
       "description": "Bank chroma payloads through a hostile neon grid, trigger cascading color breaches, and catch falling data before the firewall collapses.",
       "genre": "Arcade Puzzle",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": true,
       "sortOrder": 3,
@@ -75,7 +78,8 @@
         "Space fire",
         "Shift overdrive"
       ],
-      "manifestPath": "registry/games/NXA-000004.json"
+      "manifestPath": "registry/games/NXA-000004.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000005",
@@ -83,7 +87,7 @@
       "title": "Gothic Revolt",
       "description": "A five-minute gothic exploration roguelite set in one infinite, persistent world of roads, towns, enterable buildings, permanent shortcuts, and escalating armies.",
       "genre": "Action Roguelite",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 4,
@@ -95,7 +99,8 @@
         "Touch"
       ],
       "manifestPath": "registry/games/NXA-000005.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@75919a8287201044193ce59095634a43044c0b92/games/gothic-revolt/build/cover.webp"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@75919a8287201044193ce59095634a43044c0b92/games/gothic-revolt/build/cover.webp",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000006",
@@ -103,7 +108,7 @@
       "title": "Knockout Circuit",
       "description": "Piston-punch five named robot bosses, stack circuit upgrades, or play a predicted host-authoritative peer-to-peer match.",
       "genre": "Arcade Fighter",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "status": "prototype",
       "featured": true,
       "sortOrder": 1,
@@ -118,7 +123,8 @@
         "Ready/rematch",
         "Reconnect"
       ],
-      "manifestPath": "registry/games/NXA-000006.json"
+      "manifestPath": "registry/games/NXA-000006.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000007",
@@ -126,7 +132,7 @@
       "title": "Rift Runner",
       "description": "High-speed over-the-shoulder wave-runner arcade shooter.",
       "genre": "Arcade Shooter",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "status": "prototype",
       "featured": true,
       "sortOrder": 1,
@@ -137,7 +143,8 @@
         "Gamepad"
       ],
       "manifestPath": "registry/games/NXA-000007.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@75919a8287201044193ce59095634a43044c0b92/games/rift-runner/build/cover.webp"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@75919a8287201044193ce59095634a43044c0b92/games/rift-runner/build/cover.webp",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000008",
@@ -145,7 +152,7 @@
       "title": "The Long Haul",
       "description": "A deterministic browser truck-delivery game built with NexusEngine and Three.js.",
       "genre": "Arcade Driving",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 2,
@@ -153,7 +160,8 @@
         "WASD",
         "Keyboard"
       ],
-      "manifestPath": "registry/games/NXA-000008.json"
+      "manifestPath": "registry/games/NXA-000008.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000009",
@@ -161,7 +169,7 @@
       "title": "Stormbound: Shelter Run",
       "description": "Steer a small vessel through escalating lightning and rogue waves, manage flooding and an overheating bilge pump, and use lighthouse shelters to repair while chasing a higher score.",
       "genre": "Arcade Sailing Survival",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 9,
@@ -173,7 +181,8 @@
         "Escape — Pause",
         "Touch — Turn and pump"
       ],
-      "manifestPath": "registry/games/NXA-000009.json"
+      "manifestPath": "registry/games/NXA-000009.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000010",
@@ -181,7 +190,7 @@
       "title": "Wrong Floor",
       "description": "Thirty floors. Five minutes. Close the doors before something gets inside.",
       "genre": "Horror / Observation",
-      "version": "0.1.1",
+      "version": "0.2.1",
       "status": "prototype",
       "featured": true,
       "sortOrder": 1,
@@ -192,7 +201,8 @@
         "Escape / Start: pause"
       ],
       "manifestPath": "registry/games/NXA-000010.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@75919a8287201044193ce59095634a43044c0b92/games/wrong-floor/build/cover.webp"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@75919a8287201044193ce59095634a43044c0b92/games/wrong-floor/build/cover.webp",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000011",
@@ -200,7 +210,7 @@
       "title": "Moonline Express",
       "description": "Route glowing night trains through four live junctions, chain perfect deliveries, and keep the midnight station from locking up.",
       "genre": "Arcade Routing",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": true,
       "sortOrder": 2,
@@ -210,7 +220,8 @@
         "Space / Enter: switch",
         "Escape / P: pause"
       ],
-      "manifestPath": "registry/games/NXA-000011.json"
+      "manifestPath": "registry/games/NXA-000011.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000012",
@@ -243,7 +254,7 @@
       "title": "Salvage Workbench",
       "description": "Guide a tiny repair rover across a giant desk, retrieve a fan fuse with a magnetic grapple, restore the airflow, and glide to the battery.",
       "genre": "3D Platform Adventure",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 9999,
@@ -255,7 +266,8 @@
         "R: restart",
         "Drag: look around"
       ],
-      "manifestPath": "registry/games/NXA-000013.json"
+      "manifestPath": "registry/games/NXA-000013.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000014",
@@ -263,7 +275,7 @@
       "title": "Soundstage",
       "description": "Chain musical phrases to accelerate across five instrument-platforming stages. Unlock the campaign, collect bonus notes and improve your best scores.",
       "genre": "Musical Platformer",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 14,
@@ -273,7 +285,8 @@
         "Escape: pause",
         "Touch: directional and jump buttons"
       ],
-      "manifestPath": "registry/games/NXA-000014.json"
+      "manifestPath": "registry/games/NXA-000014.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000015",
@@ -281,7 +294,7 @@
       "title": "Last Call Café",
       "description": "Serve a five-minute café rush by preparing espresso, lattes, and food in order. Manage the queue, earn tips, and choose counter upgrades before the closing wave.",
       "genre": "Arcade Time Management",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 15,
@@ -292,7 +305,8 @@
         "1–3: choose a counter upgrade at a rush break",
         "Mouse / touch: use station and upgrade buttons"
       ],
-      "manifestPath": "registry/games/NXA-000015.json"
+      "manifestPath": "registry/games/NXA-000015.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000016",
@@ -300,7 +314,7 @@
       "title": "Rooftop Rescue",
       "description": "Pilot a rescue aircraft through a five-minute city evacuation. Glide between rooftops to save fuel, collect survivors, and land at the marked pad to unload, refuel, and repair.",
       "genre": "Arcade Flight Rescue",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 16,
@@ -312,7 +326,8 @@
         "Escape: pause",
         "Touch: hold the on-screen flight controls"
       ],
-      "manifestPath": "registry/games/NXA-000016.json"
+      "manifestPath": "registry/games/NXA-000016.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000017",
@@ -321,7 +336,7 @@
       "description": "Route trains through three switches and four stations. Time a turbo arrival at the Express station for a bonus across ten waves and an unlockable endless yard.",
       "genre": "Railway Dispatch",
       "status": "playable",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "featured": false,
       "sortOrder": 17,
       "controls": [
@@ -333,7 +348,8 @@
         "M: mute",
         "Pointer / touch: railway controls and on-screen buttons"
       ],
-      "manifestPath": "registry/games/NXA-000017.json"
+      "manifestPath": "registry/games/NXA-000017.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000018",
@@ -341,7 +357,7 @@
       "title": "Springjack Express",
       "description": "Time a spring-powered launch, bounce off clockwork critters, slam into combo chains and deliver an urgent parcel before the five-minute festival closes.",
       "genre": "Momentum Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 18,
@@ -353,7 +369,8 @@
         "Pointer / touch: on-screen controls"
       ],
       "manifestPath": "registry/games/NXA-000018.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/springjack-express/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/springjack-express/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000019",
@@ -361,7 +378,7 @@
       "title": "Cargo Crush",
       "description": "Break industrial supply containers, evade security strikes and bank as much cargo as possible in a five-minute salvage shift.",
       "genre": "Arcade Salvage / Resource Logistics",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 19,
@@ -374,7 +391,8 @@
         "Pointer / touch: menu and movement controls"
       ],
       "manifestPath": "registry/games/NXA-000019.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/cargo-crush/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/cargo-crush/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000020",
@@ -514,7 +532,7 @@
       "title": "After You",
       "description": "Record one bakery tray, then drive the other and hold the gate for your past self.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 27,
@@ -522,7 +540,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000027.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/after-you/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/after-you/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000028",
@@ -530,7 +549,7 @@
       "title": "Back It In",
       "description": "Guide an articulated cart and trailer into a tight loading bay.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 28,
@@ -538,7 +557,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000028.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/back-it-in/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/back-it-in/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000029",
@@ -546,7 +566,7 @@
       "title": "Bellows Child",
       "description": "Hold to breathe, then release just enough air to fit through each arch.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 29,
@@ -554,7 +574,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000029.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/bellows-child/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/bellows-child/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000030",
@@ -562,7 +583,7 @@
       "title": "Between the Posts",
       "description": "Look from two stones and roll a marble past both rows of obstacles.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 30,
@@ -570,7 +591,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000030.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/between-the-posts/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/between-the-posts/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000031",
@@ -578,7 +600,7 @@
       "title": "Blank Space Slides",
       "description": "Pull connected holes to shuffle three painted tiles into their slots.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 31,
@@ -586,7 +608,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000031.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/blank-space-slides/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/blank-space-slides/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000032",
@@ -594,7 +617,7 @@
       "title": "Border Colors",
       "description": "Match treaty borders and split feuding districts to solve two tabletop maps.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 32,
@@ -602,7 +625,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000032.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/border-colors/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/border-colors/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000033",
@@ -610,7 +634,7 @@
       "title": "Borrowed Friction Tray",
       "description": "Split one mat’s grip between two loads, then brake them into downhill bays.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 33,
@@ -618,7 +642,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000033.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/borrowed-friction-tray/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/borrowed-friction-tray/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000034",
@@ -626,7 +651,7 @@
       "title": "Brake Baton",
       "description": "Arrange scooter passes and use the only brake to get all three riders downhill.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 34,
@@ -634,7 +659,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000034.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/brake-baton/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/brake-baton/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000035",
@@ -642,7 +668,7 @@
       "title": "Brake Trail",
       "description": "Paint three brake patches ahead of a cart racing toward sharp turns.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 35,
@@ -650,7 +676,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000035.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/brake-trail/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/brake-trail/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000036",
@@ -658,7 +685,7 @@
       "title": "Bridge or Ferry",
       "description": "Read the tide and build a bridge or ferry both crates without spending timber.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 36,
@@ -666,7 +693,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000036.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/bridge-or-ferry/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/bridge-or-ferry/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000037",
@@ -674,7 +702,7 @@
       "title": "Canopy Catch",
       "description": "Catch snow in a cloth canopy and tip it into two baskets before thaw.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 37,
@@ -682,7 +710,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000037.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/canopy-catch/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/canopy-catch/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000038",
@@ -690,7 +719,7 @@
       "title": "Catch a Rung",
       "description": "Pump a pendulum swing and transfer to two rungs without dropping.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 38,
@@ -698,7 +727,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000038.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/catch-a-rung/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/catch-a-rung/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000039",
@@ -706,7 +736,7 @@
       "title": "Chosen Solid",
       "description": "Jump across a gantry by making the next beam solid before you land.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 39,
@@ -714,7 +744,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000039.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/chosen-solid/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/chosen-solid/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000040",
@@ -722,7 +753,7 @@
       "title": "Clutch Plate",
       "description": "Hold the outer ring while the inner plate turns, then seat both notches under the pin.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 40,
@@ -730,7 +761,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000040.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/clutch-plate/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/clutch-plate/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000041",
@@ -738,7 +770,7 @@
       "title": "Cold Corners",
       "description": "Move or wait to keep all three crates cold enough for pickup.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 41,
@@ -746,7 +778,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000041.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/cold-corners/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/cold-corners/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000042",
@@ -754,7 +787,7 @@
       "title": "Crosswind Hall",
       "description": "Trade speed for lift and fly a glider through three gates in shifting air.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 42,
@@ -762,7 +795,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000042.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/crosswind-hall/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/crosswind-hall/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000043",
@@ -770,7 +804,7 @@
       "title": "Debris Boom",
       "description": "Tilt a floating boom to separate timber and marker floats.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 43,
@@ -778,7 +812,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000043.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/debris-boom/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/debris-boom/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000044",
@@ -786,7 +821,7 @@
       "title": "Delicate Bell",
       "description": "Balance a goat’s bell to carry a sleeping kid over six mountain ledges.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 44,
@@ -794,7 +829,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000044.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/delicate-bell/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/delicate-bell/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000045",
@@ -802,7 +838,7 @@
       "title": "Draft Rider",
       "description": "Ride in the slipstream, dodge cobbles, and sprint past the leader.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 45,
@@ -810,7 +846,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000045.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/draft-rider/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/draft-rider/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000046",
@@ -818,7 +855,7 @@
       "title": "Excavation Shade",
       "description": "Turn a lamp and slide a shade to photograph three tool cuts on four frames.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 46,
@@ -826,7 +863,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000046.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/excavation-shade/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/excavation-shade/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000047",
@@ -834,7 +872,7 @@
       "title": "False Compass",
       "description": "Rotate one crew’s misoriented report so all three survey trails reach marked sites.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 47,
@@ -842,7 +880,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000047.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/false-compass/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/false-compass/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000048",
@@ -850,7 +889,7 @@
       "title": "Feed Ring",
       "description": "Lead three fish through a reef gap with a lure that can get too far ahead.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 48,
@@ -858,7 +897,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000048.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/feed-ring/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/feed-ring/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000049",
@@ -866,7 +906,7 @@
       "title": "Fossil Stride",
       "description": "Borrow different strides to cross gaps before your tread wears out.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 49,
@@ -874,7 +914,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000049.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/fossil-stride/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/fossil-stride/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000050",
@@ -882,7 +923,7 @@
       "title": "Frame Hold",
       "description": "Slide a brass time window to freeze one train and clear the crossing for the other.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 50,
@@ -890,7 +931,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000050.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/frame-hold/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/frame-hold/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000051",
@@ -898,7 +940,7 @@
       "title": "Hem Line",
       "description": "Steer moving cloth under the needle and slow down just for the sharp turns.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 51,
@@ -906,7 +948,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000051.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/hem-line/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/hem-line/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000052",
@@ -914,7 +957,7 @@
       "title": "Hinge Light",
       "description": "Turn three shutters until their shadows fit two different walls at once.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 52,
@@ -922,7 +965,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000052.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/hinge-light/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/hinge-light/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000053",
@@ -930,7 +974,7 @@
       "title": "Inside Line",
       "description": "Pump up a bowl wall, land your line, then bank the points at the stripe.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 53,
@@ -938,7 +982,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000053.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/inside-line/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/inside-line/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000054",
@@ -946,7 +991,7 @@
       "title": "Knock Twice",
       "description": "Compare high and low echoes to find the hollow panel.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 54,
@@ -954,7 +999,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000054.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/knock-twice/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/knock-twice/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000055",
@@ -962,7 +1008,7 @@
       "title": "Latch Step",
       "description": "Trade weight between two suction cups and climb the glass before a weak pad gives way.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 55,
@@ -970,7 +1016,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000055.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/latch-step/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/latch-step/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000056",
@@ -978,7 +1025,7 @@
       "title": "Lighthouse Footpath",
       "description": "Light shore beacons to change the bridges without cutting off your route.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 56,
@@ -986,7 +1033,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000056.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/lighthouse-footpath/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/lighthouse-footpath/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000057",
@@ -994,7 +1042,7 @@
       "title": "Lodestone Lull",
       "description": "Carry a swinging ceramic egg through iron ruins and settle it into the nest.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 57,
@@ -1002,7 +1050,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000057.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/lodestone-lull/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/lodestone-lull/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000058",
@@ -1010,7 +1059,7 @@
       "title": "Log Roll Courtesy",
       "description": "Outlast a rival on a rolling log using countersteps, crouches and hops.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 58,
@@ -1018,7 +1067,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000058.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/log-roll-courtesy/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/log-roll-courtesy/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000059",
@@ -1026,7 +1076,7 @@
       "title": "Long Pour",
       "description": "Release early so the last drops land both glasses on their marks.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 59,
@@ -1034,7 +1084,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000059.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/long-pour/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/long-pour/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000060",
@@ -1042,7 +1093,7 @@
       "title": "Long Way In",
       "description": "Turn a rigid bench through two tight doorframes and park it in the delivery bay.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 60,
@@ -1050,7 +1101,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000060.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/long-way-in/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/long-way-in/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000061",
@@ -1058,7 +1110,7 @@
       "title": "Loose Change",
       "description": "Race a puck across seeded junctions. Score for five minutes, then keep riding.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 61,
@@ -1066,7 +1118,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000061.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/loose-change/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/loose-change/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000062",
@@ -1074,7 +1127,7 @@
       "title": "Low Water",
       "description": "Share one pump across three districts. Anticipate demand without draining their tanks.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 62,
@@ -1082,7 +1135,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000062.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/low-water/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/low-water/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000063",
@@ -1090,7 +1144,7 @@
       "title": "Map on a Kite",
       "description": "Run and reel a kite through three survey rings before landing it on the striped cloth.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 63,
@@ -1098,7 +1152,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000063.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/map-on-a-kite/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/map-on-a-kite/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000064",
@@ -1106,7 +1161,7 @@
       "title": "Mirror Escort Coach",
       "description": "Angle two mirrors to guide a passenger coach around three courtyard corners.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 64,
@@ -1114,7 +1169,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000064.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/mirror-escort-coach/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/mirror-escort-coach/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000065",
@@ -1122,7 +1178,7 @@
       "title": "The Mole’s First Snowman",
       "description": "Pack a standing snowman from beneath the surface and decide when it is safe to peek.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 65,
@@ -1130,7 +1186,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000065.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/moles-first-snowman/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/moles-first-snowman/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000066",
@@ -1138,7 +1195,7 @@
       "title": "Moving Horizon",
       "description": "Fly a dragonfly through three reed gaps using near and far views that update at different speeds.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 66,
@@ -1146,7 +1203,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000066.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/moving-horizon/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/moving-horizon/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000067",
@@ -1154,7 +1212,7 @@
       "title": "Night Index: Switch 04",
       "description": "Route parcels from the Desk, then switch to the Aisle to clear jams.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 67,
@@ -1162,7 +1220,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000067.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/night-index/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/night-index/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000068",
@@ -1170,7 +1229,7 @@
       "title": "One Bounce",
       "description": "Scoop up the jacks and catch the ball after a single bounce.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 68,
@@ -1178,7 +1237,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000068.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/one-bounce/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/one-bounce/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000069",
@@ -1186,7 +1246,7 @@
       "title": "One Liar",
       "description": "Arrange five lost objects and decide which witness got it wrong.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 69,
@@ -1194,7 +1254,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000069.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/one-liar/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/one-liar/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000070",
@@ -1202,7 +1263,7 @@
       "title": "Out of Plumb",
       "description": "Raise twin hoists, tip the deck, and roll a crate onto a matching shelf.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 70,
@@ -1210,7 +1271,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000070.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/out-of-plumb/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/out-of-plumb/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000071",
@@ -1218,7 +1280,7 @@
       "title": "Package Breath",
       "description": "Vent a swelling parcel to fit through three sorting gauges before it bursts.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 71,
@@ -1226,7 +1288,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000071.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/package-breath/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/package-breath/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000072",
@@ -1234,7 +1297,7 @@
       "title": "Panning Shot",
       "description": "Match a cyclist’s speed to capture two sharp photos as they ride.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 72,
@@ -1242,7 +1305,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000072.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/panning-shot/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/panning-shot/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000073",
@@ -1250,7 +1314,7 @@
       "title": "Print Run",
       "description": "Align two ink stencils and dry the first layer before printing the overlap.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 73,
@@ -1258,7 +1322,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000073.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/print-run/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/print-run/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000074",
@@ -1266,7 +1331,7 @@
       "title": "Pulse Freight",
       "description": "Pulse a shared conveyor without overshooting three cargo chutes.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 74,
@@ -1274,7 +1339,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000074.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/pulse-freight/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/pulse-freight/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000075",
@@ -1282,7 +1348,7 @@
       "title": "Quietly Outnumbered",
       "description": "Sneak past two sweeping toy spotlights with one wind-up distraction.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 75,
@@ -1290,7 +1356,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000075.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/quietly-outnumbered/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/quietly-outnumbered/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000076",
@@ -1298,7 +1365,7 @@
       "title": "Ramp or Roof",
       "description": "Turn a hinged panel into a ramp or shelter to get two carts through the rain.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 76,
@@ -1306,7 +1373,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000076.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/ramp-or-roof/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/ramp-or-roof/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000077",
@@ -1314,7 +1382,7 @@
       "title": "Satin Maze",
       "description": "Brush the grain and guide a bead across patchwork seams without bunching the cloth.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 77,
@@ -1322,7 +1390,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000077.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/satin-maze/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/satin-maze/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000078",
@@ -1330,7 +1399,7 @@
       "title": "Scree Sieve",
       "description": "Tap and knock two stacked sieves to separate a rock, grit and fragile fines.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 78,
@@ -1338,7 +1407,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000078.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/scree-sieve/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/scree-sieve/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000079",
@@ -1346,7 +1416,7 @@
       "title": "Second Clock",
       "description": "Hold clockwork lifts in place with your weight and jump across a ravine.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 79,
@@ -1354,7 +1424,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000079.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/second-clock/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/second-clock/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000080",
@@ -1362,7 +1433,7 @@
       "title": "Second Spoon",
       "description": "Balance three orders with two weights and wait for the beam to settle.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 80,
@@ -1370,7 +1441,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000080.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/second-spoon/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/second-spoon/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000081",
@@ -1378,7 +1450,7 @@
       "title": "Sideband",
       "description": "Tune a wandering signal and narrow the filter to recover three symbols.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 81,
@@ -1386,7 +1458,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000081.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/sideband/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/sideband/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000082",
@@ -1394,7 +1467,7 @@
       "title": "Sigh Sail",
       "description": "Inflate different paper folds to steer a boat through reeds to the moon’s reflection.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 82,
@@ -1402,7 +1475,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000082.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/sigh-sail/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/sigh-sail/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000083",
@@ -1410,7 +1484,7 @@
       "title": "Slip Cast",
       "description": "Curl a stone past a guard, sweep for speed, and settle inside the house.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 83,
@@ -1418,7 +1492,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000083.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/slip-cast/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/slip-cast/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000084",
@@ -1426,14 +1501,15 @@
       "title": "Spill Kit",
       "description": "Tilt the tray to fill the matching drain without losing the plate.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 84,
       "controls": [
         "See in-game controls"
       ],
-      "manifestPath": "registry/games/NXA-000084.json"
+      "manifestPath": "registry/games/NXA-000084.json",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000085",
@@ -1441,7 +1517,7 @@
       "title": "Spin Dry",
       "description": "Move wet bundles around the drum so the washer can reach speed without shaking.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 85,
@@ -1449,7 +1525,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000085.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/spin-dry/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/spin-dry/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000086",
@@ -1457,7 +1534,7 @@
       "title": "Spool Cut",
       "description": "Steer a sewing shuttle, feed thread through tight turns, and cut a taut seam.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 86,
@@ -1465,7 +1542,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000086.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/spool-cut/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/spool-cut/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000087",
@@ -1473,7 +1551,7 @@
       "title": "Stand Up",
       "description": "Flip a bottle onto three shelves, changing reach and spin to land upright.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 87,
@@ -1481,7 +1559,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000087.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/stand-up/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/stand-up/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000088",
@@ -1489,7 +1568,7 @@
       "title": "Swap Weight",
       "description": "Trade the weight of touching parcels so each can reach its own dock.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 88,
@@ -1497,7 +1576,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000088.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/swap-weight/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/swap-weight/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000089",
@@ -1505,7 +1585,7 @@
       "title": "Third Bell",
       "description": "Pull and release foundry bell ropes on the beat while the bells swing back into place.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 89,
@@ -1513,7 +1593,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000089.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/third-bell/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/third-bell/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000090",
@@ -1521,7 +1602,7 @@
       "title": "Thumb Pass",
       "description": "Keep a spinning pen balanced through three finger transfers.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 90,
@@ -1529,7 +1610,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000090.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/thumb-pass/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/thumb-pass/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000091",
@@ -1537,7 +1619,7 @@
       "title": "Tolerance Stack",
       "description": "Flip crooked shims to assemble a stack that hits both gauge marks.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 91,
@@ -1545,7 +1627,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000091.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/tolerance-stack/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/tolerance-stack/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000092",
@@ -1553,7 +1636,7 @@
       "title": "Warm Start",
       "description": "Sequence jobs around the machine’s heat. A cut can open up the next job or leave it too hot.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 92,
@@ -1561,7 +1644,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000092.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/warm-start/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/warm-start/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000093",
@@ -1569,7 +1653,7 @@
       "title": "Wave Hello",
       "description": "Send a crest and trough down one channel to strike two bell brackets.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 93,
@@ -1577,7 +1661,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000093.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wave-hello/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wave-hello/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000094",
@@ -1585,7 +1670,7 @@
       "title": "Weatherbox Run",
       "description": "Cross the current and hoist three rooftop boxes before the flood catches your skiff.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 94,
@@ -1593,7 +1678,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000094.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/weatherbox-run/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/weatherbox-run/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000095",
@@ -1601,7 +1687,7 @@
       "title": "Wet Paint",
       "description": "Roll across clean tiles and stay off the wet ones to open the next bay.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 95,
@@ -1609,7 +1695,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000095.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wet-paint/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wet-paint/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000096",
@@ -1617,7 +1704,7 @@
       "title": "Wind-Up Relay",
       "description": "Power two belts from one flywheel and let both tins coast into their bays.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 96,
@@ -1625,7 +1712,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000096.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wind-up-relay/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wind-up-relay/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000097",
@@ -1633,7 +1721,7 @@
       "title": "Window Swing",
       "description": "Steer a hanging cradle, settle beside three windows, and seal them before the shift ends.",
       "genre": "Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 97,
@@ -1641,7 +1729,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000097.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/window-swing/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/window-swing/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000098",
@@ -1649,7 +1738,7 @@
       "title": "Wormhole Map",
       "description": "Slide and turn two torn leaves against a light table to recover a hidden crossing.",
       "genre": "Arcade",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "prototype",
       "featured": false,
       "sortOrder": 98,
@@ -1657,7 +1746,8 @@
         "See in-game controls"
       ],
       "manifestPath": "registry/games/NXA-000098.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wormhole-map/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/wormhole-map/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000099",
@@ -1665,7 +1755,7 @@
       "title": "Orbit Swap",
       "description": "Turn brass rings to align the gems. Trade with the core to repair a broken sequence without bringing the forbidden shape inside.",
       "genre": "Orbital Puzzle",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 99,
@@ -1677,7 +1767,8 @@
         "Gamepad"
       ],
       "manifestPath": "registry/games/NXA-000099.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/orbit-swap/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/orbit-swap/build/cover.jpg",
+      "entry": "game.nexus"
     },
     {
       "id": "NXA-000100",
@@ -1685,7 +1776,7 @@
       "title": "Cloud Pockets",
       "description": "Catch sparks on the wings of a rain cloud. Squeeze out showers to keep five treetops alive through a rising firestorm.",
       "genre": "Weather Arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "prototype",
       "featured": false,
       "sortOrder": 100,
@@ -1697,7 +1788,8 @@
         "Gamepad"
       ],
       "manifestPath": "registry/games/NXA-000100.json",
-      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/cloud-pockets/build/cover.jpg"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusArcade-Games@8597af1e32b8d3fd57c23c53fdac217e06200181/games/cloud-pockets/build/cover.jpg",
+      "entry": "game.nexus"
     }
   ]
 }

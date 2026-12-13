@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000095",
   "slug": "wet-paint",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/wet-paint/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "81a0b18e5d2137f07f43401b3629c6a7cbf0a68fd0d92741be0aa50618319be7"
-    },
     {
       "path": "engine.mjs",
       "bytes": 1804041,
@@ -28,13 +18,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 845,
-      "sha256": "f7052e59d702009f41f6679fd277cd605de0b524c18e3f1761be15a8fdbaa059"
+      "bytes": 894,
+      "sha256": "87677eb8a61109e8529e524c838e68468b3ad8d6dc0e3b3834ec8e1ceafd4c05"
     },
     {
-      "path": "index.html",
-      "bytes": 1062,
-      "sha256": "66595f86837566cfe322625531bb884daa4d22d6776f82af455834c82a905062"
+      "path": "main.scene.json",
+      "bytes": 1269,
+      "sha256": "139f1f22217f771a5e722cdfeb4db23b03989fc6321c5b7037b81ed866cb7cc6"
     },
     {
       "path": "NEXUSENGINE-LICENSE",

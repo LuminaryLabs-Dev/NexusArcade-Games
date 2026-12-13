@@ -2,19 +2,24 @@
   "schemaVersion": 1,
   "id": "NXA-000019",
   "slug": "cargo-crush",
-  "version": "0.3.1",
-  "entry": "index.html",
+  "version": "0.3.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/cargo-crush/build"
   },
   "files": [
     {
-      "path": "index.html",
-      "bytes": 59684,
-      "sha256": "bffd931364c8dc914c25d591fe8d4a323c1571f6613ecae5db80e571d9c2b0d3"
+      "path": "game.nexus",
+      "bytes": 623,
+      "sha256": "a4b3e1fe46e7d225910c7fda9b5076ff6a70cc9852cd42e06eff902eb3a94a9e"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 2313,
+      "sha256": "5e142819d83284ca6c8c55971605cc5be2de91cf3216abc7e58c5dbb00aaabfc"
     },
     {
       "path": "media/part-00.js",
@@ -60,6 +65,16 @@
       "path": "media/part-08.js",
       "bytes": 78768,
       "sha256": "9aa2c99d331c8b95fbb670d644519b613f40677ef7545213e3c4802d69ef2e58"
+    },
+    {
+      "path": "program-0.js",
+      "bytes": 32,
+      "sha256": "c209076a30b6dce08a8cf5386381057cc92e61ca1ecd511329eb52453d435b43"
+    },
+    {
+      "path": "program-10.mjs",
+      "bytes": 57600,
+      "sha256": "8bb8599f2288289d631a4f8d9c52a3b1c48e20f1501f36cf9889b9befe918b97"
     }
   ],
   "runtimeDependencies": []

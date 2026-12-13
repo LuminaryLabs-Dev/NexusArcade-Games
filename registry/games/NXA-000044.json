@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000044",
   "slug": "delicate-bell",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/delicate-bell/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "2e042958f146beabf5bec51a2e70fbc718d75b758b6b0f3de7c4fca2497b7a1f"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 455,
-      "sha256": "44633b3cabe195575325db629d5b853bb61dcaea79ce4691e236602bcfa3455a"
+      "bytes": 439,
+      "sha256": "51c36a438eec40e0188057d45327896d66998df3d46313413b597a4e495e216d"
     },
     {
-      "path": "index.html",
-      "bytes": 3418,
-      "sha256": "dc3ffa3f20075e0e6a338c78092aeec4315bddb9d10ae76835da674401bf5e71"
+      "path": "main.scene.json",
+      "bytes": 4083,
+      "sha256": "dbe9f07f8634228e70e04df20fd73f6558ece961481e7b21facee95c025fd24a"
     },
     {
       "path": "model.mjs",

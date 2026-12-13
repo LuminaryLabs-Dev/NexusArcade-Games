@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000065",
   "slug": "moles-first-snowman",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/moles-first-snowman/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "fd2fda67fc8e1aee012903d4248b172939b66a632b377878718b8b1912a933da"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 461,
-      "sha256": "776d46adf92113873d8caba98c5fdcc4fdf8145d1f3da4ddb5fd701bc4adf235"
+      "bytes": 445,
+      "sha256": "9b23dd0e476cd015e3c35fe598e28fb5e2327e3178f08f3af093fa11ac64f952"
     },
     {
-      "path": "index.html",
-      "bytes": 2979,
-      "sha256": "47e8b3fef32971fa6c43639a3a33f39f12b4444ec9c5e92802f92ba3108ca26f"
+      "path": "main.scene.json",
+      "bytes": 3527,
+      "sha256": "687a79374f272223baa4766918a18e4bcbac35193d0a1bb1c294b2c9c0b48608"
     },
     {
       "path": "model.mjs",

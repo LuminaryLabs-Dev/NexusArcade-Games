@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000074",
   "slug": "pulse-freight",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/pulse-freight/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "ff0f1bae6f52b48ea9b45b6b0a999277411638483614bb1b1fb61b4a1353c125"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 455,
-      "sha256": "edd8ee698b196b0c72831943a7b676baeab4d9298726173500734a9403197a17"
+      "bytes": 439,
+      "sha256": "20108490e94850d2cf549817702eedb3e5760ee6bdc0736edce551a4d8e9eb7a"
     },
     {
-      "path": "index.html",
-      "bytes": 2356,
-      "sha256": "97cd568eec24acf679111b8c0cc676c0b462d0552f0e67fa79c68603cf8d6b7f"
+      "path": "main.scene.json",
+      "bytes": 2793,
+      "sha256": "fbc32cecc889118f4b21335ad84da20c17abdaa7b18198a1fb3ef7e72470a27b"
     },
     {
       "path": "model.mjs",

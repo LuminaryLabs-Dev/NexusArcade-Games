@@ -69,10 +69,15 @@ async function build() {
       // Reviewed sessions use a complete inventory digest in buildGameManifest.
       if (gameEntry(metadata) === "game.nexus" && metadata.offlineSessionDigest === undefined) {
         const covered = new Set(files.map(file => file.path));
-        await validateNativePayload(metadata, async relative => {
+        const validated = await validateNativePayload(metadata, async relative => {
           if (!covered.has(relative)) throw new Error(`${metadata.id}: pinned native file is not in the installer manifest: ${relative}`);
           return gitBytes(sourceRef, `${buildPath}/${relative}`);
         });
+        if(validated.files){
+          const declared=new Set(validated.files);
+          for(const p of declared)if(!covered.has(p))throw Error('Missing declared asset '+p);
+          files=files.filter(f=>declared.has(f.path));
+        }
       }
     }
     const manifest = buildGameManifest({ metadata, source, files });

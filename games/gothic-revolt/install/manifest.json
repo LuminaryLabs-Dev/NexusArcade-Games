@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "NXA-000005",
   "slug": "gothic-revolt",
-  "version": "0.3.1",
-  "entry": "index.html",
+  "version": "0.3.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "55773fd54b3c2c2a8d6a05d9f523c73660ce060e",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/gothic-revolt/build"
   },
   "files": [
@@ -82,9 +82,14 @@
       "sha256": "6fbb37b68143b4d59c594e15d99e08400ef08978d4e50b6d5caedf21fc095f1f"
     },
     {
-      "path": "index.html",
-      "bytes": 17340,
-      "sha256": "d5a95b7943b7938ce9e1deb58675967135ea578b9cae4a02aba7118075f1c713"
+      "path": "game.nexus",
+      "bytes": 2127,
+      "sha256": "e27e12171d5629800196d5718f3d42ceec20073ff2a6106f296895035d125b55"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 18352,
+      "sha256": "4ccba087e5a96154c1bbb994ff53addc4476f4129c5d31990737f1d3e009b8b8"
     },
     {
       "path": "src/art/rotwood-kit.js",

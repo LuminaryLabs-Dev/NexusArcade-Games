@@ -2,19 +2,24 @@
   "schemaVersion": 1,
   "id": "NXA-000014",
   "slug": "soundstage",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/soundstage/build"
   },
   "files": [
     {
-      "path": "index.html",
-      "bytes": 1841,
-      "sha256": "86533637f79afb686680bd77ee8db0fd41287928a0ab01c9750c73cecaa98f7a"
+      "path": "game.nexus",
+      "bytes": 593,
+      "sha256": "cff37a3d7a01f29cb73b0c8be664f790a17a6af666042d0f3456635ca31a32ef"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 2264,
+      "sha256": "7d7ae8d691bff38310d83df26ccf917881009ef3bbb914cd348bd95a6d54b82b"
     },
     {
       "path": "src/app.mjs",

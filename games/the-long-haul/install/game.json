@@ -5,7 +5,7 @@
   "description": "A deterministic browser truck-delivery game built with NexusEngine and Three.js.",
   "genre": "Arcade Driving",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "offlineReady": false,
   "runtimeDependencies": [
     "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusEngine@b941c9b2995e3449c6987908657753e2cf2df242/src/index.js",
@@ -14,11 +14,9 @@
   "featured": false,
   "accent": "orange",
   "sortOrder": 2,
-  "controls": ["WASD", "Keyboard"],
-  "source": {
-    "repository": "LuminaryLabs-Publish/TheLongHaul",
-    "ref": "5473ba546175b8b3671fe4a66265d63d4b1dc4a2",
-    "deployPath": ".",
-    "publishPaths": ["index.html", "styles.css", "src"]
-  }
+  "controls": [
+    "WASD",
+    "Keyboard"
+  ],
+  "entry": "game.nexus"
 }

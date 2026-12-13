@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000082",
   "slug": "sigh-sail",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/sigh-sail/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "a7d001836d8d9220f3dc94273613d11c66fe33f406a099ef675e7a9515f71f7c"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 451,
-      "sha256": "4980b72f78d55c7653768efa9ab868ca06af693e874ba5506f1fd32d1849bc4b"
+      "bytes": 435,
+      "sha256": "a72eec9ccfe5bc80f766af105d3ffeb3bf2f29bf5971deb72c1eb0b1bb74645a"
     },
     {
-      "path": "index.html",
-      "bytes": 3263,
-      "sha256": "7189278377d13e2ddb0d13571a777f41958d0e9f66a99bc5ecbc7f32b9f41e19"
+      "path": "main.scene.json",
+      "bytes": 3858,
+      "sha256": "c753a761afab09461e34f1ec9d4d5e8bc184423bdcd776a7d9babbe777ab09c2"
     },
     {
       "path": "model.mjs",

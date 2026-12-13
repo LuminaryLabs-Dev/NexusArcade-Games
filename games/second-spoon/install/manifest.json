@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000080",
   "slug": "second-spoon",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/second-spoon/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "29b5efd886e5089629c3e845e7ae0287fba8dba54fa5dad53cb37a3891c1cfd4"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 454,
-      "sha256": "d33c37eb6ee053e665c9496fbce3d434def6b79cae069deb5fc66e71dd2a4ba9"
+      "bytes": 438,
+      "sha256": "a4355bafc7084bd9d424f59704d7b1d08529f026a532152d593b03e0be7b2523"
     },
     {
-      "path": "index.html",
-      "bytes": 5088,
-      "sha256": "5c40d76e175e41a4fdd413b142632e20db029872f3ddd98ba9dce0260d5222ca"
+      "path": "main.scene.json",
+      "bytes": 5997,
+      "sha256": "e8a8ae80672b602edcc589538a65f270b128ae545412ce455a36dd03f255799b"
     },
     {
       "path": "model.mjs",

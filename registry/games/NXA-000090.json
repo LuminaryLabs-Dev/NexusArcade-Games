@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000090",
   "slug": "thumb-pass",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/thumb-pass/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "201ab7b01a425cb21631ec6e412c20e39ada3046053e38473ae89d2b0a26c8b2"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 452,
-      "sha256": "d32d3a0357325e333c580d07bc0e66f4f1f17fdc04049ce7621f965e1a829e6e"
+      "bytes": 436,
+      "sha256": "856f26d6c7d0ab39c94e38ff773d6fd3897d2b4add084417428b4f0a07d95a6c"
     },
     {
-      "path": "index.html",
-      "bytes": 2890,
-      "sha256": "73c09b2defb3b6a9bfe5b65871d3f36a5a977702265a5a76904176faa5e62acd"
+      "path": "main.scene.json",
+      "bytes": 3423,
+      "sha256": "82915dd9caf46ed8e8eed58ed8ac3fa58d12d484da3701e055e8f250a7d29cef"
     },
     {
       "path": "model.mjs",

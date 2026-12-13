@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000094",
   "slug": "weatherbox-run",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/weatherbox-run/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "a283388182d3a90eaad4d2b6e029d74ff2169f67ba86024c323d6a06258ae1ec"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 456,
-      "sha256": "00b0c9e9ad626a723bc426aac720104b5fda045a15f4b5b587337b5176768295"
+      "bytes": 440,
+      "sha256": "b2f4db58280d0495a1506d293883a5d6c9047f9a7d059fb05257fa0eb15b3ea4"
     },
     {
-      "path": "index.html",
-      "bytes": 2786,
-      "sha256": "e2ef1cd884dcb1619ad9707e02e23c2e9b855c1ee570746a62dc9317a65277b1"
+      "path": "main.scene.json",
+      "bytes": 3287,
+      "sha256": "df0fe9c7522d5a5dd8e1a59e9dddb9c239077ca46f9466c1c0a7a242a2dddba5"
     },
     {
       "path": "model.mjs",

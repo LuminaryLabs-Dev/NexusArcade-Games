@@ -5,7 +5,7 @@
   "description": "Guide a tiny repair rover across a giant desk, retrieve a fan fuse with a magnetic grapple, restore the airflow, and glide to the battery.",
   "genre": "3D Platform Adventure",
   "status": "prototype",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "offlineReady": true,
   "runtimeDependencies": [],
   "controls": [
@@ -15,5 +15,6 @@
     "Hold right mouse + Q: retrieve fuse",
     "R: restart",
     "Drag: look around"
-  ]
+  ],
+  "entry": "game.nexus"
 }

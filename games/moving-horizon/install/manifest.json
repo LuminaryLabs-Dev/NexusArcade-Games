@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000066",
   "slug": "moving-horizon",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/moving-horizon/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "3a015c3aabb4154f52be2d44c69de9f1c38910ae3411566246c9656d2c67461e"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 456,
-      "sha256": "d0243f72cd932c8ecf9dbd6d7cfc27d32f9705d16ab830888785bc5f6b9cc477"
+      "bytes": 440,
+      "sha256": "e844bcee28fbcbf449e7e4dc3e0395116f1dccfc16a1863448272125b083a176"
     },
     {
-      "path": "index.html",
-      "bytes": 3182,
-      "sha256": "55fd2d4f37f9ba83accbcd3627bf32807d45a39d0a3bbbf6f5c1388a1acc57b6"
+      "path": "main.scene.json",
+      "bytes": 3806,
+      "sha256": "1a11f32a19fa03cacd93dc0712c2d82d3ed87d6497e57a6b189ccf24003b13cf"
     },
     {
       "path": "model.mjs",

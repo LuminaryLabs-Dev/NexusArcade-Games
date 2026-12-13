@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000063",
   "slug": "map-on-a-kite",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/map-on-a-kite/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "06fb05074a67db1bf3f020fc3964e2427a8357e446a0d11e0727ca73fe984f43"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 455,
-      "sha256": "aa476871f0e35a9ffa348b864ce5ab26d428911f421fc1882488ff7a72098027"
+      "bytes": 439,
+      "sha256": "7df7981936d9464bb634b24a7f490145eb8c462046a09236b46804cfe6168abe"
     },
     {
-      "path": "index.html",
-      "bytes": 3987,
-      "sha256": "8e8c1eda275d532436386f73623f84f7b738a95354a0240a236ce13383f0fa78"
+      "path": "main.scene.json",
+      "bytes": 4735,
+      "sha256": "142b95e20bd4f815d79827c25a664108c8601a4b09dd64d37e8de112e2703fed"
     },
     {
       "path": "model.mjs",

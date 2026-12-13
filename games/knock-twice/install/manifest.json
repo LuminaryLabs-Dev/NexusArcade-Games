@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000054",
   "slug": "knock-twice",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/knock-twice/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "01630568c8fb3694ea84d0dd62e1d42bd26f475f0f201e3fb0e42e659aaf0bec"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 453,
-      "sha256": "3bffd8c9bddf03188d3b3135c6aeb56125a28e8f3ee2e805623a655ff7d280a9"
+      "bytes": 437,
+      "sha256": "fc2f0f0b1d26821a3a54144bc5845ee877a2d9b810843016b84923c5e5c56733"
     },
     {
-      "path": "index.html",
-      "bytes": 2452,
-      "sha256": "5a27a44c9cacb05c8cb44c700fb9f9468c119cebe71287fc9b7d0991d5979a19"
+      "path": "main.scene.json",
+      "bytes": 2881,
+      "sha256": "3b4510e61085d02f2732b6100219b2c7a55683e6803ee79a99345694ecd7e937"
     },
     {
       "path": "model.mjs",

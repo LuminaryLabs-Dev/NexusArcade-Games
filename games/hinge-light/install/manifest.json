@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000052",
   "slug": "hinge-light",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/hinge-light/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "a7712a3df4330807b8b896a593b1e509c193a92b68f4bd9a6b1287c45a2eb0c3"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 453,
-      "sha256": "7264905b32b66b5dd67f18061f0f9ad79c23474a2fba84a5b2af54fd3965b491"
+      "bytes": 437,
+      "sha256": "0cbd67c0a04d5fffcae4394105a3ea32450dbdf4c921bce4fb8b66f027384c24"
     },
     {
-      "path": "index.html",
-      "bytes": 2664,
-      "sha256": "4281f48c3042f90eb3053e113fe5c85e72321325f0368651bc6499045e2c995d"
+      "path": "main.scene.json",
+      "bytes": 3170,
+      "sha256": "e6443be6f0a03f29e15f83e07ba8e4c2692c3d770a66048ebacde73406d0432e"
     },
     {
       "path": "model.mjs",

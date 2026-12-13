@@ -81,7 +81,10 @@ assert.match(await read("games/rift-runner/build/vendor/three/three.module.js"),
 const catalog = await read("catalog/index.html");
 assert.match(catalog, /renderFeatured\(games\.filter\(game=>game\.featured\)\)/);
 const longHaul = JSON.parse(await read("games/the-long-haul/install/game.json"));
-assert.match(longHaul.source.ref, /^[a-f0-9]{40}$/i);
-assert.deepEqual(longHaul.source.publishPaths, ["index.html", "styles.css", "src"]);
+assert.equal(longHaul.entry,"game.nexus");
+const haulOrigin=JSON.parse(await read("games/the-long-haul/provenance.json"));
+assert.equal(haulOrigin.repository,"LuminaryLabs-Publish/TheLongHaul");
+assert.match(haulOrigin.ref, /^[a-f0-9]{40}$/i);
+assert.deepEqual(haulOrigin.publishPaths, ["index.html", "styles.css", "src"]);
 
 console.log(`repository validation ok: ${gameDirs.length} games, ${javascriptFiles.length} JavaScript modules`);

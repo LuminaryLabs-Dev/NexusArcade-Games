@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000084",
   "slug": "spill-kit",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/spill-kit/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "982ff3990a3ea55e6b92cc6e246b16b04b742af01cf4938d6a141b948d8da5bd"
-    },
     {
       "path": "engine.mjs",
       "bytes": 1804041,
@@ -28,13 +18,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 845,
-      "sha256": "2f04b3ebe326c0a00ad1cd5c9d5385a67f396261d69ad695dfd515935fe8ce51"
+      "bytes": 894,
+      "sha256": "36c66263155b1e7885335326739e45fdd2485e95f216fcd2106ac861226929e6"
     },
     {
-      "path": "index.html",
-      "bytes": 1049,
-      "sha256": "c418476480f4f60e6b241cb69ef46dda5ef774dc1b8db6de855bb5863c0679ae"
+      "path": "main.scene.json",
+      "bytes": 1256,
+      "sha256": "dbea5c2ce91db3139bcb4a19fd2a20c753de7142f06baa467024ad28e7874f54"
     },
     {
       "path": "NEXUSENGINE-LICENSE",

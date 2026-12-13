@@ -2,19 +2,29 @@
   "schemaVersion": 1,
   "id": "NXA-000002",
   "slug": "bubble-raft-assault",
-  "version": "0.3.0",
-  "entry": "index.html",
+  "version": "0.3.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/bubble-raft-assault/build"
   },
   "files": [
     {
-      "path": "index.html",
-      "bytes": 73434,
-      "sha256": "2a6295a34bc8eed2cb18cb09e340200507f3020440a92b5c24c465ade3dba78f"
+      "path": "game.nexus",
+      "bytes": 393,
+      "sha256": "f60389df7715c3a3d909227e566392492cf9dfd63614242a50c0b4cb5ecd1791"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 22358,
+      "sha256": "98b61354aed536c8956779ec0ca68eea27bddea8c28e939c8b47222edb9b927b"
+    },
+    {
+      "path": "program-0.js",
+      "bytes": 52719,
+      "sha256": "66d6f53e5d77b60f90c5874f68886b1f74a9f5ebd8c1165a57fb8ae07aaacd11"
     }
   ]
 }

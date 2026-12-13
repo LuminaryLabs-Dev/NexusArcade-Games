@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000091",
   "slug": "tolerance-stack",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/tolerance-stack/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "a24a155a74595a942d19698a9fb3b59f9efd8539048944ca14f1631d4e226749"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 457,
-      "sha256": "070237c3b82bf0c325464916347261697fc3cb7cc53091ef8df8307e0aadb38c"
+      "bytes": 441,
+      "sha256": "0f370a1b98f485b6785576e7ef89cac87ecfca5ec704849630143ddc76fe849d"
     },
     {
-      "path": "index.html",
-      "bytes": 3762,
-      "sha256": "e15fdfc6e25be69ef932ceea8d6de0f0c543c5091f465db7a3b43b5c8a3c100c"
+      "path": "main.scene.json",
+      "bytes": 4201,
+      "sha256": "c07c95ca3503edabe511ee73d0e6903fe6f23c8d98dca4239158267a8253852f"
     },
     {
       "path": "model.mjs",

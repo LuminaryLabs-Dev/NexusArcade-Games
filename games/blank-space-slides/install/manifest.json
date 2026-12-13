@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000031",
   "slug": "blank-space-slides",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "55773fd54b3c2c2a8d6a05d9f523c73660ce060e",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/blank-space-slides/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "0f2a1293a184a12dd86852e8653b474b6b1f79eece6ea0084803e01bc070b36d"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5111,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 460,
-      "sha256": "3c44b3933e5eeb1ba979b125d0ab615d3ba366bb287ccc9e6e33e4bd293f78b6"
+      "bytes": 444,
+      "sha256": "1cdec4633e1d471471f922d8920a0b0ba9c6055d11c897b7f0c72be1165c0c61"
     },
     {
-      "path": "index.html",
-      "bytes": 2431,
-      "sha256": "c788d89a6ac29540e10206a1f14a34c4edaa9224a86ed8a238b2f8178c22a982"
+      "path": "main.scene.json",
+      "bytes": 2733,
+      "sha256": "a7bf4d9412ea3d6f06c6e0566e6bd7eb8ddc25eec513be5e3de27b02978a108a"
     },
     {
       "path": "model.mjs",

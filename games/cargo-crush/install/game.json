@@ -5,7 +5,7 @@
   "description": "Break industrial supply containers, evade security strikes and bank as much cargo as possible in a five-minute salvage shift.",
   "genre": "Arcade Salvage / Resource Logistics",
   "status": "prototype",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "featured": false,
   "sortOrder": 19,
   "offlineReady": true,
@@ -17,5 +17,6 @@
     "1–3: upgrade",
     "Escape: pause",
     "Pointer / touch: menu and movement controls"
-  ]
+  ],
+  "entry": "game.nexus"
 }

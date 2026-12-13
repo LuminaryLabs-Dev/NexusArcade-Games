@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "NXA-000010",
   "slug": "wrong-floor",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.2.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/wrong-floor/build"
   },
   "files": [
@@ -27,9 +27,14 @@
       "sha256": "6f5daa45dd2120d90d23058a0cf3a14ab40ac514cc2b88c2c92352d43a67be80"
     },
     {
-      "path": "index.html",
-      "bytes": 6026,
-      "sha256": "0b6861aa049ba86e129e2fa3d9dfcee18f044f48defd1f21e6c5c4cd98b758a6"
+      "path": "game.nexus",
+      "bytes": 1647,
+      "sha256": "00249ccc5917e7c48dc64f2a50091c0339932d751ab7841e80da9ad257447a66"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 7297,
+      "sha256": "9c68d136ec1e3e33108ca17b53706a1c25cc86b272ed9955f60389a2b13afd7e"
     },
     {
       "path": "opening.css",

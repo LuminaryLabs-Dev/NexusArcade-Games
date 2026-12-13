@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000071",
   "slug": "package-breath",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/package-breath/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "e76cc2057d5640d30b6e99a765f732f1a0192ef74b1904c05bb89886ee98c26e"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 456,
-      "sha256": "724518c451660c44f6eb7469fc353cf41eb7af929bd1495dc4513ebf7d3e369c"
+      "bytes": 440,
+      "sha256": "e06bc914865bfaeffe493d76c56d0ad0cd9f5ecda4f0283e63e455785da7130b"
     },
     {
-      "path": "index.html",
-      "bytes": 2521,
-      "sha256": "657e01883d90fa9e86ae76dddc2330b874512e2f7e9fa4e317cd88ae9d578a57"
+      "path": "main.scene.json",
+      "bytes": 3018,
+      "sha256": "c701ff1acbda63a403a6cce5ff2ac7fd3c29cb471fdee30f2d1e95afffa284e9"
     },
     {
       "path": "model.mjs",

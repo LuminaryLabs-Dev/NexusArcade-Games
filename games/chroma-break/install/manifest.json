@@ -2,19 +2,29 @@
   "schemaVersion": 1,
   "id": "NXA-000004",
   "slug": "chroma-break",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/chroma-break/build"
   },
   "files": [
     {
-      "path": "index.html",
-      "bytes": 44339,
-      "sha256": "70fa5fb10a9219caf2347cb6af4494c03d42eb8d651e48fe75340e266d1cc4a8"
+      "path": "game.nexus",
+      "bytes": 386,
+      "sha256": "1099ba96e24d55b5f00b07c594fe013b827283da9d3dfeaa4e82d670a415a794"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 14042,
+      "sha256": "cbed588440c329771d2918ad17961b20894629113996906c84ca07d5a1619459"
+    },
+    {
+      "path": "program-0.js",
+      "bytes": 31409,
+      "sha256": "01809e317de0da589c4660282af505d6dde4cc44f2c31e725758387907d7b173"
     }
   ]
 }

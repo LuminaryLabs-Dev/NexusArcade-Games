@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000041",
   "slug": "cold-corners",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "55773fd54b3c2c2a8d6a05d9f523c73660ce060e",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/cold-corners/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "438760d5ec774e2d3751d87f2bbc14641e9c7f7ce1997ea6ee7c0f8ec7deabb8"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5111,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 454,
-      "sha256": "7a307667b032cc581e626c15c9201983f6047d2345e5823f84d084f7f4fc785a"
+      "bytes": 438,
+      "sha256": "19c43008761060a6b6ebb39162f49ba3c329540ecf9c778d1f3e9125413d23e1"
     },
     {
-      "path": "index.html",
-      "bytes": 3353,
-      "sha256": "487f15535405eac86d2c887793a4c06ab9e083cc7c6e7c9da4bc5e443036f22c"
+      "path": "main.scene.json",
+      "bytes": 3650,
+      "sha256": "9df105410ee4e4e65e13d3b2497ce3733fd31b770f5af9ff0ffcb500d165a7f7"
     },
     {
       "path": "model.mjs",

@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000079",
   "slug": "second-clock",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/second-clock/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "47b356726d410f73b96e6480db3f2609d12ac1282cc46655ad21775a6a9f5e69"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 454,
-      "sha256": "7e0a716bd273d5b3e0c42d4717937e67a00db33c38ee4c692d23f94ecc3796d5"
+      "bytes": 438,
+      "sha256": "f61baf288bed32f35b49ae0460362d500d4f658515ba4abf5ede8acd69fdaa35"
     },
     {
-      "path": "index.html",
-      "bytes": 2850,
-      "sha256": "9337147a80b2a26abc51e129a95abab6a8535b06c48f87a7e5e8b76beaccd1ea"
+      "path": "main.scene.json",
+      "bytes": 3410,
+      "sha256": "13d40428dab61bcb1627ff249a59a8dae1d1b945f5772155ac7a5613c54c4d7d"
     },
     {
       "path": "model.mjs",

@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000098",
   "slug": "wormhole-map",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/wormhole-map/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "25bdf444e302ff95327bf9b99e5eb5c1c420b0e0cb63f86793c2bfcb904fc518"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 454,
-      "sha256": "1d6ad7c62a1658c443ab24df76f02c0409782ebe2d8cdbbad7d4cb8e734dc09f"
+      "bytes": 438,
+      "sha256": "01ae31cb630cf608e937a86cb8b758c14c1959f9369780d3745aae7fb6100248"
     },
     {
-      "path": "index.html",
-      "bytes": 5981,
-      "sha256": "7c94e0f05866d7aaaa4c60b6ed04dc9d178a744df29a3de099151dcc4c37c63e"
+      "path": "main.scene.json",
+      "bytes": 7106,
+      "sha256": "1e096f4103787f553156c4ae0be232b2ee46918e1ffe3810b593893b75d13525"
     },
     {
       "path": "model.mjs",

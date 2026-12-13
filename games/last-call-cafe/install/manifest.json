@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "NXA-000015",
   "slug": "last-call-cafe",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/last-call-cafe/build"
   },
   "files": [
@@ -17,9 +17,14 @@
       "sha256": "749a58b4538e727935efc91812bc9446c6f28ca31643556a60bd3d5f75c5832f"
     },
     {
-      "path": "index.html",
-      "bytes": 4837,
-      "sha256": "38ba18bc74ce9a593e5581e8d833ffe4ec893cfe57c097d4f2879abde7d1ec36"
+      "path": "game.nexus",
+      "bytes": 537,
+      "sha256": "ee1fc0676dec2b8fcec3ef35730f7d35f421212b8e40f18b178aa391aba78e4f"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 5888,
+      "sha256": "4c6fd8abaef19881e5b974298ef8300602799287993129d50b92e65402fc3cd9"
     },
     {
       "path": "src/app.mjs",

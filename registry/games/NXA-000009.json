@@ -2,19 +2,29 @@
   "schemaVersion": 1,
   "id": "NXA-000009",
   "slug": "stormbound-shelter-run",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": false,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/stormbound-shelter-run/build"
   },
   "files": [
     {
-      "path": "index.html",
-      "bytes": 58677,
-      "sha256": "c6adefb0a4f9c91b14fac739fe68c79c90d496eeb605a9d78259171b9ca9f458"
+      "path": "game.nexus",
+      "bytes": 396,
+      "sha256": "f39f79609ea3f98f1969371a1b8d61e096f70727cc63249b92582e1d299170bd"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 12300,
+      "sha256": "dc338f804e52b3396c6087ca8944308aae5e317def6cde1ae139c463aac2d808"
+    },
+    {
+      "path": "program-2.js",
+      "bytes": 45917,
+      "sha256": "624dc86de071c1c470db42b8efd0687ab650665ef1118394d15da13134af6297"
     }
   ],
   "runtimeDependencies": [

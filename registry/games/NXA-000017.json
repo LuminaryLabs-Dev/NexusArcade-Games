@@ -2,19 +2,24 @@
   "schemaVersion": 1,
   "id": "NXA-000017",
   "slug": "switchyard",
-  "version": "0.2.0",
-  "entry": "index.html",
+  "version": "0.2.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c0d89e6d04b2c7b55ec2e715d40f31f376457685",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/switchyard/build"
   },
   "files": [
     {
-      "path": "index.html",
-      "bytes": 12028,
-      "sha256": "3aaf134ab29f61fcba7fba7e3e440c316e76b5f528ed2f7de535fe2c093d9843"
+      "path": "game.nexus",
+      "bytes": 680,
+      "sha256": "bc087a460ef66221a091e1156b7e28d5fddc11a60173465c24b8efe4fb0b4a36"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 14031,
+      "sha256": "ee6e5b2f766587758ed2896434f5d53d97b4e9b952d22ed8356fef4d22af1cea"
     },
     {
       "path": "src/app.mjs",

@@ -1,3 +1,4 @@
+import {validateInterface} from './interface.mjs';
 import { checkSessionMetadata, validateOfflineSession } from "./offline-session.mjs";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
@@ -18,6 +19,11 @@ export async function validateNativeBuild(metadata, directory) {
 export async function validateNativePayload(metadata, readBytes) {
   const read = async relative => JSON.parse(await readBytes(relative));
   const d = await read("game.nexus");
+  if(d.requiredCapabilities?.[0]==='arcade-interface-v1'){
+    const scene=await read('main.scene.json');
+    const files=validateInterface(metadata,d,scene);
+    return {descriptor:d,scene,files};
+  }
   if (d.schemaVersion !== 1 || d.id !== metadata.id || d.version !== metadata.version ||
       !Array.isArray(d.requiredCapabilities) || d.requiredCapabilities.length !== 1 ||
       d.requiredCapabilities[0] !== "configured-scene" || !Array.isArray(d.scenes)) throw new Error(`${metadata.id}: invalid native game descriptor`);

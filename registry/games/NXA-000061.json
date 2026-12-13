@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "NXA-000061",
   "slug": "loose-change",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/loose-change/build"
   },
   "files": [
@@ -15,16 +15,6 @@
       "path": "baseline-world.mjs",
       "bytes": 3894,
       "sha256": "1984ec32dc9ea24a2645d5ef75d31d7e1f7bd53b746834813487bb5d105613d2"
-    },
-    {
-      "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "fe8978c6306f0a2d29e6794de9840b79a8fbd92ad2f6e9d6a6473b5b27bd9c39"
     },
     {
       "path": "course-view.mjs",
@@ -53,13 +43,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 706,
-      "sha256": "401940b8095c75587bbe9593fc05ddd7b3b4b304b738f88b168ca62308d94dac"
+      "bytes": 755,
+      "sha256": "09ac87650b5e465df8124b4ca2a5de431898add33aa1349e42fdcd4cdb081ad0"
     },
     {
-      "path": "index.html",
-      "bytes": 2236,
-      "sha256": "72ac69daf6eef10f746cc4da628c50d8487732ab86e39e7ac34cc85ba1a3143e"
+      "path": "main.scene.json",
+      "bytes": 2563,
+      "sha256": "c8985e5ff4d2c01ebf07796a74092f2ab9db70f6d4a7e563616dea0a45865cac"
     },
     {
       "path": "NEXUSENGINE-LICENSE",

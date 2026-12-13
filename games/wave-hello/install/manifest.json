@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000093",
   "slug": "wave-hello",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/wave-hello/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "2b79b3a1b25b348845349767827cb899c51f0b6866c0dc7d23144d92f8180756"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 452,
-      "sha256": "5b507121c6a4c4696dd80dbfb9ae6dee7e83c21f01e99cce16944194999f5010"
+      "bytes": 436,
+      "sha256": "ca5bba4137c2afa83b5820fbaa7a03ba25706744b7b992050d5119cd518edcd1"
     },
     {
-      "path": "index.html",
-      "bytes": 2007,
-      "sha256": "b32fdfad36b950e8f09fe2d6eee0beb3bcdf8c3d65c6f3e1c7dea55e3acc2623"
+      "path": "main.scene.json",
+      "bytes": 2443,
+      "sha256": "565eeacacdb7acba5c4ee1802aaa16b48835c2c5fa68b99e82c7631509975ba3"
     },
     {
       "path": "model.mjs",

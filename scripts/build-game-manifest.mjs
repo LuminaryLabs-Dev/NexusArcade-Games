@@ -34,7 +34,7 @@ export function buildGameManifest({ metadata, source, files }) {
     slug: metadata.slug,
     version: metadata.version,
     entry,
-    offlineReady: entry === "game.nexus" ? preview : metadata.offlineReady !== false,
+    offlineReady: entry === "game.nexus" && !files.some(f=>f.path==="main.scene.json") ? preview : metadata.offlineReady !== false,
     source,
     files: [...files].sort((a, b) => a.path.localeCompare(b.path)),
   };

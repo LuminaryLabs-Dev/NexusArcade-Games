@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000053",
   "slug": "inside-line",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/inside-line/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "b25307c8417611cedde66af6a8ec442e344d28649838e2f46e8a58f2538aebbc"
-    },
     {
       "path": "engine.mjs",
       "bytes": 1804041,
@@ -28,13 +18,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 847,
-      "sha256": "5faa4cfc1b5641a8fee34e43919c1a1abc0812366260bafc392bfd0a7c36597d"
+      "bytes": 896,
+      "sha256": "913b2a9d5dc48c3e27d6b30273be14b3d68b9a80cf679b4b42e6a4dd27fb3450"
     },
     {
-      "path": "index.html",
-      "bytes": 1064,
-      "sha256": "29fc92e6c0cd364b0badb78548b69914438756193047e1b0256ed57fc018582a"
+      "path": "main.scene.json",
+      "bytes": 1271,
+      "sha256": "f74f8e6fd2f37df5159efeffede1409f4093945d153b5d5467e3024d3594678b"
     },
     {
       "path": "NEXUSENGINE-LICENSE",

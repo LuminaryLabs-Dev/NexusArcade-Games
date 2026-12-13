@@ -2,19 +2,29 @@
   "schemaVersion": 1,
   "id": "NXA-000011",
   "slug": "moonline-express",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/moonline-express/build"
   },
   "files": [
     {
-      "path": "index.html",
-      "bytes": 17042,
-      "sha256": "a6780b367e773035ad4357b82a538c45950f3cceb68ce46a3c5dca99825dbaf6"
+      "path": "game.nexus",
+      "bytes": 390,
+      "sha256": "7822a305a44bb0a80181c1d47b948c61a1c8c21f66b00da1f3bef103a2e6c0ce"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 8062,
+      "sha256": "9d0a239efd051edab0407575098ba2878db14ab41a8f3bb44e46f65d9409f14f"
+    },
+    {
+      "path": "program-0.js",
+      "bytes": 9601,
+      "sha256": "04d2404590caaa61b1fd4fa7ec5835ac5ded4ac566b3bce235007055bac36516"
     }
   ]
 }

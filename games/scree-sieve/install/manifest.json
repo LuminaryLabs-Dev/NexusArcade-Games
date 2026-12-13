@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000078",
   "slug": "scree-sieve",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/scree-sieve/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "600e4029e7d2cff56f136066202c2fc003617061f61bb6e9d0c858c6703abca1"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 453,
-      "sha256": "105629fee4a49be1737a84abb8b09766dba50c96781e344241d7372cb14b2612"
+      "bytes": 437,
+      "sha256": "b1790b70de41e3ddbb86641f7fba0b945e21fd964a011a6bdb266d4ee5ec8bd9"
     },
     {
-      "path": "index.html",
-      "bytes": 3174,
-      "sha256": "8ac58d0ada6fb3b9cfb14e657da1aea687c74a586f2c4b5e3c4911aeb7500c81"
+      "path": "main.scene.json",
+      "bytes": 3771,
+      "sha256": "837c24b5d6b76c0289cd103d4b2b06cbe7ffb64d414f143143967b7d4abea101"
     },
     {
       "path": "model.mjs",

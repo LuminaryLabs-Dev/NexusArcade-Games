@@ -2,19 +2,34 @@
   "schemaVersion": 1,
   "id": "NXA-000008",
   "slug": "the-long-haul",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": false,
   "source": {
-    "repository": "LuminaryLabs-Publish/TheLongHaul",
-    "ref": "5473ba546175b8b3671fe4a66265d63d4b1dc4a2",
-    "basePath": "."
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
+    "basePath": "games/the-long-haul/build"
   },
   "files": [
     {
-      "path": "index.html",
-      "bytes": 10831,
-      "sha256": "0a479556959f389d123c1ee7603b8cfc77646e980419372db1869dca4ec4c8d3"
+      "path": "game.nexus",
+      "bytes": 1712,
+      "sha256": "7f394f4f9fe228651d315267418e6f50394c5108ed79e8135c29c6487f8dbf43"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 10729,
+      "sha256": "a41a298db2a3f908e9833c117c7291077dcca45b03a7f311a2ef71701fe47091"
+    },
+    {
+      "path": "program-1.js",
+      "bytes": 485,
+      "sha256": "88b05853295e949347ef4814225d08f9b9e1473e056d6b267018eb051fcdf824"
+    },
+    {
+      "path": "program-3.js",
+      "bytes": 1274,
+      "sha256": "6e0a194dcf56e67f3befdce175c28a9d5c1a9299826d730d022eb93e0d8fc712"
     },
     {
       "path": "src/app/app-chunk-1.js",

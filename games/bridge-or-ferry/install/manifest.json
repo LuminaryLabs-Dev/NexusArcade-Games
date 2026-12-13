@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000036",
   "slug": "bridge-or-ferry",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/bridge-or-ferry/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "e8ee3ff7f6ca01250de91876a85e8da0331ea3928a0cb23e482d3ba08d5fd371"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 457,
-      "sha256": "c2473650438c98af4c5fb80ed8f5f91a898d0b20f47b41e5fa8c19df015a8dac"
+      "bytes": 441,
+      "sha256": "3506a72c417015f236918503be00a1e3f9505229354f6448e5938dd2a7f9cc45"
     },
     {
-      "path": "index.html",
-      "bytes": 3123,
-      "sha256": "810510abe0f04f28b6d0986902893070025c5649adf59eba4e458d7437a977da"
+      "path": "main.scene.json",
+      "bytes": 3786,
+      "sha256": "6655d760acff451df921bedfd9df18bf5b31a25c448a24013865e16937508a1a"
     },
     {
       "path": "model.mjs",

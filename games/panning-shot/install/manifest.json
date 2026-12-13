@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000072",
   "slug": "panning-shot",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/panning-shot/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "f99651d10f8cc2791d621fd902ab2a95c4cdf0ee4e617b0d1f30f6deace4d141"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 454,
-      "sha256": "206bdbc8c2b5016935b8ebfd49a55f8896ada3210d2bbcfd0b56ada1b451a054"
+      "bytes": 438,
+      "sha256": "7a57f11800f07b30aaea53e5642359c0ae206218f5902ec410d50c79fd7585c8"
     },
     {
-      "path": "index.html",
-      "bytes": 4756,
-      "sha256": "13e3a6a65606ff283ec568edb128b2d2a2ed0ac015e287bb945f15e06d49a201"
+      "path": "main.scene.json",
+      "bytes": 5629,
+      "sha256": "668ca25739229916d703f8178988937f2490ecde97b49478b9ed3a31b52840eb"
     },
     {
       "path": "model.mjs",

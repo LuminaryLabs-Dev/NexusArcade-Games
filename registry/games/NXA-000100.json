@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000100",
   "slug": "cloud-pockets",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "86b7ff95080ae7a61519bf3c39afdd6d77c1b18e",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/cloud-pockets/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 215,
-      "sha256": "532376f62b315cb6927890460aadee522003e8b2d7bd5adf98a156b86ff9ce79"
-    },
     {
       "path": "engine.mjs",
       "bytes": 1804041,
@@ -33,13 +23,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 567,
-      "sha256": "b87a01c6dd6d7f6402c043c47925c6687d966e9e4cd1bdd1fcd6cf0da04e40d7"
+      "bytes": 559,
+      "sha256": "0d0d5c8c4ebe255017b39dae788eda57a1bf22d86d49a6b99dcea0b28eee218b"
     },
     {
-      "path": "index.html",
-      "bytes": 616,
-      "sha256": "1f8194d06212e474606b3c5a999f2be1b0c44820a56795054c56ee15d76d5cef"
+      "path": "main.scene.json",
+      "bytes": 804,
+      "sha256": "413cc81bfa3aa3b837b58382c6e949a7b4b74c0838f4ee85d3b73adfb742a5dd"
     },
     {
       "path": "NEXUSENGINE-LICENSE",

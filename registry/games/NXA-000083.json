@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000083",
   "slug": "slip-cast",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/slip-cast/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "320fa62597099fde3bebb8f3204f3a1f5f15477335bae52d85ff559c718f4584"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 451,
-      "sha256": "05f4c960c0cd342ebeba3c3759c3a6173947c19f933e2c13f68bb8d97b43d982"
+      "bytes": 435,
+      "sha256": "ba05b9ecc93fd2ff1e0134d23a1cb2e478e109b72e6263ba8b9a4bc37c9ddba0"
     },
     {
-      "path": "index.html",
-      "bytes": 3091,
-      "sha256": "91345a3b083d78ce64fd3fc46a42888f59e0c5f61eba4ead26d2630714b84f2f"
+      "path": "main.scene.json",
+      "bytes": 3772,
+      "sha256": "b3af83942bc48754be5d3041f0c7b8bbd852790cc8a57aa955a04a2236ef9058"
     },
     {
       "path": "model.mjs",

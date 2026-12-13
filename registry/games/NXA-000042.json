@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000042",
   "slug": "crosswind-hall",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/crosswind-hall/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "89dcd67612775b010861e9ea02d2f368996e5cb819a0d5b437e8cd77d899b7c4"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 456,
-      "sha256": "eca0d9700df73c02cf3a306f43f1a6aafec8fb7245d9fbb3114378570234d9c5"
+      "bytes": 440,
+      "sha256": "152f458ad5599da8687b493df5dfe2033a5702c1de4e1c4c44429b2f298c5c58"
     },
     {
-      "path": "index.html",
-      "bytes": 3607,
-      "sha256": "9f0bcdc624ba35486d8f20b63a20fc72172c7741192ef2a2cef524ef5f1e9fbe"
+      "path": "main.scene.json",
+      "bytes": 4217,
+      "sha256": "ae4868128f551ccc12da9c0c026bed860600177275f79a9974e12ee501b7850d"
     },
     {
       "path": "model.mjs",

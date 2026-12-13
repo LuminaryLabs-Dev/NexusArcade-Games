@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000089",
   "slug": "third-bell",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/third-bell/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "eb56f8c41641925a5e01fe55f9b3ccaa73b2e86d1e7e6e99fd8286d84cde9c6d"
-    },
     {
       "path": "engine.mjs",
       "bytes": 1804041,
@@ -28,13 +18,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 846,
-      "sha256": "0b305fbe8ba1026ed7bcc4356b9362d517339b332c563f9268527759dc5f177f"
+      "bytes": 895,
+      "sha256": "88979a035c0c9bbe66d6c4e27a5de738d31c323d3f3f33db9bad5bf5385ed816"
     },
     {
-      "path": "index.html",
-      "bytes": 1047,
-      "sha256": "2c77cb00ee72cb2db4441e0da32b47a8d7d05c464a4778668654d92ce75caf2a"
+      "path": "main.scene.json",
+      "bytes": 1254,
+      "sha256": "e89d2fe25ed3f9e36e582f43f337f63b8cb3f44abb8c555a4298653c942dca77"
     },
     {
       "path": "NEXUSENGINE-LICENSE",

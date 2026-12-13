@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "NXA-000006",
   "slug": "knockout-circuit",
-  "version": "0.4.0",
-  "entry": "index.html",
+  "version": "0.4.1",
+  "entry": "game.nexus",
   "offlineReady": false,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/knockout-circuit/build"
   },
   "files": [
@@ -17,9 +17,14 @@
       "sha256": "07fcad09bddaab2e4ac9399d2008f8ac1fe3b31633f90da3c78659444ab052c8"
     },
     {
-      "path": "index.html",
-      "bytes": 14966,
-      "sha256": "1c7f7a71fb7f86561ff1d8c7b8484c626f9c0eeb32d609844cf3c39786d3a3d8"
+      "path": "game.nexus",
+      "bytes": 407,
+      "sha256": "792d833375b27fc28e9e35e2577d7a789e9c6889a9bbc0ccd5f3384699d34096"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 16178,
+      "sha256": "55031e4ec912012c1afceb38e362e55afdc48a107131f5855a18d56f6204b347"
     },
     {
       "path": "simulation.mjs",

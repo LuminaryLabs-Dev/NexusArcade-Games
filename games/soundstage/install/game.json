@@ -5,7 +5,7 @@
   "description": "Chain musical phrases to accelerate across five instrument-platforming stages. Unlock the campaign, collect bonus notes and improve your best scores.",
   "genre": "Musical Platformer",
   "status": "prototype",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "featured": false,
   "sortOrder": 14,
   "offlineReady": true,
@@ -15,5 +15,6 @@
     "Space: jump",
     "Escape: pause",
     "Touch: directional and jump buttons"
-  ]
+  ],
+  "entry": "game.nexus"
 }

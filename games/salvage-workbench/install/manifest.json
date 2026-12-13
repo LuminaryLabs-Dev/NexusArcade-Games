@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "NXA-000013",
   "slug": "salvage-workbench",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/salvage-workbench/build"
   },
   "files": [
@@ -17,9 +17,19 @@
       "sha256": "3704351eb22a15de46eab7599e3a4232bb45f15b301a9b12410735afc75047d8"
     },
     {
-      "path": "index.html",
-      "bytes": 5316,
-      "sha256": "d2ab7011b8e6d0a1d0d72320e793ed39191dc1858d2a20a508f122e9846682b5"
+      "path": "game.nexus",
+      "bytes": 618,
+      "sha256": "27d70ab8b14d7543d52a3abf54b806f347fdb39782a0a634fea17c793cc6142b"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 5646,
+      "sha256": "3a4882cf15e5c6b90eb7a93a5006d81f147358efac50517374ba4194ed35ab16"
+    },
+    {
+      "path": "program-0.mjs",
+      "bytes": 259,
+      "sha256": "262d184cd980f7d3f49d316788f9622da07d4d304a5afdbd8535a6a2923933fc"
     },
     {
       "path": "src/engine-runtime.mjs",

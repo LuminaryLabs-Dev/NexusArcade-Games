@@ -2,19 +2,29 @@
   "schemaVersion": 1,
   "id": "NXA-000001",
   "slug": "blood-maiden",
-  "version": "0.3.0",
-  "entry": "index.html",
+  "version": "0.3.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "75919a8287201044193ce59095634a43044c0b92",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/blood-maiden/build"
   },
   "files": [
     {
-      "path": "index.html",
-      "bytes": 172311,
-      "sha256": "3cd6aa363e1ad8e8650402198d524cd80980cfb8149fd25571283521abf4da1e"
+      "path": "game.nexus",
+      "bytes": 386,
+      "sha256": "f41715a3fbda2fa696184b0a7bd87ddbc0aea8d66dd9513cd736f05a571824ef"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 24228,
+      "sha256": "b73f5e5e8076d0e4aece5d6d8c48d7a6cea8d55fab5c7ae0199005832eb2db3c"
+    },
+    {
+      "path": "program-0.js",
+      "bytes": 149965,
+      "sha256": "b99a476ec640ad28e784f3c81f55fdd05da6a097991b64042b36e6bc125b0658"
     }
   ]
 }

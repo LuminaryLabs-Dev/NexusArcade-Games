@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000045",
   "slug": "draft-rider",
-  "version": "0.1.0",
-  "entry": "index.html",
+  "version": "0.1.1",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/draft-rider/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1446,
-      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "47611736cfa7039467ff24c2789d47fafa9502c2c5b7b8fac5eaa041fd46365f"
-    },
     {
       "path": "game.mjs",
       "bytes": 7917,
@@ -28,13 +18,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 349,
-      "sha256": "f15865ee24e5e8b50e1f7fb59c5cc51540c5cc6c17578bbcc4fffdd198fdb342"
+      "bytes": 398,
+      "sha256": "b0def007764735d6e9dd0a698a649577cad7365db79ef93d65a677d0cad7eba7"
     },
     {
-      "path": "index.html",
-      "bytes": 2370,
-      "sha256": "29ffead34b4b1b83082d0567e0c96ae02d25089d746b5fc0a6f58fc10155e1ec"
+      "path": "main.scene.json",
+      "bytes": 2688,
+      "sha256": "cb039eda86f5f47143889ca52c8f7a2cdaa967efb148f9017afbeb1ca5af04f7"
     },
     {
       "path": "model.mjs",

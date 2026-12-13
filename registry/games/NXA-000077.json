@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000077",
   "slug": "satin-maze",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "55773fd54b3c2c2a8d6a05d9f523c73660ce060e",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/satin-maze/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "bebc3db66d9fdb2fdab6c158fe623b13651b7789b9785687055afa13d11d378e"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5111,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 452,
-      "sha256": "692c94c98016112ee79642eab1b277b7cabacef2981a9a0fca988f681fdff0a0"
+      "bytes": 436,
+      "sha256": "fe75f3cca559397e576ab36610bb454fb458c01c0d471fb19e42ab35f4c8f976"
     },
     {
-      "path": "index.html",
-      "bytes": 2586,
-      "sha256": "f59174c5c9c7b95ad82be5c491a3b01ec98a0ab6e9b4109efc4506e3fc4430fc"
+      "path": "main.scene.json",
+      "bytes": 2933,
+      "sha256": "31c70b6179afd7ecdd6d44f0ba675b84690de6baeea71decda89e35c7cbaab14"
     },
     {
       "path": "model.mjs",

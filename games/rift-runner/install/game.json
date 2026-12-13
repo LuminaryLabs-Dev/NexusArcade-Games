@@ -5,10 +5,17 @@
   "description": "High-speed over-the-shoulder wave-runner arcade shooter.",
   "genre": "Arcade Shooter",
   "status": "prototype",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "featured": true,
   "thumbnail": "cover.webp",
   "accent": "cyan",
   "sortOrder": 1,
-  "controls": ["WASD", "Mouse", "Keyboard", "Gamepad"]
+  "controls": [
+    "WASD",
+    "Mouse",
+    "Keyboard",
+    "Gamepad"
+  ],
+  "entry": "game.nexus",
+  "offlineReady": true
 }

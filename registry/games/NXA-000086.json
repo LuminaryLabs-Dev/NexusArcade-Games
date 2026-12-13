@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000086",
   "slug": "spool-cut",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/spool-cut/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "9808d758a4f0add8722661042212337c88d6e0ad111a55910a8f2bdefa7b1d79"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 451,
-      "sha256": "921c38279ca66664fe73dfa9ba1597552e8ee396a19bd2da77e31090b06001f5"
+      "bytes": 435,
+      "sha256": "3ee30fbf185778dcdec2f43a16a52eaca423b4d50c231db1c5d65d11a7e74d8d"
     },
     {
-      "path": "index.html",
-      "bytes": 2693,
-      "sha256": "e1a5850df20eada8824d62133632b81cd9db00ff7039e60951e1f02e8698bb54"
+      "path": "main.scene.json",
+      "bytes": 3210,
+      "sha256": "65516fc561d1646857cd16db0a40f60bf394109b3c6ae066c966631889c05169"
     },
     {
       "path": "model.mjs",

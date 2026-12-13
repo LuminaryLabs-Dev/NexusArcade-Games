@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000059",
   "slug": "long-pour",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/long-pour/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "d5f745fbfb4ab1ff460e5c6c955f5bcfb3dc20b3f114bf5b3194b9df16189b3a"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 451,
-      "sha256": "46626d547b59101b963d5fd1abc7ac72891fa550b54315b1f12ac46a85e87b05"
+      "bytes": 435,
+      "sha256": "e48f8ab2e926c1a4035e53d991268da8870919f880fd7dbcb606aa0cf6e7c87f"
     },
     {
-      "path": "index.html",
-      "bytes": 4097,
-      "sha256": "6786af9c683003ff4ddc1cf7ff7eee70cd4e1f968e949b602cd6efc5a4889ea7"
+      "path": "main.scene.json",
+      "bytes": 4796,
+      "sha256": "4d3bbb36a922228aef6edeac0d2cc9aed5b701203b9700c81b27965d05a98b9d"
     },
     {
       "path": "model.mjs",

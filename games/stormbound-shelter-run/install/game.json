@@ -5,7 +5,7 @@
   "description": "Steer a small vessel through escalating lightning and rogue waves, manage flooding and an overheating bilge pump, and use lighthouse shelters to repair while chasing a higher score.",
   "genre": "Arcade Sailing Survival",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "offlineReady": false,
   "runtimeDependencies": [
     "https://cdn.tailwindcss.com",
@@ -21,5 +21,6 @@
     "Space — Bilge pump",
     "Escape — Pause",
     "Touch — Turn and pump"
-  ]
+  ],
+  "entry": "game.nexus"
 }

@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "id": "NXA-000056",
   "slug": "lighthouse-footpath",
-  "version": "0.1.1",
-  "entry": "index.html",
+  "version": "0.1.2",
+  "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c5aca39dcbc081c29e408e70ed1de4d8fb7551a3",
+    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
     "basePath": "games/lighthouse-footpath/build"
   },
   "files": [
-    {
-      "path": "bridge.mjs",
-      "bytes": 1606,
-      "sha256": "fd83a5f2e88c461c4ff34be2ff8db60b628f1f2f28c629a4ef651a6b8ca9a998"
-    },
-    {
-      "path": "browser.json",
-      "bytes": 103,
-      "sha256": "a672773481be837d7d1d1b02b792720452b1e488959886c97e3dfdb1c44c3a4d"
-    },
     {
       "path": "cabinet.mjs",
       "bytes": 5853,
@@ -38,13 +28,13 @@
     },
     {
       "path": "game.nexus",
-      "bytes": 461,
-      "sha256": "ef97818c4320acb5d72627eeab953469ba14b7de449516c6afd630631645149a"
+      "bytes": 445,
+      "sha256": "d890421565d8660735b84446c63a0b811094afd96e4357b791b28b8d99f519d8"
     },
     {
-      "path": "index.html",
-      "bytes": 3831,
-      "sha256": "536aa52919ce7624497d2a2371229141f371b09cce972d5db2607bd335ebbb80"
+      "path": "main.scene.json",
+      "bytes": 4274,
+      "sha256": "eea6c84849d5cd9bbd6e5fdc4bf78b91ec0b6fec1119a690d9bf69af906e2230"
     },
     {
       "path": "model.mjs",
