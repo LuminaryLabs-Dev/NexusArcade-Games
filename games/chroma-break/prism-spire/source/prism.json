@@ -1,0 +1,55 @@
+{
+  "format": "prism-spire/1",
+  "target": 88000,
+  "choices": [
+    [
+      "Long chain",
+      "Resonance"
+    ],
+    [
+      "Wide net",
+      "Cold start"
+    ]
+  ],
+  "palette": [
+    "#ff497c",
+    "#18ebf5",
+    "#ffc342",
+    "#ab7cff"
+  ],
+  "names": [
+    "Rose",
+    "Ice",
+    "Gold",
+    "Iris"
+  ],
+  "symbols": [
+    "◆",
+    "●",
+    "▲",
+    "✚"
+  ],
+  "lanes": 12,
+  "depth": 8,
+  "first": [
+    "1200",
+    "2311",
+    "302",
+    "1132",
+    "230",
+    "3211",
+    "012",
+    "2033",
+    "103",
+    "321",
+    "0122",
+    "213"
+  ],
+  "phase": [
+    "Glass harbor",
+    "Violet line",
+    "Solar wind",
+    "Ion storm",
+    "Whiteout"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "NXA-000004",
+  "title": "Chroma Break",
+  "slug": "chroma-break",
+  "description": "Rotate a luminous tower to link colors, set off cascades, and catch falling diamonds. Trade charge for a last-second purge.",
+  "genre": "Arcade Puzzle",
+  "status": "prototype",
+  "version": "0.2.0",
+  "featured": true,
+  "accent": "magenta",
+  "sortOrder": 3,
+  "controls": [
+    "Left and right turn",
+    "Space or A fires",
+    "Up swaps colors",
+    "Down arms purge",
+    "P or B pauses"
+  ],
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ]
+}
