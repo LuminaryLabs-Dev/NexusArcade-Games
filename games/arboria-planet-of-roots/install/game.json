@@ -5,7 +5,7 @@
   "description": "Restore a tiny world in five minutes. Expand territory, grow forests, exploit coastal energy, and bring Arboria back to life.",
   "genre": "Strategy / Restoration",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "featured": false,
   "thumbnail": "cover.svg",
   "accent": "green",

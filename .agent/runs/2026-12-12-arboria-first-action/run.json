@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "runId": "2026-12-12-arboria-first-action",
+  "game": "arboria-planet-of-roots",
+  "nxaId": "NXA-000012",
+  "ideaId": null,
+  "stage": "prototype-repaired",
+  "baseCommit": "5dcb4b6dbffe5273b55357e4818aaf1293d5b526",
+  "version": "0.1.1",
+  "authority": "User requested catalog maintenance directly on main. No registration.",
+  "bundleSha256": "d5dc0431bbe3126ccd5b1324008cdf3f7c91387e7f3ac50fd583d2df4a1ef5f7",
+  "reuse": "Game-specific camera targeting. Preserve the existing spherical model, projection, economy and session logic. No shared Engine or Kit changes.",
+  "checks": [
+    "Ten Node tests passed, including camera focus and deliberate selection across five seeds.",
+    "Isolated Chrome with assembled files started on plantable cell 168. Five right arrow presses changed selection without reducing 120 energy or growing the territory.",
+    "Space and center click each planted one oak in separate runs. Both left 100 energy. Pause and resume worked. Advancing the simulation to timeout then restarting restored the three-cell grove."
+  ],
+  "quality": "Inferred from rendered play. The opening selection and all three starting cells are centered together. Cursor movement no longer spends energy.",
+  "gaps": [
+    "Canvas 2D prototype. No live installation or headset qualification.",
+    "No completed loop or reel credit."
+  ],
+  "nextAction": "Preserve the explicit selection contract during 3D conversion and qualification."
+}

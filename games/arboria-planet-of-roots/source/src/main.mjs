@@ -23,8 +23,8 @@ function render(){
   if(s.mode==='result'){$('resultTitle').textContent=s.resultReason==='mastery'?'PLANET RESTORED':'TIME EXPIRED';$('resultScore').textContent=s.score.toLocaleString();$('bestScore').textContent=s.best.score.toLocaleString();$('resultStats').textContent=`${Math.floor(s.vitality)}% vitality · ${s.unlockedCount} territory · ${s.trees.length} trees · ${s.missionIndex}/6 missions`;persist()}
   if(s.events.length!==lastEventCount){const e=s.events.at(-1);lastEventCount=s.events.length;if(e&&e.type!=='start'&&e.type!=='species')toast(e.message)}
 }
-function start(){game.start();view.focusCenter(game);render()}
-function restart(){game.reset();game.start();view.focusCenter(game);lastEventCount=0;render()}
+function start(){game.start();view.faceGrove(game);render()}
+function restart(){game.reset();game.start();view.faceGrove(game);lastEventCount=0;render()}
 function primary(){if(game.snapshot().mode!=='play')return;game.action('primary');render()}
 function water(){if(game.snapshot().mode!=='play')return;game.action('water');render()}
 function rain(){if(game.snapshot().mode!=='play')return;game.action('rain');render()}

@@ -34,5 +34,14 @@ export function createArboriaView(canvas,{onSelect}={}){
   canvas.addEventListener('pointermove',e=>{if(!state.drag)return;const dx=e.clientX-state.lastX,dy=e.clientY-state.lastY;state.lastX=e.clientX;state.lastY=e.clientY;state.yaw+=dx*.008;state.pitch=clamp(state.pitch+dy*.006,-1.15,1.15)});
   canvas.addEventListener('pointerup',e=>{const dx=e.clientX-state.startX,dy=e.clientY-state.startY;state.drag=false;if(Math.hypot(dx,dy)<6){const r=canvas.getBoundingClientRect();pick(e.clientX-r.left,e.clientY-r.top)}});
   canvas.addEventListener('wheel',e=>{e.preventDefault();state.zoom=clamp(state.zoom*(e.deltaY>0?.94:1.06),.72,1.34)},{passive:false});
-  return {resize,render,pick,rotate(dx,dy){state.yaw+=dx;state.pitch=clamp(state.pitch+dy,-1.15,1.15)},focusCenter(game){const rect=canvas.getBoundingClientRect();let best=null,bestD=Infinity;projected=game.snapshot().cells.map(cell=>({cell,...project(cell.normal,rect.width,rect.height)})).filter(p=>p.visible);for(const p of projected){const d=Math.hypot(p.x-rect.width/2,p.y-rect.height/2);if(d<bestD){bestD=d;best=p}}if(best)onSelect?.(best.cell.id);return best?.cell.id??null}};
+  function faceGrove(game){
+    const {cells,startingCells}=game.snapshot();
+    const [x,y,z]=cells[startingCells[0]].normal;
+    state.yaw=Math.atan2(x,z);
+    state.pitch=Math.atan2(y,Math.hypot(x,z));
+    state.zoom=1;
+    state.drag=false;
+    game.select(startingCells[0]);
+  }
+  return {resize,render,pick,faceGrove,rotate(dx,dy){state.yaw+=dx;state.pitch=clamp(state.pitch+dy,-1.15,1.15)},focusCenter(game){const rect=canvas.getBoundingClientRect();let best=null,bestD=Infinity;projected=game.snapshot().cells.map(cell=>({cell,...project(cell.normal,rect.width,rect.height)})).filter(p=>p.visible);for(const p of projected){const d=Math.hypot(p.x-rect.width/2,p.y-rect.height/2);if(d<bestD){bestD=d;best=p}}if(best)game.select(best.cell.id);return best?.cell.id??null}};
 }
