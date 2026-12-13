@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000080",
+  "slug": "second-spoon",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/second-spoon/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "562d1a53c814de9100e8c4832b0f7dd0e633e05518aa0faa5f1f01a324896f7d"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 2876,
+      "sha256": "03e57a5805b565554177188d3bb85530b4ef178bd60b665f09825062bcdfb5dd"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 350,
+      "sha256": "a2e0e0b8636b7bfebd384b2853334244b8fc689cea63c334575d41fd9d292ba8"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5088,
+      "sha256": "5c40d76e175e41a4fdd413b142632e20db029872f3ddd98ba9dce0260d5222ca"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 971,
+      "sha256": "cf78aa2aa3298b9a0ca4f95a2457b363341e257d5ecd237388ae846964595598"
+    }
+  ],
+  "runtimeDependencies": []
+}

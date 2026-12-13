@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000061",
+  "slug": "loose-change",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/loose-change/build"
+  },
+  "files": [
+    {
+      "path": "baseline-world.mjs",
+      "bytes": 3894,
+      "sha256": "1984ec32dc9ea24a2645d5ef75d31d7e1f7bd53b746834813487bb5d105613d2"
+    },
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "fe8978c6306f0a2d29e6794de9840b79a8fbd92ad2f6e9d6a6473b5b27bd9c39"
+    },
+    {
+      "path": "course-view.mjs",
+      "bytes": 7380,
+      "sha256": "d4cecabd112aaa947083a8fc1b7b0564db8c334b2ad7bb54c7c65f0b51d851ac"
+    },
+    {
+      "path": "drive.mjs",
+      "bytes": 5832,
+      "sha256": "aa3b562612cbc7436263b537e2954ead3b79c5c37929d3702c19a77bc196cc65"
+    },
+    {
+      "path": "engine.mjs",
+      "bytes": 1804041,
+      "sha256": "0963a807820a59695bcb68979b9c5d105a12b3bcc2671ffdb078926cf8e8e907"
+    },
+    {
+      "path": "fringe.mjs",
+      "bytes": 1400,
+      "sha256": "149d13df7cf1f48309c6b9362f000f0b6a5d2fbfb5d225453ae9b0e2bf38d415"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 15543,
+      "sha256": "b123d60939830c763ade26e4cff175fee140d1372dbe8b431c98db88d3978f1f"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 706,
+      "sha256": "401940b8095c75587bbe9593fc05ddd7b3b4b304b738f88b168ca62308d94dac"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2236,
+      "sha256": "72ac69daf6eef10f746cc4da628c50d8487732ab86e39e7ac34cc85ba1a3143e"
+    },
+    {
+      "path": "NEXUSENGINE-LICENSE",
+      "bytes": 1070,
+      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
+    },
+    {
+      "path": "pilot.mjs",
+      "bytes": 1435,
+      "sha256": "2eb5cf3fe48975d63dee4851f52f91595e8127d7b43cde5c9631bb7716c32cd2"
+    },
+    {
+      "path": "prefabs.json",
+      "bytes": 696519,
+      "sha256": "bacf2c3f080de31c3610cc214e43c2839a7763295d2b938a75c3b0b75f8f3616"
+    },
+    {
+      "path": "protocol.mjs",
+      "bytes": 4771,
+      "sha256": "ae0d89e9a984dff27452538c1cc766c0c20238aab9ffedf7e824ef34fb7d8318"
+    },
+    {
+      "path": "road-mesh.mjs",
+      "bytes": 3147,
+      "sha256": "c34e1e527651735492c8ff8c975f14a6397996e4b19831652ca08b9a7754f6d9"
+    },
+    {
+      "path": "room-client.mjs",
+      "bytes": 11310,
+      "sha256": "5ca4d584d86941c2949f44b8ec5db6261642eee4f15b95134797fd1c3044c5f6"
+    },
+    {
+      "path": "score-attack.mjs",
+      "bytes": 554,
+      "sha256": "0649d8eea354e135406756b629c84fa730decb7c65dbc4a0b66cd41aaf9a4b1a"
+    },
+    {
+      "path": "three/LICENSE",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "three/three.core.js",
+      "bytes": 1458113,
+      "sha256": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6"
+    },
+    {
+      "path": "three/three.module.js",
+      "bytes": 662772,
+      "sha256": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea"
+    },
+    {
+      "path": "track-horizon.mjs",
+      "bytes": 3985,
+      "sha256": "a41d335c99b9fc83f3f5d3cef859b9a3a000db8c9e565eaa910740a237422f27"
+    },
+    {
+      "path": "world.mjs",
+      "bytes": 6531,
+      "sha256": "d918cae2eae5a828ff75b6522baf68617bad3eb90401bc8b6d0fdedf43a6d6f3"
+    }
+  ],
+  "runtimeDependencies": []
+}

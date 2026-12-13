@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000062",
+  "slug": "low-water",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/low-water/build"
+  },
+  "files": [
+    {
+      "path": "artifacts/manifest.json",
+      "bytes": 16762,
+      "sha256": "3912e8c6feff4aa50d14d2859e1990a55cf5684748be68adf09ff9a6b5cfe7bb"
+    },
+    {
+      "path": "artifacts/nexusgl.mjs",
+      "bytes": 20795,
+      "sha256": "50e9b5d655ad7af3c6c48021f984720c09d7862493d49dd22f9a53b0a4ac9dc7"
+    },
+    {
+      "path": "artifacts/nexusgl.wasm",
+      "bytes": 235400,
+      "sha256": "072cbe18b7f5c42e0e1df45ad268b9a71afd7193da9c975cd10267c4a450204d"
+    },
+    {
+      "path": "boot.mjs",
+      "bytes": 687,
+      "sha256": "8473b6e4e8c9d6be00ecf3ca94127818670356c096352ae2f76a95864f0bff49"
+    },
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "d6db1d1d2bd0e41def2554722abb79db2e5f4cbfeac4d075a58b80abe50debb8"
+    },
+    {
+      "path": "game.mjs.gz",
+      "bytes": 214114,
+      "sha256": "46f7a809131166d192b8be30adbc96f583d99a52b56866253cc0c226af6be1ad"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 466,
+      "sha256": "e97c7b911b7d58b14ca183b9617e26c91224ba04a19d6f54889916e69fae1c2f"
+    },
+    {
+      "path": "index.html",
+      "bytes": 6048,
+      "sha256": "8e3ee864fab830a033aed45523f522e9453c7e0148db542bc0d8f890f40bcf07"
+    },
+    {
+      "path": "NEXUSENGINE-LICENSE",
+      "bytes": 1070,
+      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
+    }
+  ],
+  "runtimeDependencies": []
+}

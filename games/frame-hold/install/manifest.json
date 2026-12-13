@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000050",
+  "slug": "frame-hold",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/frame-hold/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "f9d6e5e02c86e8d474d32db4b56f518e2644bdd9065a1db426c443437ecbe470"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 6544,
+      "sha256": "e72ab80511ec9b3056ff2b0f68cc74e7af1df4f87446c66bfd435a911bf34e0f"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 348,
+      "sha256": "1b4817c6619ce44886bf9da9b1c3d319fc568a75d5f80998c063884761cee1a1"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5474,
+      "sha256": "b1d81eccee17a29506306bf30f6c123d6782dc08cdf9d74fbba69ae67d4b3b51"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1124,
+      "sha256": "0792a72ed17dac63a0575dda7f8f029ec84d43ebd68cc6be1e78eca8a97d38bd"
+    }
+  ],
+  "runtimeDependencies": []
+}

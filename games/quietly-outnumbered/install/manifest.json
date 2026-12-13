@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000075",
+  "slug": "quietly-outnumbered",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/quietly-outnumbered/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "887d1afdd4228221084e0e09b318a10610f13775321ec9e19244a806b4f5526b"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 5525,
+      "sha256": "50626d213ed9c1ee9adab7dbb422844e1dc933a468faa52f4c51215166050b44"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 357,
+      "sha256": "16760902f0d8ec0ffd0c5c347e3eebe45f618a8a2c6b61d0f780486d91423c1b"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2063,
+      "sha256": "b5fb4779f1b2f6eb9577cb643923e9c78d5a4ac9973669ad5c1c2d802225d75f"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1928,
+      "sha256": "aa743436c176c3f52b787451a7ff7094c0c6ffe5856c646f48b0298b6d390ad3"
+    }
+  ],
+  "runtimeDependencies": []
+}

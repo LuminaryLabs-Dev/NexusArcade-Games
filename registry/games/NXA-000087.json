@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000087",
+  "slug": "stand-up",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/stand-up/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "5cfe6d9e0205d489c1a8a51e198383768349f38e52ae15af4c025a804e57c843"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 6568,
+      "sha256": "e949fd2a2bfc5ea41594c9f1818861422b0a49039f839c487d52589967503dad"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 346,
+      "sha256": "a6db3e7984c7176966bdf5c96ced8bcb7349bebc39f2e1a209efa40c180b479b"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2391,
+      "sha256": "3559a3406e6f1cd60324dc220e80fc1ab626070b7deff562349310d4c4fe6221"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1953,
+      "sha256": "27446f69fdb1be5b33ea69be704303dfec6e16555e75dafe9f5178c3248e4144"
+    }
+  ],
+  "runtimeDependencies": []
+}

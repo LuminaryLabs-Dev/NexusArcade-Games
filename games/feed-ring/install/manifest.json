@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000048",
+  "slug": "feed-ring",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/feed-ring/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "bc346a10bae9362e4686610b08a136a4cf008e4587f7720c35a7f626557919c7"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 3255,
+      "sha256": "e7b98b296228d284dddd1d89419fd665bb2f5c964c7f086772cbcc6bfe5559db"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 347,
+      "sha256": "b25a4502c2c2d88ff59ea2ccce5239a119f1d8cb069f01ff10ca08d3139b24cd"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3013,
+      "sha256": "1ae14673fc50709d7f02a6a4fcfd4f25861dbfc5e4d65f31e808d18e33b5a495"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1428,
+      "sha256": "10cc2c2b22792d1770ad5c7c07326532dd91097151773457179d62e3cbf1bc71"
+    }
+  ],
+  "runtimeDependencies": []
+}

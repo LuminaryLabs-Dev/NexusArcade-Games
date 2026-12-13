@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000049",
+  "slug": "fossil-stride",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/fossil-stride/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "6a3e1e318cf37a4410f27cd45fc22c22908069272048bf5e8853dd6c3a93b5e0"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 6057,
+      "sha256": "86b63b866c52d6d04228e758538fc3670b70a9c78f4776c8ad577eceba99205d"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 428,
+      "sha256": "401321730e6ac6e7dad73cc43e2ca7c912028029f207a1eb62fcc89093f6c41f"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3066,
+      "sha256": "8c19fb06955addced8f59c9e3468e30c9765ab862a599cbdb9491f0e60417d64"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1593,
+      "sha256": "668108094bd0f4b8df6a999b3df46e0cccdc29ed6652233c680fddb4846914aa"
+    },
+    {
+      "path": "three/LICENSE",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "three/three.core.js",
+      "bytes": 1458113,
+      "sha256": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6"
+    },
+    {
+      "path": "three/three.module.js",
+      "bytes": 662772,
+      "sha256": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea"
+    }
+  ],
+  "runtimeDependencies": []
+}

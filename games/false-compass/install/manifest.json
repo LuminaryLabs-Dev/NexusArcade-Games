@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000047",
+  "slug": "false-compass",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/false-compass/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "648cce8f68e3e7ee20104044f7fcd98554109af4aa42a93a01b2d45ff4c6918e"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 2966,
+      "sha256": "9108b78f7ed5e4f8a63f558ea4ea3ee7408f35d82065ce9cd97a207be6c7bd6a"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 351,
+      "sha256": "1201f17a7d519e3936578600e2b2f80d186cca24d6b06b14dc5e3087c5b10e7b"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2789,
+      "sha256": "3aeff029f151e353ca885b8c3c5219b843ecb991cf59921eb5327d6818bce5ba"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1862,
+      "sha256": "f44d771283e31984e593664a270c4696db854da9abd9ad1b2554c1c34c3cd2aa"
+    }
+  ],
+  "runtimeDependencies": []
+}

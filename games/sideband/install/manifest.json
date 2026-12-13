@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000081",
+  "slug": "sideband",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/sideband/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "f83cbeb2a8153a394ca0563e5dc4a72cc22093020a533643c64c79db36b709f9"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 3667,
+      "sha256": "681414890e16bf07508d241068cecde3b69330814b95bb0342b50c20a42922d9"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 346,
+      "sha256": "7c7e7579058c41468b1f4aed88572c2d9272379927c1adc7df3e6614a7a5b6d8"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2714,
+      "sha256": "ac566a5958f8390ac73fdc686cba70ac8aa921264ac23adf4e1813b8c984b307"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1457,
+      "sha256": "d9fd1f425d5e8d5d68753366aba6260699ecf312de5ec9f525d802e07723e921"
+    }
+  ],
+  "runtimeDependencies": []
+}

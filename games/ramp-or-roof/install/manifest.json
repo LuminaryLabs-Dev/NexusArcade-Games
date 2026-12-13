@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000076",
+  "slug": "ramp-or-roof",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/ramp-or-roof/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "c37c9be74372ba785f74a4355c443907b15973a69721e221189a8fe6426921b4"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 3730,
+      "sha256": "a5a795bbfc3d44bdec44e54a272ab716269820130b979b744531457800112eb7"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 350,
+      "sha256": "4c3e34980d5c0a30f842979a1638226439083690d6461dcc705c37433c86f939"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3440,
+      "sha256": "26db51c71a4242fd50e50f22aa380493d91ab0ae3a7699d1523558502744c51b"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1091,
+      "sha256": "cec21f73c1f1d859f5dd979f435b487e34c488f37f80fbfc568f1ea321656655"
+    }
+  ],
+  "runtimeDependencies": []
+}

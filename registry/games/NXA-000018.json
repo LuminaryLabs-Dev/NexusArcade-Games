@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000018",
+  "slug": "springjack-express",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/springjack-express/build"
+  },
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 22668,
+      "sha256": "fbcfc9e67d02027f367d39621112aab9d7f2e8c6c1bd59b5dab9c157a6d1d8d9"
+    }
+  ],
+  "runtimeDependencies": []
+}

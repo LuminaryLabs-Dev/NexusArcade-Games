@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000057",
+  "slug": "lodestone-lull",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/lodestone-lull/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "dc182acb74d102d2facfd516d3d673fabc5109b172993adba888eb38282fc401"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 7254,
+      "sha256": "165236895ac965c7e85b4a27cfb52822f6a93ffe5dd68d00816b537e6be2ba7e"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 352,
+      "sha256": "71186ca07e7c2dd4b58e8c4aea231746188c7d119144cd4cd72cf9ef1c74c990"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2975,
+      "sha256": "46ae4e4ad407b408255de4427b184aed12ee6235a5ead2ea09985eaebec6c405"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 2066,
+      "sha256": "af532dd27987e58eab59aab2b7cccb5a72e133e044d0c088f2e161c69593ead5"
+    }
+  ],
+  "runtimeDependencies": []
+}

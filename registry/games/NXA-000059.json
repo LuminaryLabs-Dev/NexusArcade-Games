@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000059",
+  "slug": "long-pour",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/long-pour/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "11acaac3999aea54d69533d2c5bbb599811d7829a091b48bc1a14f06e49128d0"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 6579,
+      "sha256": "3613b78a1f66308c00103df5ef7c7ce654ae727efdc130283a56f9a6abaebf76"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 347,
+      "sha256": "7565bbff16ecbe61ac3057de27ed499468359cc157168434622227cfae72ef2d"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4097,
+      "sha256": "6786af9c683003ff4ddc1cf7ff7eee70cd4e1f968e949b602cd6efc5a4889ea7"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 945,
+      "sha256": "edcb1913436488958aa3bea878e8a051e00fce74f7cf69925514f7c7fdd18a92"
+    }
+  ],
+  "runtimeDependencies": []
+}

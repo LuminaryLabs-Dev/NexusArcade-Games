@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000096",
+  "slug": "wind-up-relay",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/wind-up-relay/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "5969be84bbdeca1f8b811801cd21669c33494cd5965209886b11c648e0df21d3"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 3467,
+      "sha256": "c11d4786716f233cf97f36e854d3bc02482ea763a91f15b52c5b8909ae82b962"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 351,
+      "sha256": "c1ce7e7f1fd5447484d71aeee870277a83b6ea09366d52f9e13f255bce0f73a2"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3562,
+      "sha256": "85f6c2d22283b7b5821704d099f65ea3ed0a25aa6bad6e0bb8028f8eae818790"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 987,
+      "sha256": "963eabe41ff0860efc361d2215e02790498324fd1d95c0115f4c5988cdf29560"
+    }
+  ],
+  "runtimeDependencies": []
+}

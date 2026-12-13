@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000043",
+  "slug": "debris-boom",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/debris-boom/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "0e1dcebd8232369d13d44575b2beaa254f532174d061f9bfbd27b7b0929c32af"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 4998,
+      "sha256": "68da1250d3bc5d315902a3d1ff934cc217a6dc4a969934786142a7d2e793b20d"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 349,
+      "sha256": "efea2bfa51221943857d90104171872e3a07bc47c8322968d7ada65a69e6b0a7"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2436,
+      "sha256": "d9f9220d645179e5ac27f458a428ef910e6e35b29d5b93f15cfe4748739a95ce"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1458,
+      "sha256": "1bbe7f2d03d95c009e53833726fdfe56c53f4b49202d6a2f1e2d5ee757f0f0a4"
+    }
+  ],
+  "runtimeDependencies": []
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000038",
+  "slug": "catch-a-rung",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/catch-a-rung/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "de12f8ce9f0371ac110c61c96b2a1d7a28a014c8660fd2985121e03b0c0e0dfc"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 3220,
+      "sha256": "8d1336950f4e2e0aff4e3772a5d9c77487402c280f943bea2a7d623743a26fb4"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 350,
+      "sha256": "178df2dd5341350fd563746680384e05e9adcacbc2bf1cdd51decb11b5c27f92"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2275,
+      "sha256": "f43e6db6a74dd8eeba8bb2a9a288362bc3b6d9ba382a2b62788cb75bf71ce6cd"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1318,
+      "sha256": "fc8b5f800c0376013e0b430aaac0f70ea2cb0b805ad18c3fc2a02163b077ae54"
+    }
+  ],
+  "runtimeDependencies": []
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000046",
+  "slug": "excavation-shade",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/excavation-shade/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "df2ce477cd9cd4d4ea41d2f610f16f57bd589edc3cc5fa579fa4c48abf32aaa9"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 2364,
+      "sha256": "d6a5a9ecf4d7a2a6404644ccd21dc79bf1dd88efc4b0c282a2e20482632d9a16"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 354,
+      "sha256": "64291af3df10568e53ad71dc13bb37f726814277588e9910b04e8cbd85687a6a"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4173,
+      "sha256": "01bb3032e06f327c5cd8be93e91dd4b7ae6b0d66e5b1191bf1953c5bed6a17e7"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 882,
+      "sha256": "62c8044546049670a785923b80bd633850acf6e741d51fdd24f3ab9281734a0f"
+    }
+  ],
+  "runtimeDependencies": []
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000032",
+  "slug": "border-colors",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/border-colors/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "a7d0c55d9a9c9687f06b96fbb915fe5cf08e7fdb74c4ea2967aa0588935c9a5b"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 6390,
+      "sha256": "2e789b53f2dd3705c09fda7e138a0ba9cbf23fe1191661eb0382c2bab1813836"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 428,
+      "sha256": "b5a86ef03c74a06c58ddb07011f9c24b0c6544acf62de966394f5373a4a99e79"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3310,
+      "sha256": "fc728fae4422fd91c3357b79c934d3c28567a4074084758a5efb3c19dadb9bf5"
+    },
+    {
+      "path": "rules.mjs",
+      "bytes": 1706,
+      "sha256": "c9a94cfa8e1cb69b34718887656c4fafe60d595b04052afae37a2f365bd52d1d"
+    },
+    {
+      "path": "three/LICENSE",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "three/three.core.js",
+      "bytes": 1458113,
+      "sha256": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6"
+    },
+    {
+      "path": "three/three.module.js",
+      "bytes": 662772,
+      "sha256": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea"
+    }
+  ],
+  "runtimeDependencies": []
+}

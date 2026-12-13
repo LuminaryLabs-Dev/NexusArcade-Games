@@ -16,6 +16,5 @@
     "Escape: pause",
     "M: mute",
     "Pointer / touch: on-screen controls"
-  ],
-  "registryPending": true
+  ]
 }

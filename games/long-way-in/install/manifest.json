@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000060",
+  "slug": "long-way-in",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/long-way-in/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "99c3d7ed25addaac65136ef2f1f40f801abad2b281cea90c8cc70d1985ef3b74"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 3140,
+      "sha256": "3071cdb053d4a89ec8b1aea6981a8f6ba31e397f760fec69ed2d7eb96890b6b2"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 349,
+      "sha256": "c37684a2514a6d91691ac902395a878093d0560fd1ec742e3f12d65aee9ddf84"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3538,
+      "sha256": "aa592c6b7c765cee797d5c227e00cd849a38b1f37eccc49e5e2c6785f03ca990"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1471,
+      "sha256": "b1363276eac11817fa0d2cfd9a4982c82c1b81ed31983c397455c221e0c45e81"
+    }
+  ],
+  "runtimeDependencies": []
+}

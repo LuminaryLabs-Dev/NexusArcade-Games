@@ -311,6 +311,45 @@
       "manifestPath": "registry/games/NXA-000017.json"
     },
     {
+      "id": "NXA-000018",
+      "slug": "springjack-express",
+      "title": "Springjack Express",
+      "description": "Time a spring-powered launch, bounce off clockwork critters, slam into combo chains and deliver an urgent parcel before the five-minute festival closes.",
+      "genre": "Momentum Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 18,
+      "controls": [
+        "Space: launch or slam",
+        "A / D or arrows: steer",
+        "Escape: pause",
+        "M: mute",
+        "Pointer / touch: on-screen controls"
+      ],
+      "manifestPath": "registry/games/NXA-000018.json"
+    },
+    {
+      "id": "NXA-000019",
+      "slug": "cargo-crush",
+      "title": "Cargo Crush",
+      "description": "Break industrial supply containers, evade security strikes and bank as much cargo as possible in a five-minute salvage shift.",
+      "genre": "Arcade Salvage / Resource Logistics",
+      "version": "0.3.1",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 19,
+      "controls": [
+        "WASD / arrows: move",
+        "Mouse / hold click: aim and cut",
+        "Space: auto-target",
+        "1–3: upgrade",
+        "Escape: pause",
+        "Pointer / touch: menu and movement controls"
+      ],
+      "manifestPath": "registry/games/NXA-000019.json"
+    },
+    {
       "id": "NXA-000020",
       "slug": "slip-cast-firing-line",
       "title": "Slip Cast: Firing Line",
@@ -434,6 +473,1086 @@
       ],
       "manifestPath": "registry/games/NXA-000026.json",
       "entry": "game.nexus"
+    },
+    {
+      "id": "NXA-000027",
+      "slug": "after-you",
+      "title": "After You",
+      "description": "Record one bakery tray, then drive the other and hold the gate for your past self.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 27,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000027.json"
+    },
+    {
+      "id": "NXA-000028",
+      "slug": "back-it-in",
+      "title": "Back It In",
+      "description": "Guide an articulated cart and trailer into a tight loading bay.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 28,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000028.json"
+    },
+    {
+      "id": "NXA-000029",
+      "slug": "bellows-child",
+      "title": "Bellows Child",
+      "description": "Hold to breathe, then release just enough air to fit through each arch.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 29,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000029.json"
+    },
+    {
+      "id": "NXA-000030",
+      "slug": "between-the-posts",
+      "title": "Between the Posts",
+      "description": "Look from two stones and roll a marble past both rows of obstacles.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 30,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000030.json"
+    },
+    {
+      "id": "NXA-000031",
+      "slug": "blank-space-slides",
+      "title": "Blank Space Slides",
+      "description": "Pull connected holes to shuffle three painted tiles into their slots.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 31,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000031.json"
+    },
+    {
+      "id": "NXA-000032",
+      "slug": "border-colors",
+      "title": "Border Colors",
+      "description": "Match treaty borders and split feuding districts to solve two tabletop maps.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 32,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000032.json"
+    },
+    {
+      "id": "NXA-000033",
+      "slug": "borrowed-friction-tray",
+      "title": "Borrowed Friction Tray",
+      "description": "Split one mat’s grip between two loads, then brake them into downhill bays.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 33,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000033.json"
+    },
+    {
+      "id": "NXA-000034",
+      "slug": "brake-baton",
+      "title": "Brake Baton",
+      "description": "Arrange scooter passes and use the only brake to get all three riders downhill.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 34,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000034.json"
+    },
+    {
+      "id": "NXA-000035",
+      "slug": "brake-trail",
+      "title": "Brake Trail",
+      "description": "Paint three brake patches ahead of a cart racing toward sharp turns.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 35,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000035.json"
+    },
+    {
+      "id": "NXA-000036",
+      "slug": "bridge-or-ferry",
+      "title": "Bridge or Ferry",
+      "description": "Read the tide and build a bridge or ferry both crates without spending timber.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 36,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000036.json"
+    },
+    {
+      "id": "NXA-000037",
+      "slug": "canopy-catch",
+      "title": "Canopy Catch",
+      "description": "Catch snow in a cloth canopy and tip it into two baskets before thaw.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 37,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000037.json"
+    },
+    {
+      "id": "NXA-000038",
+      "slug": "catch-a-rung",
+      "title": "Catch a Rung",
+      "description": "Pump a pendulum swing and transfer to two rungs without dropping.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 38,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000038.json"
+    },
+    {
+      "id": "NXA-000039",
+      "slug": "chosen-solid",
+      "title": "Chosen Solid",
+      "description": "Jump across a gantry by making the next beam solid before you land.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 39,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000039.json"
+    },
+    {
+      "id": "NXA-000040",
+      "slug": "clutch-plate",
+      "title": "Clutch Plate",
+      "description": "Hold the outer ring while the inner plate turns, then seat both notches under the pin.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 40,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000040.json"
+    },
+    {
+      "id": "NXA-000041",
+      "slug": "cold-corners",
+      "title": "Cold Corners",
+      "description": "Move or wait to keep all three crates cold enough for pickup.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 41,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000041.json"
+    },
+    {
+      "id": "NXA-000042",
+      "slug": "crosswind-hall",
+      "title": "Crosswind Hall",
+      "description": "Trade speed for lift and fly a glider through three gates in shifting air.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 42,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000042.json"
+    },
+    {
+      "id": "NXA-000043",
+      "slug": "debris-boom",
+      "title": "Debris Boom",
+      "description": "Tilt a floating boom to separate timber and marker floats.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 43,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000043.json"
+    },
+    {
+      "id": "NXA-000044",
+      "slug": "delicate-bell",
+      "title": "Delicate Bell",
+      "description": "Balance a goat’s bell to carry a sleeping kid over six mountain ledges.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 44,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000044.json"
+    },
+    {
+      "id": "NXA-000045",
+      "slug": "draft-rider",
+      "title": "Draft Rider",
+      "description": "Ride in the slipstream, dodge cobbles, and sprint past the leader.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 45,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000045.json"
+    },
+    {
+      "id": "NXA-000046",
+      "slug": "excavation-shade",
+      "title": "Excavation Shade",
+      "description": "Turn a lamp and slide a shade to photograph three tool cuts on four frames.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 46,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000046.json"
+    },
+    {
+      "id": "NXA-000047",
+      "slug": "false-compass",
+      "title": "False Compass",
+      "description": "Rotate one crew’s misoriented report so all three survey trails reach marked sites.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 47,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000047.json"
+    },
+    {
+      "id": "NXA-000048",
+      "slug": "feed-ring",
+      "title": "Feed Ring",
+      "description": "Lead three fish through a reef gap with a lure that can get too far ahead.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 48,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000048.json"
+    },
+    {
+      "id": "NXA-000049",
+      "slug": "fossil-stride",
+      "title": "Fossil Stride",
+      "description": "Borrow different strides to cross gaps before your tread wears out.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 49,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000049.json"
+    },
+    {
+      "id": "NXA-000050",
+      "slug": "frame-hold",
+      "title": "Frame Hold",
+      "description": "Slide a brass time window to freeze one train and clear the crossing for the other.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 50,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000050.json"
+    },
+    {
+      "id": "NXA-000051",
+      "slug": "hem-line",
+      "title": "Hem Line",
+      "description": "Steer moving cloth under the needle and slow down just for the sharp turns.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 51,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000051.json"
+    },
+    {
+      "id": "NXA-000052",
+      "slug": "hinge-light",
+      "title": "Hinge Light",
+      "description": "Turn three shutters until their shadows fit two different walls at once.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 52,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000052.json"
+    },
+    {
+      "id": "NXA-000053",
+      "slug": "inside-line",
+      "title": "Inside Line",
+      "description": "Pump up a bowl wall, land your line, then bank the points at the stripe.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 53,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000053.json"
+    },
+    {
+      "id": "NXA-000054",
+      "slug": "knock-twice",
+      "title": "Knock Twice",
+      "description": "Compare high and low echoes to find the hollow panel.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 54,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000054.json"
+    },
+    {
+      "id": "NXA-000055",
+      "slug": "latch-step",
+      "title": "Latch Step",
+      "description": "Trade weight between two suction cups and climb the glass before a weak pad gives way.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 55,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000055.json"
+    },
+    {
+      "id": "NXA-000056",
+      "slug": "lighthouse-footpath",
+      "title": "Lighthouse Footpath",
+      "description": "Light shore beacons to change the bridges without cutting off your route.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 56,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000056.json"
+    },
+    {
+      "id": "NXA-000057",
+      "slug": "lodestone-lull",
+      "title": "Lodestone Lull",
+      "description": "Carry a swinging ceramic egg through iron ruins and settle it into the nest.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 57,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000057.json"
+    },
+    {
+      "id": "NXA-000058",
+      "slug": "log-roll-courtesy",
+      "title": "Log Roll Courtesy",
+      "description": "Outlast a rival on a rolling log using countersteps, crouches and hops.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 58,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000058.json"
+    },
+    {
+      "id": "NXA-000059",
+      "slug": "long-pour",
+      "title": "Long Pour",
+      "description": "Release early so the last drops land both glasses on their marks.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 59,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000059.json"
+    },
+    {
+      "id": "NXA-000060",
+      "slug": "long-way-in",
+      "title": "Long Way In",
+      "description": "Turn a rigid bench through two tight doorframes and park it in the delivery bay.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 60,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000060.json"
+    },
+    {
+      "id": "NXA-000061",
+      "slug": "loose-change",
+      "title": "Loose Change",
+      "description": "Race a puck across seeded junctions. Score for five minutes, then keep riding.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 61,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000061.json"
+    },
+    {
+      "id": "NXA-000062",
+      "slug": "low-water",
+      "title": "Low Water",
+      "description": "Share one pump across three districts. Anticipate demand without draining their tanks.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 62,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000062.json"
+    },
+    {
+      "id": "NXA-000063",
+      "slug": "map-on-a-kite",
+      "title": "Map on a Kite",
+      "description": "Run and reel a kite through three survey rings before landing it on the striped cloth.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 63,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000063.json"
+    },
+    {
+      "id": "NXA-000064",
+      "slug": "mirror-escort-coach",
+      "title": "Mirror Escort Coach",
+      "description": "Angle two mirrors to guide a passenger coach around three courtyard corners.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 64,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000064.json"
+    },
+    {
+      "id": "NXA-000065",
+      "slug": "moles-first-snowman",
+      "title": "The Mole’s First Snowman",
+      "description": "Pack a standing snowman from beneath the surface and decide when it is safe to peek.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 65,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000065.json"
+    },
+    {
+      "id": "NXA-000066",
+      "slug": "moving-horizon",
+      "title": "Moving Horizon",
+      "description": "Fly a dragonfly through three reed gaps using near and far views that update at different speeds.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 66,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000066.json"
+    },
+    {
+      "id": "NXA-000067",
+      "slug": "night-index",
+      "title": "Night Index: Switch 04",
+      "description": "Route parcels from the Desk, then switch to the Aisle to clear jams.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 67,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000067.json"
+    },
+    {
+      "id": "NXA-000068",
+      "slug": "one-bounce",
+      "title": "One Bounce",
+      "description": "Scoop up the jacks and catch the ball after a single bounce.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 68,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000068.json"
+    },
+    {
+      "id": "NXA-000069",
+      "slug": "one-liar",
+      "title": "One Liar",
+      "description": "Arrange five lost objects and decide which witness got it wrong.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 69,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000069.json"
+    },
+    {
+      "id": "NXA-000070",
+      "slug": "out-of-plumb",
+      "title": "Out of Plumb",
+      "description": "Raise twin hoists, tip the deck, and roll a crate onto a matching shelf.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 70,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000070.json"
+    },
+    {
+      "id": "NXA-000071",
+      "slug": "package-breath",
+      "title": "Package Breath",
+      "description": "Vent a swelling parcel to fit through three sorting gauges before it bursts.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 71,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000071.json"
+    },
+    {
+      "id": "NXA-000072",
+      "slug": "panning-shot",
+      "title": "Panning Shot",
+      "description": "Match a cyclist’s speed to capture two sharp photos as they ride.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 72,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000072.json"
+    },
+    {
+      "id": "NXA-000073",
+      "slug": "print-run",
+      "title": "Print Run",
+      "description": "Align two ink stencils and dry the first layer before printing the overlap.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 73,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000073.json"
+    },
+    {
+      "id": "NXA-000074",
+      "slug": "pulse-freight",
+      "title": "Pulse Freight",
+      "description": "Pulse a shared conveyor without overshooting three cargo chutes.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 74,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000074.json"
+    },
+    {
+      "id": "NXA-000075",
+      "slug": "quietly-outnumbered",
+      "title": "Quietly Outnumbered",
+      "description": "Sneak past two sweeping toy spotlights with one wind-up distraction.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 75,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000075.json"
+    },
+    {
+      "id": "NXA-000076",
+      "slug": "ramp-or-roof",
+      "title": "Ramp or Roof",
+      "description": "Turn a hinged panel into a ramp or shelter to get two carts through the rain.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 76,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000076.json"
+    },
+    {
+      "id": "NXA-000077",
+      "slug": "satin-maze",
+      "title": "Satin Maze",
+      "description": "Brush the grain and guide a bead across patchwork seams without bunching the cloth.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 77,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000077.json"
+    },
+    {
+      "id": "NXA-000078",
+      "slug": "scree-sieve",
+      "title": "Scree Sieve",
+      "description": "Tap and knock two stacked sieves to separate a rock, grit and fragile fines.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 78,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000078.json"
+    },
+    {
+      "id": "NXA-000079",
+      "slug": "second-clock",
+      "title": "Second Clock",
+      "description": "Hold clockwork lifts in place with your weight and jump across a ravine.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 79,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000079.json"
+    },
+    {
+      "id": "NXA-000080",
+      "slug": "second-spoon",
+      "title": "Second Spoon",
+      "description": "Balance three orders with two weights and wait for the beam to settle.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 80,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000080.json"
+    },
+    {
+      "id": "NXA-000081",
+      "slug": "sideband",
+      "title": "Sideband",
+      "description": "Tune a wandering signal and narrow the filter to recover three symbols.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 81,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000081.json"
+    },
+    {
+      "id": "NXA-000082",
+      "slug": "sigh-sail",
+      "title": "Sigh Sail",
+      "description": "Inflate different paper folds to steer a boat through reeds to the moon’s reflection.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 82,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000082.json"
+    },
+    {
+      "id": "NXA-000083",
+      "slug": "slip-cast",
+      "title": "Slip Cast",
+      "description": "Curl a stone past a guard, sweep for speed, and settle inside the house.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 83,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000083.json"
+    },
+    {
+      "id": "NXA-000084",
+      "slug": "spill-kit",
+      "title": "Spill Kit",
+      "description": "Tilt the tray to fill the matching drain without losing the plate.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 84,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000084.json"
+    },
+    {
+      "id": "NXA-000085",
+      "slug": "spin-dry",
+      "title": "Spin Dry",
+      "description": "Move wet bundles around the drum so the washer can reach speed without shaking.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 85,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000085.json"
+    },
+    {
+      "id": "NXA-000086",
+      "slug": "spool-cut",
+      "title": "Spool Cut",
+      "description": "Steer a sewing shuttle, feed thread through tight turns, and cut a taut seam.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 86,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000086.json"
+    },
+    {
+      "id": "NXA-000087",
+      "slug": "stand-up",
+      "title": "Stand Up",
+      "description": "Flip a bottle onto three shelves, changing reach and spin to land upright.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 87,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000087.json"
+    },
+    {
+      "id": "NXA-000088",
+      "slug": "swap-weight",
+      "title": "Swap Weight",
+      "description": "Trade the weight of touching parcels so each can reach its own dock.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 88,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000088.json"
+    },
+    {
+      "id": "NXA-000089",
+      "slug": "third-bell",
+      "title": "Third Bell",
+      "description": "Pull and release foundry bell ropes on the beat while the bells swing back into place.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 89,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000089.json"
+    },
+    {
+      "id": "NXA-000090",
+      "slug": "thumb-pass",
+      "title": "Thumb Pass",
+      "description": "Keep a spinning pen balanced through three finger transfers.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 90,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000090.json"
+    },
+    {
+      "id": "NXA-000091",
+      "slug": "tolerance-stack",
+      "title": "Tolerance Stack",
+      "description": "Flip crooked shims to assemble a stack that hits both gauge marks.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 91,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000091.json"
+    },
+    {
+      "id": "NXA-000092",
+      "slug": "warm-start",
+      "title": "Warm Start",
+      "description": "Sequence jobs around the machine’s heat. A cut can open up the next job or leave it too hot.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 92,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000092.json"
+    },
+    {
+      "id": "NXA-000093",
+      "slug": "wave-hello",
+      "title": "Wave Hello",
+      "description": "Send a crest and trough down one channel to strike two bell brackets.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 93,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000093.json"
+    },
+    {
+      "id": "NXA-000094",
+      "slug": "weatherbox-run",
+      "title": "Weatherbox Run",
+      "description": "Cross the current and hoist three rooftop boxes before the flood catches your skiff.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 94,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000094.json"
+    },
+    {
+      "id": "NXA-000095",
+      "slug": "wet-paint",
+      "title": "Wet Paint",
+      "description": "Roll across clean tiles and stay off the wet ones to open the next bay.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 95,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000095.json"
+    },
+    {
+      "id": "NXA-000096",
+      "slug": "wind-up-relay",
+      "title": "Wind-Up Relay",
+      "description": "Power two belts from one flywheel and let both tins coast into their bays.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 96,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000096.json"
+    },
+    {
+      "id": "NXA-000097",
+      "slug": "window-swing",
+      "title": "Window Swing",
+      "description": "Steer a hanging cradle, settle beside three windows, and seal them before the shift ends.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 97,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000097.json"
+    },
+    {
+      "id": "NXA-000098",
+      "slug": "wormhole-map",
+      "title": "Wormhole Map",
+      "description": "Slide and turn two torn leaves against a light table to recover a hidden crossing.",
+      "genre": "Arcade",
+      "version": "0.1.0",
+      "status": "prototype",
+      "featured": false,
+      "sortOrder": 98,
+      "controls": [
+        "See in-game controls"
+      ],
+      "manifestPath": "registry/games/NXA-000098.json"
     }
   ]
 }

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000053",
+  "slug": "inside-line",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/inside-line/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "b25307c8417611cedde66af6a8ec442e344d28649838e2f46e8a58f2538aebbc"
+    },
+    {
+      "path": "engine.mjs",
+      "bytes": 1804041,
+      "sha256": "0963a807820a59695bcb68979b9c5d105a12b3bcc2671ffdb078926cf8e8e907"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 847,
+      "sha256": "5faa4cfc1b5641a8fee34e43919c1a1abc0812366260bafc392bfd0a7c36597d"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1064,
+      "sha256": "29fc92e6c0cd364b0badb78548b69914438756193047e1b0256ed57fc018582a"
+    },
+    {
+      "path": "NEXUSENGINE-LICENSE",
+      "bytes": 1070,
+      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
+    },
+    {
+      "path": "play.mjs",
+      "bytes": 1837,
+      "sha256": "47163b94c74c04b44287e6114aab508167ba1e7e01cbd7a6a562d842de1e264d"
+    },
+    {
+      "path": "scene.json.gz",
+      "bytes": 68441,
+      "sha256": "86b6431adb9a5d19cd0b8008a1da878ae1fc8c81e9a443985f4442b8aacb42d6"
+    },
+    {
+      "path": "score-runtime/arcade-score-engine-kit.mjs",
+      "bytes": 5102,
+      "sha256": "6e51f87f6d7f5a54b6e7f389708669e3e19865f81cdd3395ac20f2eddd1ecdaa"
+    },
+    {
+      "path": "score-runtime/base.css",
+      "bytes": 8979,
+      "sha256": "7e53bd3689763c1e297fad166cff2afdb450b090165cca55add0f5a3cb5c489c"
+    },
+    {
+      "path": "score-runtime/play.css",
+      "bytes": 5434,
+      "sha256": "aced654ef6e657a7f0736d2e677ba54e15f341d10f009a673ca09647e5ef509c"
+    },
+    {
+      "path": "score-runtime/score-host-legacy.mjs",
+      "bytes": 18412,
+      "sha256": "3c698cd08f3952f4470fd017d22ca35521b1d4c1f36c057e153edc4e07ecdc01"
+    },
+    {
+      "path": "score-runtime/score-host.mjs",
+      "bytes": 29896,
+      "sha256": "c294f37840eaa48c62bd1eda0359c8277d9dfe651111d56086707bde2cc16a6c"
+    },
+    {
+      "path": "score-runtime/score-mechanics/inside-line.mjs",
+      "bytes": 14125,
+      "sha256": "8045a7cd8ac1dcc441db66dc58b6186a4262c2f234e0744618230b9f83a75ee9"
+    },
+    {
+      "path": "score-runtime/score-mechanics/loose-change.mjs",
+      "bytes": 16098,
+      "sha256": "bd3e01a6a431580194cf2c249754abe935aae2b8891c0488c871af4078084888"
+    },
+    {
+      "path": "score-runtime/score-mechanics/spill-kit.mjs",
+      "bytes": 20332,
+      "sha256": "014e1d3468baa38dbfe61666a93a573163ac59dc6ba91b17e5ab1fe8b1b2875c"
+    },
+    {
+      "path": "score-runtime/score-mechanics/third-bell.mjs",
+      "bytes": 23047,
+      "sha256": "ddcf6f1a9aca0487dae99f1d092ccde2cbbcea8b0e8865a58049fa0a2bd77896"
+    },
+    {
+      "path": "score-runtime/score-mechanics/wet-paint.mjs",
+      "bytes": 19543,
+      "sha256": "e4b85c64291aad18e469d14f6c40b4f079ec63dc4d69661e8433b21ca1d492f3"
+    }
+  ],
+  "runtimeDependencies": []
+}

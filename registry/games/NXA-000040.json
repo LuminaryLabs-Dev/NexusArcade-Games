@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000040",
+  "slug": "clutch-plate",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "bb76bb8aaa721950116bba3cb76760a1c86122d3",
+    "basePath": "games/clutch-plate/build"
+  },
+  "files": [
+    {
+      "path": "bridge.mjs",
+      "bytes": 1446,
+      "sha256": "0c0e78a8f3be5a1bb2bee1b6b1efc81767840f863d60cf0dbc6f79bbe151fd69"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 103,
+      "sha256": "dad0ae1dde47730abba041f83adeae8b7b0a699af99e275fc4fb98e1aa2901f7"
+    },
+    {
+      "path": "game.mjs",
+      "bytes": 5657,
+      "sha256": "760c37caf94eaf2c62dfb817ec748c12d82fde28317f9db7781f223f89069109"
+    },
+    {
+      "path": "game.nexus",
+      "bytes": 350,
+      "sha256": "ea33d155463c8480baa94c21a7034ac9e283be9fe4fd41ddabe931befd1277f1"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2141,
+      "sha256": "708f535dc4a3a095df07f88f3f8aa1e8ce53cfe99f6d2c47bb6a5c55b734d7b9"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 1041,
+      "sha256": "a5138499255946ffb0943ce16bd7ad30b87eedfcd837a2aa8665a39417fd21c0"
+    }
+  ],
+  "runtimeDependencies": []
+}
