@@ -5,7 +5,7 @@
   "description": "Share one pump across three districts. Anticipate demand without draining their tanks.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "entry": "game.nexus",
   "offlineReady": true,
   "runtimeDependencies": [],

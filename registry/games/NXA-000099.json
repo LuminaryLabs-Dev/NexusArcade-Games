@@ -2,15 +2,20 @@
   "schemaVersion": 1,
   "id": "NXA-000099",
   "slug": "orbit-swap",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
+    "ref": "4209c10c628471a60507428effd33a31666ed266",
     "basePath": "games/orbit-swap/build"
   },
   "files": [
+    {
+      "path": "NEXUSENGINE-LICENSE",
+      "bytes": 1070,
+      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
+    },
     {
       "path": "engine.mjs",
       "bytes": 1804041,
@@ -24,17 +29,12 @@
     {
       "path": "game.nexus",
       "bytes": 556,
-      "sha256": "3fd7fe3b490dfd040c33bcefff3fa65d98916bb60f1f6d754946db7599e4aec8"
+      "sha256": "3e197ac731dcceb4a8b13013f05ba37e16fd841edf9b7a108e2157d82200cf08"
     },
     {
       "path": "main.scene.json",
-      "bytes": 795,
-      "sha256": "104a463645f55d7534e53c9e8faff30a169a7690c604792adc2860eaa0ab6a77"
-    },
-    {
-      "path": "NEXUSENGINE-LICENSE",
-      "bytes": 1070,
-      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
+      "bytes": 1615,
+      "sha256": "62033b1efe677e83d7806778348c441c854926a664d9c68e2b162ebf018d1514"
     },
     {
       "path": "score.mjs",
