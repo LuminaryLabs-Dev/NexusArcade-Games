@@ -1,0 +1,20 @@
+{
+  "id": "NXA-000024",
+  "title": "Scene Change",
+  "slug": "scene-change",
+  "description": "Run the wings of a miniature theatre. Weave backstage, time the curtains or chase moving spotlights. Bring four cues to the gold callboard before the next act.",
+  "genre": "Arcade / Precision traversal",
+  "status": "playable",
+  "version": "0.2.0",
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ],
+  "controls": [
+    "Arrows / WASD steer",
+    "Space selects or pauses",
+    "R restarts"
+  ],
+  "sortOrder": 24
+}

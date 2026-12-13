@@ -1,2 +1,4 @@
-# Scene Change native authoring package
-The fly-loft source and backstage route are in author.mjs. Editable Blender source and the exact authored stagehouse export are in models/. In an isolated work copy of source/, create generated/, set NEXUS_ENGINE_ROOT to the verified NexusEngine checkout pinned at 491677d17082ef5567eb3368b629e4f5b2468bfd, and run node author.mjs. The recipe emits fresh internal IDs; no regeneration changes the release build/ bytes. The exact independently tested build is kept separate. Review the definition and preserve both successful routes: moving flats and backstage cues.
+# Scene Change • Encore
+Rebuild with node source/encore.mjs /path/to/v0.1.0/build from games/scene-change at aa7771b15a532d9d6d9cc03dfd63b7549415c534. Both inputs are hash checked.
+
+On each act carry at least four points to the gold callboard. Take four backstage cues, alternate sides through the curtains, or intercept two moving spotlights. For extra score time a third moving catch. Race the changing director call over a five-minute show, choose two crew upgrades and chase a 160-point ovation. The native console runs one act. Compatible Arcade hosts supply the larger timed session.
