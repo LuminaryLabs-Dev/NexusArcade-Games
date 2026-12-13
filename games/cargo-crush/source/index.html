@@ -57,7 +57,7 @@ function advance(s,elapsed,input={}){let remain=Number.isFinite(elapsed)?Math.ma
 const resultRank=s=>s.banked>=600?'FOREMAN':s.banked>=CONTRACT?'SHIFT LEAD':s.banked>=180?'OPERATOR':'TRAINEE';
 const timeText=t=>`${Math.floor(Math.max(0,Math.ceil(t))/60)}:${String(Math.ceil(Math.max(0,t))%60).padStart(2,'0')}`;
 
-return {W,DOCK,BRANCHES,TYPES,stats,makeState,takeEvents,start,command,upgrade,nearestTarget,advance,resultRank,timeText};
+return {W,H,CONTRACT,DOCK,BRANCHES,TYPES,stats,makeState,takeEvents,start,command,upgrade,nearestTarget,advance,resultRank,timeText};
 })();
 const effects=(()=>{
 // Authored, renderer-independent particle recipe. +Y up, metres, seconds.
@@ -287,7 +287,7 @@ function overlay(c,s,view,images){c.fillStyle='#121711d9';c.fillRect(0,0,VIEW_W,
  for(const b of buttons(s))button(c,b,view.hover);}
 function render(c,s,v,images={},view={}){if(isSpatialMenu(s)){renderSpatialMenu(c,s,v.menu??(v.menu=createMenu()),images,view);return;}background(c);hud(c,s);arena(c,s,v,images,view);upgradePanel(c,s);footer(c,s);if(s.mode!=='play')overlay(c,s,view,images);}
 
-return {VIEW_W,newPresentation,updatePresentation,buttons,buttonAt,render};
+return {VIEW_W,VIEW_H,ARENA,newPresentation,updatePresentation,buttons,buttonAt,render};
 })();
 const app=(()=>{
 const {isSpatialMenu,resetMenu,menuPointer,menuLeave,stepMenu,menuAction,menuNavigate,menuSelected}=menuModule;

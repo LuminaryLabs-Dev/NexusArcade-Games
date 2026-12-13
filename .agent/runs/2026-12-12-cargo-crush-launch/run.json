@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "runId": "2026-12-12-cargo-crush-launch",
+  "stage": "prototype-repaired",
+  "game": "cargo-crush",
+  "nxaId": "NXA-000019",
+  "ideaId": null,
+  "baseCommit": "39d74e1559106a59fdd00818c2f89d3f7c15703c",
+  "authority": "Nexus Arcade catalog maintenance on main. No registry changes.",
+  "version": "0.3.1",
+  "originalHTML": "80f1979a928f0cc57dad6d18b8019a75c74bc3cf1ee9a693d32698ac2ead6d74",
+  "candidateHTML": "bffd931364c8dc914c25d591fe8d4a323c1571f6613ecae5db80e571d9c2b0d3",
+  "bundleSha256": "37de5f09d4b968e4286dc9bd5353550e7c8aa851426928b7187b485055bcf74e",
+  "reuse": "Game-specific packaged module boundary. No Engine, Kit or shared runtime changes. Engine conversion remains pending.",
+  "observations": [
+    "Before repair Chrome failed in floor() with a non-finite gradient height.",
+    "After assembly both source and build match byte for byte. All nine original media shards match the base commit.",
+    "Three Node regressions passed including a 300-second simulated shift and restart.",
+    "In isolated Chrome sessions, keyboard and pointer launch both reached the 1440 by 900 canvas. Keyboard movement and auto-cut collected 12 units, the dock banked 12 of 420, and pause and resume worked."
+  ],
+  "quality": "Inferred from browser interaction. The shift clock, carried units and banked total now update after launch. No human or device acceptance.",
+  "gaps": [
+    "Prototype uses Canvas 2D",
+    "No registry, Website or headset verification",
+    "No production loop completion or media credit"
+  ],
+  "nextAction": "Preserve the tested salvage loop during the 3D scene conversion."
+}
