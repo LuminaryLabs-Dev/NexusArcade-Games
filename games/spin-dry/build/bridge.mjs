@@ -20,6 +20,10 @@ try {
     case 'boot.mjs': await import('./boot.mjs'); break;
     default: throw Error('Unknown entry');
   }
+  if (window.frameElement?.classList.contains('arcade-game')) {
+    const {connectBoard} = await import('./cabinet.mjs');
+    connectBoard(document.title);
+  }
   document.documentElement.dataset.installed = scene.id;
 } catch (error) {
   const alert = document.createElement('p');

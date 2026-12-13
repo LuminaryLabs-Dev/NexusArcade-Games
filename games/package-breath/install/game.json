@@ -5,7 +5,7 @@
   "description": "Vent a swelling parcel to fit through three sorting gauges before it bursts.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "runtimeDependencies": [],

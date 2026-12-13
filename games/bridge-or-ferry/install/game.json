@@ -5,7 +5,7 @@
   "description": "Read the tide and build a bridge or ferry both crates without spending timber.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "runtimeDependencies": [],

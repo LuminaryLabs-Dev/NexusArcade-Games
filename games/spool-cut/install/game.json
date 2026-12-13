@@ -5,7 +5,7 @@
   "description": "Steer a sewing shuttle, feed thread through tight turns, and cut a taut seam.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "runtimeDependencies": [],

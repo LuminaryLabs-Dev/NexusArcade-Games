@@ -1,13 +1,15 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000068",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "startScene": "browser.json",
   "scenes": [
     "browser.json"
   ],
   "assets": [
     "bridge.mjs",
+    "cabinet.mjs",
+    "cover.jpg",
     "game.mjs",
     "index.html",
     "model.mjs"
@@ -15,6 +17,11 @@
   "requiredCapabilities": [
     "browser-module"
   ],
-  "saveNamespace": "nexus-arcade:one-bounce",
-  "inputActions": []
+  "saveNamespace": "nexus-arcade:one-bounce:v1",
+  "inputActions": [
+    "move",
+    "primary",
+    "confirm",
+    "select-action"
+  ]
 }

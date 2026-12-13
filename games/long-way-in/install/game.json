@@ -5,7 +5,7 @@
   "description": "Turn a rigid bench through two tight doorframes and park it in the delivery bay.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "runtimeDependencies": [],

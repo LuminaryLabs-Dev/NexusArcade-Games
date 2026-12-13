@@ -5,7 +5,7 @@
   "description": "Split one mat’s grip between two loads, then brake them into downhill bays.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "runtimeDependencies": [],

@@ -5,7 +5,7 @@
   "description": "Slide and turn two torn leaves against a light table to recover a hidden crossing.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "runtimeDependencies": [],

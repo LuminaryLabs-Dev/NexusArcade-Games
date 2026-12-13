@@ -5,7 +5,7 @@
   "description": "Turn a lamp and slide a shade to photograph three tool cuts on four frames.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "runtimeDependencies": [],

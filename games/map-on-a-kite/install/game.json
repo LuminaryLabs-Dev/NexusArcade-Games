@@ -5,7 +5,7 @@
   "description": "Run and reel a kite through three survey rings before landing it on the striped cloth.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "runtimeDependencies": [],

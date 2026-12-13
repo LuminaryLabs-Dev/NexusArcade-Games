@@ -5,7 +5,7 @@
   "description": "Balance three orders with two weights and wait for the beam to settle.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "runtimeDependencies": [],

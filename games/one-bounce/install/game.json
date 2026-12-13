@@ -5,7 +5,7 @@
   "description": "Scoop up the jacks and catch the ball after a single bounce.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "runtimeDependencies": [],

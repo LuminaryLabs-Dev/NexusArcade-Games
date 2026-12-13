@@ -5,7 +5,7 @@
   "description": "Arrange scooter passes and use the only brake to get all three riders downhill.",
   "genre": "Arcade",
   "status": "prototype",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "index.html",
   "offlineReady": true,
   "runtimeDependencies": [],
