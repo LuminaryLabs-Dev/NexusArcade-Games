@@ -1,1 +1,812 @@
-{"format":"nexus-arcade.interface/1","id":"NXA-000016","version":"0.1.1","interface":{"root":{"lang":"en"},"head":["head",{},[["meta",{"charset":"utf-8"},[],0],["meta",{"name":"viewport","content":"width=device-width,initial-scale=1,viewport-fit=cover"},[],0],["meta",{"name":"theme-color","content":"#153a44"},[],0],["title",{},["Rooftop Rescue"],0],["link",{"rel":"stylesheet","href":"./style.css"},[],0]],0],"body":["body",{},[["main",{"id":"game","aria-label":"Rooftop Rescue flight game"},["\n  ",["header",{},[["div",{},[["span",{"class":"eyebrow"},["HARBOR CITY · EMERGENCY DISPATCH"],0],["h1",{},["Rooftop Rescue"],0]],0],["div",{"class":"stats"},[["div",{},[["small",{},["EVACUATION"],0],["b",{"id":"time"},["5:00"],0]],0],["div",{},[["small",{},["FUEL"],0],["progress",{"id":"fuel","max":"100","value":"100"},[],0],["b",{"id":"fuelText"},["100%"],0]],0],["div",{},[["small",{},["AIRCRAFT"],0],["progress",{"id":"hull","max":"100","value":"100"},[],0],["b",{"id":"hullText"},["100%"],0]],0],["div",{},[["small",{},["ON BOARD"],0],["b",{},[["span",{"id":"cargo"},["0"],0],"/3"],0]],0],["div",{},[["small",{},["DELIVERED"],0],["b",{"id":"delivered"},["0 / 10"],0]],0],["button",{"id":"pause"},["Pause"],0]],0]],0],"\n  ",["section",{"class":"scene"},[["canvas",{"id":"sky","aria-label":"Side view of aircraft approaching city rooftops","role":"img"},[],0],["div",{"class":"scene-status"},[["span",{"id":"notice","role":"status","aria-live":"polite"},["Preparing flight…"],0],["span",{"id":"engineState"},["Loading NexusEngine Authoring…"],0]],0],["div",{"class":"wind"},[["small",{},["WIND"],0],["strong",{"id":"wind"},["0"],0],["span",{},["→"],0]],0]],0],"\n  ",["section",{"class":"mission"},[["div",{"class":"mission-head"},[["div",{},[["span",{"class":"eyebrow"},["RESCUE ROUTE"],0],["h2",{},["City rooftops"],0]],0],["div",{"class":"totals"},[["b",{"id":"saved"},["0"],0],["small",{},["RESCUED"],0],["b",{"id":"score"},["0"],0],["small",{},["POINTS"],0]],0]],0],["div",{"id":"routes","class":"routes"},[],0],["p",{"class":"hint","id":"landingHint"},["Land gently on a roof to pick up survivors. Keep your forward speed up to glide between buildings."],0]],0],"\n  ",["section",{"class":"controls","aria-label":"Flight controls"},[["div",{},[["span",{"class":"eyebrow"},["PILOT THE AIRCRAFT"],0],["p",{},["← / → or A / D · move horizontally   W / ↑: powered climb   S / ↓: descend   Hold E: rescue at a rooftop · Esc: pause"],0]],0],["div",{"class":"touch"},[["button",{"data-hold":"left"},["←"],0],["button",{"data-hold":"right"},["→"],0],["button",{"data-hold":"climb"},["Climb"],0],["button",{"data-hold":"descend"},["Descend"],0],["button",{"data-hold":"rescue"},["Rescue"],0]],0]],0],"\n  ",["footer",{},[["span",{},["Glide to save fuel · passengers reduce lift · land at the marked pad to unload, refuel, and repair."],0],["span",{"id":"storage"},["Best flight is saved on this device."],0]],0],"\n"],0],"\n",["section",{"class":"overlay","id":"intro"},[["div",{"class":"modal"},[["span",{"class":"eyebrow"},["FIVE MINUTES TO CLEAR THE ROOFTOPS"],0],["h2",{},["Find the people.",["br",{},[],0],"Bring them home."],0],["p",{},["Choose any rooftop, land gently, and hold Rescue until a survivor climbs aboard. Carry up to three at a time. Return to the marked evacuation pad to unload, refuel, and repair."],0],["div",{"class":"flight-brief"},[["span",{},["W / ↑"],0]," powered climb uses fuel",["span",{},["Neutral"],0]," glide with your forward speed",["span",{},["↓ / S"],0]," controlled descent",["span",{},["At the pad"],0]," survivors deliver automatically"],0],["p",{"class":"best"},["Personal best: ",["b",{"id":"bestSaved"},["0"],0]," delivered · ",["b",{"id":"bestScore"},["0"],0]," points"],0],["button",{"id":"start","class":"primary"},["Launch rescue flight"],0]],0]],0],"\n",["section",{"class":"overlay","id":"endCard","hidden":""},[["div",{"class":"modal"},[["span",{"class":"eyebrow"},["MISSION REPORT"],0],["h2",{"id":"resultTitle"},["City cleared"],0],["p",{"id":"resultCopy"},[],0],["button",{"id":"restart","class":"primary"},["Fly another mission"],0]],0]],0],"\n","\n"],0]},"programs":[{"path":"src/app.mjs","kind":"module"}]}
+{
+  "format": "nexus-arcade.interface/1",
+  "id": "NXA-000016",
+  "version": "0.1.2",
+  "interface": {
+    "root": {
+      "lang": "en"
+    },
+    "head": [
+      "head",
+      {},
+      [
+        [
+          "meta",
+          {
+            "charset": "utf-8"
+          },
+          [],
+          0
+        ],
+        [
+          "meta",
+          {
+            "name": "viewport",
+            "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+          },
+          [],
+          0
+        ],
+        [
+          "meta",
+          {
+            "name": "theme-color",
+            "content": "#153a44"
+          },
+          [],
+          0
+        ],
+        [
+          "title",
+          {},
+          [
+            "Rooftop Rescue"
+          ],
+          0
+        ],
+        [
+          "link",
+          {
+            "rel": "stylesheet",
+            "href": "./style.css"
+          },
+          [],
+          0
+        ]
+      ],
+      0
+    ],
+    "body": [
+      "body",
+      {},
+      [
+        [
+          "main",
+          {
+            "id": "game",
+            "aria-label": "Rooftop Rescue flight game"
+          },
+          [
+            "\n  ",
+            [
+              "header",
+              {},
+              [
+                [
+                  "div",
+                  {},
+                  [
+                    [
+                      "span",
+                      {
+                        "class": "eyebrow"
+                      },
+                      [
+                        "HARBOR CITY · EMERGENCY DISPATCH"
+                      ],
+                      0
+                    ],
+                    [
+                      "h1",
+                      {},
+                      [
+                        "Rooftop Rescue"
+                      ],
+                      0
+                    ]
+                  ],
+                  0
+                ],
+                [
+                  "div",
+                  {
+                    "class": "stats"
+                  },
+                  [
+                    [
+                      "div",
+                      {},
+                      [
+                        [
+                          "small",
+                          {},
+                          [
+                            "EVACUATION"
+                          ],
+                          0
+                        ],
+                        [
+                          "b",
+                          {
+                            "id": "time"
+                          },
+                          [
+                            "5:00"
+                          ],
+                          0
+                        ]
+                      ],
+                      0
+                    ],
+                    [
+                      "div",
+                      {},
+                      [
+                        [
+                          "small",
+                          {},
+                          [
+                            "FUEL"
+                          ],
+                          0
+                        ],
+                        [
+                          "progress",
+                          {
+                            "id": "fuel",
+                            "max": "100",
+                            "value": "100"
+                          },
+                          [],
+                          0
+                        ],
+                        [
+                          "b",
+                          {
+                            "id": "fuelText"
+                          },
+                          [
+                            "100%"
+                          ],
+                          0
+                        ]
+                      ],
+                      0
+                    ],
+                    [
+                      "div",
+                      {},
+                      [
+                        [
+                          "small",
+                          {},
+                          [
+                            "AIRCRAFT"
+                          ],
+                          0
+                        ],
+                        [
+                          "progress",
+                          {
+                            "id": "hull",
+                            "max": "100",
+                            "value": "100"
+                          },
+                          [],
+                          0
+                        ],
+                        [
+                          "b",
+                          {
+                            "id": "hullText"
+                          },
+                          [
+                            "100%"
+                          ],
+                          0
+                        ]
+                      ],
+                      0
+                    ],
+                    [
+                      "div",
+                      {},
+                      [
+                        [
+                          "small",
+                          {},
+                          [
+                            "ON BOARD"
+                          ],
+                          0
+                        ],
+                        [
+                          "b",
+                          {},
+                          [
+                            [
+                              "span",
+                              {
+                                "id": "cargo"
+                              },
+                              [
+                                "0"
+                              ],
+                              0
+                            ],
+                            "/3"
+                          ],
+                          0
+                        ]
+                      ],
+                      0
+                    ],
+                    [
+                      "div",
+                      {},
+                      [
+                        [
+                          "small",
+                          {},
+                          [
+                            "DELIVERED"
+                          ],
+                          0
+                        ],
+                        [
+                          "b",
+                          {
+                            "id": "delivered"
+                          },
+                          [
+                            "0 / 10"
+                          ],
+                          0
+                        ]
+                      ],
+                      0
+                    ],
+                    [
+                      "button",
+                      {
+                        "id": "pause"
+                      },
+                      [
+                        "Pause"
+                      ],
+                      0
+                    ]
+                  ],
+                  0
+                ]
+              ],
+              0
+            ],
+            "\n  ",
+            [
+              "section",
+              {
+                "class": "scene"
+              },
+              [
+                [
+                  "canvas",
+                  {
+                    "id": "sky",
+                    "aria-label": "Side view of aircraft approaching city rooftops",
+                    "role": "img"
+                  },
+                  [],
+                  0
+                ],
+                [
+                  "div",
+                  {
+                    "class": "scene-status"
+                  },
+                  [
+                    [
+                      "span",
+                      {
+                        "id": "notice",
+                        "role": "status",
+                        "aria-live": "polite"
+                      },
+                      [
+                        "Preparing flight…"
+                      ],
+                      0
+                    ],
+                    [
+                      "span",
+                      {
+                        "id": "engineState"
+                      },
+                      [
+                        "Loading NexusEngine Authoring…"
+                      ],
+                      0
+                    ]
+                  ],
+                  0
+                ],
+                [
+                  "div",
+                  {
+                    "class": "wind"
+                  },
+                  [
+                    [
+                      "small",
+                      {},
+                      [
+                        "WIND"
+                      ],
+                      0
+                    ],
+                    [
+                      "strong",
+                      {
+                        "id": "wind"
+                      },
+                      [
+                        "0"
+                      ],
+                      0
+                    ],
+                    [
+                      "span",
+                      {},
+                      [
+                        "→"
+                      ],
+                      0
+                    ]
+                  ],
+                  0
+                ]
+              ],
+              0
+            ],
+            "\n  ",
+            [
+              "section",
+              {
+                "class": "mission"
+              },
+              [
+                [
+                  "div",
+                  {
+                    "class": "mission-head"
+                  },
+                  [
+                    [
+                      "div",
+                      {},
+                      [
+                        [
+                          "span",
+                          {
+                            "class": "eyebrow"
+                          },
+                          [
+                            "RESCUE ROUTE"
+                          ],
+                          0
+                        ],
+                        [
+                          "h2",
+                          {},
+                          [
+                            "City rooftops"
+                          ],
+                          0
+                        ]
+                      ],
+                      0
+                    ],
+                    [
+                      "div",
+                      {
+                        "class": "totals"
+                      },
+                      [
+                        [
+                          "b",
+                          {
+                            "id": "saved"
+                          },
+                          [
+                            "0"
+                          ],
+                          0
+                        ],
+                        [
+                          "small",
+                          {},
+                          [
+                            "RESCUED"
+                          ],
+                          0
+                        ],
+                        [
+                          "b",
+                          {
+                            "id": "score"
+                          },
+                          [
+                            "0"
+                          ],
+                          0
+                        ],
+                        [
+                          "small",
+                          {},
+                          [
+                            "POINTS"
+                          ],
+                          0
+                        ]
+                      ],
+                      0
+                    ]
+                  ],
+                  0
+                ],
+                [
+                  "div",
+                  {
+                    "id": "routes",
+                    "class": "routes"
+                  },
+                  [],
+                  0
+                ],
+                [
+                  "p",
+                  {
+                    "class": "hint",
+                    "id": "landingHint"
+                  },
+                  [
+                    "Land gently on a roof to pick up survivors. Keep your forward speed up to glide between buildings."
+                  ],
+                  0
+                ]
+              ],
+              0
+            ],
+            "\n  ",
+            [
+              "section",
+              {
+                "class": "controls",
+                "aria-label": "Flight controls"
+              },
+              [
+                [
+                  "div",
+                  {},
+                  [
+                    [
+                      "span",
+                      {
+                        "class": "eyebrow"
+                      },
+                      [
+                        "PILOT THE AIRCRAFT"
+                      ],
+                      0
+                    ],
+                    [
+                      "p",
+                      {},
+                      [
+                        "← / → or A / D · move horizontally   W / ↑: powered climb   S / ↓: descend   Hold E: rescue at a rooftop · Esc: pause"
+                      ],
+                      0
+                    ]
+                  ],
+                  0
+                ],
+                [
+                  "div",
+                  {
+                    "class": "touch"
+                  },
+                  [
+                    [
+                      "button",
+                      {
+                        "data-hold": "left"
+                      },
+                      [
+                        "←"
+                      ],
+                      0
+                    ],
+                    [
+                      "button",
+                      {
+                        "data-hold": "right"
+                      },
+                      [
+                        "→"
+                      ],
+                      0
+                    ],
+                    [
+                      "button",
+                      {
+                        "data-hold": "climb"
+                      },
+                      [
+                        "Climb"
+                      ],
+                      0
+                    ],
+                    [
+                      "button",
+                      {
+                        "data-hold": "descend"
+                      },
+                      [
+                        "Descend"
+                      ],
+                      0
+                    ],
+                    [
+                      "button",
+                      {
+                        "data-hold": "rescue"
+                      },
+                      [
+                        "Rescue"
+                      ],
+                      0
+                    ]
+                  ],
+                  0
+                ]
+              ],
+              0
+            ],
+            "\n  ",
+            [
+              "footer",
+              {},
+              [
+                [
+                  "span",
+                  {},
+                  [
+                    "Glide to save fuel · passengers reduce lift · land at the marked pad to unload, refuel, and repair."
+                  ],
+                  0
+                ],
+                [
+                  "span",
+                  {
+                    "id": "storage"
+                  },
+                  [
+                    "Best flight is saved on this device."
+                  ],
+                  0
+                ]
+              ],
+              0
+            ],
+            "\n"
+          ],
+          0
+        ],
+        "\n",
+        [
+          "section",
+          {
+            "class": "overlay",
+            "id": "intro"
+          },
+          [
+            [
+              "div",
+              {
+                "class": "modal"
+              },
+              [
+                [
+                  "span",
+                  {
+                    "class": "eyebrow"
+                  },
+                  [
+                    "FIVE MINUTES TO CLEAR THE ROOFTOPS"
+                  ],
+                  0
+                ],
+                [
+                  "h2",
+                  {},
+                  [
+                    "Find the people.",
+                    [
+                      "br",
+                      {},
+                      [],
+                      0
+                    ],
+                    "Bring them home."
+                  ],
+                  0
+                ],
+                [
+                  "p",
+                  {},
+                  [
+                    "Choose any rooftop, land gently, and hold Rescue until a survivor climbs aboard. Carry up to three at a time. Return to the marked evacuation pad to unload, refuel, and repair."
+                  ],
+                  0
+                ],
+                [
+                  "div",
+                  {
+                    "class": "flight-brief"
+                  },
+                  [
+                    [
+                      "span",
+                      {},
+                      [
+                        "W / ↑"
+                      ],
+                      0
+                    ],
+                    " powered climb uses fuel",
+                    [
+                      "span",
+                      {},
+                      [
+                        "Neutral"
+                      ],
+                      0
+                    ],
+                    " glide with your forward speed",
+                    [
+                      "span",
+                      {},
+                      [
+                        "↓ / S"
+                      ],
+                      0
+                    ],
+                    " controlled descent",
+                    [
+                      "span",
+                      {},
+                      [
+                        "At the pad"
+                      ],
+                      0
+                    ],
+                    " survivors deliver automatically"
+                  ],
+                  0
+                ],
+                [
+                  "p",
+                  {
+                    "class": "best"
+                  },
+                  [
+                    "Personal best: ",
+                    [
+                      "b",
+                      {
+                        "id": "bestSaved"
+                      },
+                      [
+                        "0"
+                      ],
+                      0
+                    ],
+                    " delivered · ",
+                    [
+                      "b",
+                      {
+                        "id": "bestScore"
+                      },
+                      [
+                        "0"
+                      ],
+                      0
+                    ],
+                    " points"
+                  ],
+                  0
+                ],
+                [
+                  "button",
+                  {
+                    "id": "start",
+                    "class": "primary"
+                  },
+                  [
+                    "Launch rescue flight"
+                  ],
+                  0
+                ]
+              ],
+              0
+            ]
+          ],
+          0
+        ],
+        "\n",
+        [
+          "section",
+          {
+            "class": "overlay",
+            "id": "endCard",
+            "hidden": ""
+          },
+          [
+            [
+              "div",
+              {
+                "class": "modal"
+              },
+              [
+                [
+                  "span",
+                  {
+                    "class": "eyebrow"
+                  },
+                  [
+                    "MISSION REPORT"
+                  ],
+                  0
+                ],
+                [
+                  "h2",
+                  {
+                    "id": "resultTitle"
+                  },
+                  [
+                    "City cleared"
+                  ],
+                  0
+                ],
+                [
+                  "p",
+                  {
+                    "id": "resultCopy"
+                  },
+                  [],
+                  0
+                ],
+                [
+                  "button",
+                  {
+                    "id": "restart",
+                    "class": "primary"
+                  },
+                  [
+                    "Fly another mission"
+                  ],
+                  0
+                ]
+              ],
+              0
+            ]
+          ],
+          0
+        ],
+        "\n",
+        "\n"
+      ],
+      0
+    ]
+  },
+  "programs": [
+    {
+      "path": "src/app.mjs",
+      "kind": "module"
+    },
+    {
+      "path": "cabinet-input.mjs",
+      "kind": "module"
+    }
+  ]
+}

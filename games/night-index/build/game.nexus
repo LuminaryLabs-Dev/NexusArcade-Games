@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000067",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "startScene": "main.scene.json",
   "scenes": [
     "main.scene.json"
@@ -12,7 +12,8 @@
     "artifacts/nexusgl.mjs",
     "artifacts/nexusgl.wasm",
     "boot.mjs",
-    "game.mjs.gz"
+    "game.mjs.gz",
+    "cabinet-input.mjs"
   ],
   "requiredCapabilities": [
     "arcade-interface-v1"

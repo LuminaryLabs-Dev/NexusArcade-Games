@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000032",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "startScene": "main.scene.json",
   "scenes": [
     "main.scene.json"
@@ -11,7 +11,8 @@
     "rules.mjs",
     "three/LICENSE",
     "three/three.core.js",
-    "three/three.module.js"
+    "three/three.module.js",
+    "cabinet-input.mjs"
   ],
   "requiredCapabilities": [
     "arcade-interface-v1"

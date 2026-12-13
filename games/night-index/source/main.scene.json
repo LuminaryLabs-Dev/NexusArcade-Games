@@ -1,1 +1,269 @@
-{"format":"nexus-arcade.interface/1","id":"NXA-000067","version":"0.1.1","interface":{"root":{"lang":"en"},"head":["head",{},[["meta",{"charset":"utf-8"},[],0],["meta",{"name":"viewport","content":"width=device-width, initial-scale=1"},[],0],["meta",{"name":"arcade-id","content":"NXA-000067"},[],0],["title",{},["Night Index | Switch 04"],0],"\n",["style",{},["\n*,*::before,*::after{box-sizing:border-box}body{margin:0;background:#0c151f;color:#f6ead0;font:16px system-ui,sans-serif}main{max-width:1050px;padding:1rem;margin:auto}.line{display:flex;align-items:center;gap:1rem}h1{font-size:clamp(1.7rem,5vw,3rem);margin:.1rem 0}.eyebrow{font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:#8bcdc0}.scene{overflow:hidden;border-radius:1.2rem;border:1px solid #315361;position:relative}canvas{display:block;width:100%;height:auto}.view{position:absolute;left:1rem;top:1rem;padding:.4rem .75rem;border-radius:1rem;background:#10232e;color:#f9e2a3;font-weight:bold}.buttons{display:flex;flex-wrap:wrap;gap:.45rem;margin:.75rem 0}button{cursor:pointer;background:#223e4d;color:#fcf1d9;border:1px solid #5d7c82;border-radius:.5rem;min-height:44px;padding:.6rem .8rem;font:inherit}button[aria-pressed=true],#start{background:#f4bc60;color:#1d2330}button:focus-visible{outline:3px solid #ffda8b;outline-offset:3px}button:disabled{opacity:.42}p{margin:.45rem 0}small{color:#a8c4c7}#score{margin-left:auto;color:#aad8ca}[hidden]{display:none!important}\n"],0]],0],"body":["body",{},[["main",{},[["div",{"class":"line"},[["div",{},[["p",{"class":"eyebrow"},["Night Index / Mechanical prototype"],0],["h1",{},["Switch 04"],0]],0],["span",{"id":"score"},["0 routed · 0 cleared"],0]],0],"\n",["div",{"class":"scene"},[["canvas",{"id":"scene","width":"640","height":"360","aria-label":"Physical conveyor with two paths, a powered gate and a red jam release"},[],0],["span",{"class":"view","id":"camera"},["Desk"],0]],0],"\n",["div",{"class":"buttons"},[["button",{"id":"start","disabled":""},["Start / restart"],0],["button",{"id":"desk","aria-pressed":"true"},["Desk · 1"],0],["button",{"id":"aisle","aria-pressed":"false"},["Aisle · 2"],0],["button",{"id":"left"},["One-bar lane · A"],0],["button",{"id":"right"},["Two-bar lane · D"],0],["button",{"id":"release","hidden":""},["Clear jam · F"],0],["button",{"id":"sound","aria-pressed":"false"},["Sound off"],0]],0],"\n",["p",{"id":"feedback","role":"status"},["Match the mark on the parcel to the lane. If it jams, switch to Aisle and clear it."],0],["small",{"id":"graphics"},["Loading NexusGL"],0]],0],"\n","\n"],0]},"programs":[{"path":"boot.mjs","kind":"module"}]}
+{
+  "format": "nexus-arcade.interface/1",
+  "id": "NXA-000067",
+  "version": "0.1.2",
+  "interface": {
+    "root": {
+      "lang": "en"
+    },
+    "head": [
+      "head",
+      {},
+      [
+        [
+          "meta",
+          {
+            "charset": "utf-8"
+          },
+          [],
+          0
+        ],
+        [
+          "meta",
+          {
+            "name": "viewport",
+            "content": "width=device-width, initial-scale=1"
+          },
+          [],
+          0
+        ],
+        [
+          "meta",
+          {
+            "name": "arcade-id",
+            "content": "NXA-000067"
+          },
+          [],
+          0
+        ],
+        [
+          "title",
+          {},
+          [
+            "Night Index | Switch 04"
+          ],
+          0
+        ],
+        "\n",
+        [
+          "style",
+          {},
+          [
+            "\n*,*::before,*::after{box-sizing:border-box}body{margin:0;background:#0c151f;color:#f6ead0;font:16px system-ui,sans-serif}main{max-width:1050px;padding:1rem;margin:auto}.line{display:flex;align-items:center;gap:1rem}h1{font-size:clamp(1.7rem,5vw,3rem);margin:.1rem 0}.eyebrow{font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:#8bcdc0}.scene{overflow:hidden;border-radius:1.2rem;border:1px solid #315361;position:relative}canvas{display:block;width:100%;height:auto}.view{position:absolute;left:1rem;top:1rem;padding:.4rem .75rem;border-radius:1rem;background:#10232e;color:#f9e2a3;font-weight:bold}.buttons{display:flex;flex-wrap:wrap;gap:.45rem;margin:.75rem 0}button{cursor:pointer;background:#223e4d;color:#fcf1d9;border:1px solid #5d7c82;border-radius:.5rem;min-height:44px;padding:.6rem .8rem;font:inherit}button[aria-pressed=true],#start{background:#f4bc60;color:#1d2330}button:focus-visible{outline:3px solid #ffda8b;outline-offset:3px}button:disabled{opacity:.42}p{margin:.45rem 0}small{color:#a8c4c7}#score{margin-left:auto;color:#aad8ca}[hidden]{display:none!important}\n"
+          ],
+          0
+        ]
+      ],
+      0
+    ],
+    "body": [
+      "body",
+      {},
+      [
+        [
+          "main",
+          {},
+          [
+            [
+              "div",
+              {
+                "class": "line"
+              },
+              [
+                [
+                  "div",
+                  {},
+                  [
+                    [
+                      "p",
+                      {
+                        "class": "eyebrow"
+                      },
+                      [
+                        "Night Index / Mechanical prototype"
+                      ],
+                      0
+                    ],
+                    [
+                      "h1",
+                      {},
+                      [
+                        "Switch 04"
+                      ],
+                      0
+                    ]
+                  ],
+                  0
+                ],
+                [
+                  "span",
+                  {
+                    "id": "score"
+                  },
+                  [
+                    "0 routed · 0 cleared"
+                  ],
+                  0
+                ]
+              ],
+              0
+            ],
+            "\n",
+            [
+              "div",
+              {
+                "class": "scene"
+              },
+              [
+                [
+                  "canvas",
+                  {
+                    "id": "scene",
+                    "width": "640",
+                    "height": "360",
+                    "aria-label": "Physical conveyor with two paths, a powered gate and a red jam release"
+                  },
+                  [],
+                  0
+                ],
+                [
+                  "span",
+                  {
+                    "class": "view",
+                    "id": "camera"
+                  },
+                  [
+                    "Desk"
+                  ],
+                  0
+                ]
+              ],
+              0
+            ],
+            "\n",
+            [
+              "div",
+              {
+                "class": "buttons"
+              },
+              [
+                [
+                  "button",
+                  {
+                    "id": "start",
+                    "disabled": ""
+                  },
+                  [
+                    "Start / restart"
+                  ],
+                  0
+                ],
+                [
+                  "button",
+                  {
+                    "id": "desk",
+                    "aria-pressed": "true"
+                  },
+                  [
+                    "Desk · 1"
+                  ],
+                  0
+                ],
+                [
+                  "button",
+                  {
+                    "id": "aisle",
+                    "aria-pressed": "false"
+                  },
+                  [
+                    "Aisle · 2"
+                  ],
+                  0
+                ],
+                [
+                  "button",
+                  {
+                    "id": "left"
+                  },
+                  [
+                    "One-bar lane · A"
+                  ],
+                  0
+                ],
+                [
+                  "button",
+                  {
+                    "id": "right"
+                  },
+                  [
+                    "Two-bar lane · D"
+                  ],
+                  0
+                ],
+                [
+                  "button",
+                  {
+                    "id": "release",
+                    "hidden": ""
+                  },
+                  [
+                    "Clear jam · F"
+                  ],
+                  0
+                ],
+                [
+                  "button",
+                  {
+                    "id": "sound",
+                    "aria-pressed": "false"
+                  },
+                  [
+                    "Sound off"
+                  ],
+                  0
+                ]
+              ],
+              0
+            ],
+            "\n",
+            [
+              "p",
+              {
+                "id": "feedback",
+                "role": "status"
+              },
+              [
+                "Match the mark on the parcel to the lane. If it jams, switch to Aisle and clear it."
+              ],
+              0
+            ],
+            [
+              "small",
+              {
+                "id": "graphics"
+              },
+              [
+                "Loading NexusGL"
+              ],
+              0
+            ]
+          ],
+          0
+        ],
+        "\n",
+        "\n"
+      ],
+      0
+    ]
+  },
+  "programs": [
+    {
+      "path": "boot.mjs",
+      "kind": "module"
+    },
+    {
+      "path": "cabinet-input.mjs",
+      "kind": "module"
+    }
+  ]
+}
