@@ -1,0 +1,22 @@
+{
+  "id": "NXA-000025",
+  "slug": "skip-current",
+  "title": "Skip Current",
+  "description": "Carry two notes over a flooded shrine. Jump through Rose, Sun and Rain in the requested order. Remember the second note on echo rounds and keep a perfect streak.",
+  "genre": "Arcade / Precision traversal",
+  "status": "playable",
+  "version": "0.3.0",
+  "controls": [
+    "WASD or arrows steer",
+    "Space / Jump to hop or confirm",
+    "P pauses",
+    "R restarts"
+  ],
+  "sortOrder": 25,
+  "featured": false,
+  "entry": "game.nexus",
+  "offlineReady": false,
+  "runtimeDependencies": [
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+  ]
+}
