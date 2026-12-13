@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000070",
+  "title": "Out of Plumb",
+  "slug": "out-of-plumb",
+  "description": "Raise twin hoists, tip the deck, and roll a crate onto a matching shelf.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 70,
+  "controls": [
+    "See in-game controls"
+  ]
+}

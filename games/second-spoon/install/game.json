@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000080",
+  "title": "Second Spoon",
+  "slug": "second-spoon",
+  "description": "Balance three orders with two weights and wait for the beam to settle.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 80,
+  "controls": [
+    "See in-game controls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000044",
+  "title": "Delicate Bell",
+  "slug": "delicate-bell",
+  "description": "Balance a goat’s bell to carry a sleeping kid over six mountain ledges.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 44,
+  "controls": [
+    "See in-game controls"
+  ]
+}

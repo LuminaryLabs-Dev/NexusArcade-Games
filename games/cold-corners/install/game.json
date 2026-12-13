@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000041",
+  "title": "Cold Corners",
+  "slug": "cold-corners",
+  "description": "Move or wait to keep all three crates cold enough for pickup.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 41,
+  "controls": [
+    "See in-game controls"
+  ]
+}

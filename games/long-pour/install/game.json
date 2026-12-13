@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000059",
+  "title": "Long Pour",
+  "slug": "long-pour",
+  "description": "Release early so the last drops land both glasses on their marks.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 59,
+  "controls": [
+    "See in-game controls"
+  ]
+}

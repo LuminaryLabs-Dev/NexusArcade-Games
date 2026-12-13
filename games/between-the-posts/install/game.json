@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000030",
+  "title": "Between the Posts",
+  "slug": "between-the-posts",
+  "description": "Look from two stones and roll a marble past both rows of obstacles.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 30,
+  "controls": [
+    "See in-game controls"
+  ]
+}

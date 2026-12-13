@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000040",
+  "title": "Clutch Plate",
+  "slug": "clutch-plate",
+  "description": "Hold the outer ring while the inner plate turns, then seat both notches under the pin.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 40,
+  "controls": [
+    "See in-game controls"
+  ]
+}

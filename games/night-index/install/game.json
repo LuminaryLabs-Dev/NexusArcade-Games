@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000067",
+  "title": "Night Index: Switch 04",
+  "slug": "night-index",
+  "description": "Route parcels from the Desk, then switch to the Aisle to clear jams.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 67,
+  "controls": [
+    "See in-game controls"
+  ]
+}

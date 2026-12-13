@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000033",
+  "title": "Borrowed Friction Tray",
+  "slug": "borrowed-friction-tray",
+  "description": "Split one mat’s grip between two loads, then brake them into downhill bays.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 33,
+  "controls": [
+    "See in-game controls"
+  ]
+}

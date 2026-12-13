@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000084",
+  "title": "Spill Kit",
+  "slug": "spill-kit",
+  "description": "Tilt the tray to fill the matching drain without losing the plate.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 84,
+  "controls": [
+    "See in-game controls"
+  ]
+}

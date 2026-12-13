@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000045",
+  "title": "Draft Rider",
+  "slug": "draft-rider",
+  "description": "Ride in the slipstream, dodge cobbles, and sprint past the leader.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 45,
+  "controls": [
+    "See in-game controls"
+  ]
+}

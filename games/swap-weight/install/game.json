@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000088",
+  "title": "Swap Weight",
+  "slug": "swap-weight",
+  "description": "Trade the weight of touching parcels so each can reach its own dock.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 88,
+  "controls": [
+    "See in-game controls"
+  ]
+}

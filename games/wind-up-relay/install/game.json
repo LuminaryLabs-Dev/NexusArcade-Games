@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000096",
+  "title": "Wind-Up Relay",
+  "slug": "wind-up-relay",
+  "description": "Power two belts from one flywheel and let both tins coast into their bays.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 96,
+  "controls": [
+    "See in-game controls"
+  ]
+}

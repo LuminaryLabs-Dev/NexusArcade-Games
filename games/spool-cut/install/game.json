@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000086",
+  "title": "Spool Cut",
+  "slug": "spool-cut",
+  "description": "Steer a sewing shuttle, feed thread through tight turns, and cut a taut seam.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 86,
+  "controls": [
+    "See in-game controls"
+  ]
+}

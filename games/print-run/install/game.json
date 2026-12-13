@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000073",
+  "title": "Print Run",
+  "slug": "print-run",
+  "description": "Align two ink stencils and dry the first layer before printing the overlap.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 73,
+  "controls": [
+    "See in-game controls"
+  ]
+}

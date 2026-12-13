@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000082",
+  "title": "Sigh Sail",
+  "slug": "sigh-sail",
+  "description": "Inflate different paper folds to steer a boat through reeds to the moon’s reflection.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 82,
+  "controls": [
+    "See in-game controls"
+  ]
+}

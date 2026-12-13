@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000027",
+  "title": "After You",
+  "slug": "after-you",
+  "description": "Record one bakery tray, then drive the other and hold the gate for your past self.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 27,
+  "controls": [
+    "See in-game controls"
+  ]
+}

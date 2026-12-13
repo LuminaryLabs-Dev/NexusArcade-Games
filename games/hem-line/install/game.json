@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000051",
+  "title": "Hem Line",
+  "slug": "hem-line",
+  "description": "Steer moving cloth under the needle and slow down just for the sharp turns.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 51,
+  "controls": [
+    "See in-game controls"
+  ]
+}

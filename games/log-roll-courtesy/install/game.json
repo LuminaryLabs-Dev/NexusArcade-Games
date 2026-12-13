@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000058",
+  "title": "Log Roll Courtesy",
+  "slug": "log-roll-courtesy",
+  "description": "Outlast a rival on a rolling log using countersteps, crouches and hops.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 58,
+  "controls": [
+    "See in-game controls"
+  ]
+}

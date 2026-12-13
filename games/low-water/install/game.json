@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000062",
+  "title": "Low Water",
+  "slug": "low-water",
+  "description": "Share one pump across three districts. Anticipate demand without draining their tanks.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 62,
+  "controls": [
+    "See in-game controls"
+  ]
+}

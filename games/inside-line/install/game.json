@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000053",
+  "title": "Inside Line",
+  "slug": "inside-line",
+  "description": "Pump up a bowl wall, land your line, then bank the points at the stripe.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 53,
+  "controls": [
+    "See in-game controls"
+  ]
+}

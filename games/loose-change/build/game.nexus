@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000061",
+  "version": "0.1.0",
+  "startScene": "browser.json",
+  "scenes": [
+    "browser.json"
+  ],
+  "assets": [
+    "NEXUSENGINE-LICENSE",
+    "baseline-world.mjs",
+    "bridge.mjs",
+    "course-view.mjs",
+    "drive.mjs",
+    "engine.mjs",
+    "fringe.mjs",
+    "game.mjs",
+    "index.html",
+    "pilot.mjs",
+    "prefabs.json",
+    "protocol.mjs",
+    "road-mesh.mjs",
+    "room-client.mjs",
+    "score-attack.mjs",
+    "three/LICENSE",
+    "three/three.core.js",
+    "three/three.module.js",
+    "track-horizon.mjs",
+    "world.mjs"
+  ],
+  "requiredCapabilities": [
+    "browser-module"
+  ],
+  "saveNamespace": "nexus-arcade:loose-change",
+  "inputActions": []
+}

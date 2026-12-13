@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000074",
+  "title": "Pulse Freight",
+  "slug": "pulse-freight",
+  "description": "Pulse a shared conveyor without overshooting three cargo chutes.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 74,
+  "controls": [
+    "See in-game controls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000064",
+  "title": "Mirror Escort Coach",
+  "slug": "mirror-escort-coach",
+  "description": "Angle two mirrors to guide a passenger coach around three courtyard corners.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 64,
+  "controls": [
+    "See in-game controls"
+  ]
+}

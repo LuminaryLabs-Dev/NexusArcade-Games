@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000063",
+  "title": "Map on a Kite",
+  "slug": "map-on-a-kite",
+  "description": "Run and reel a kite through three survey rings before landing it on the striped cloth.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 63,
+  "controls": [
+    "See in-game controls"
+  ]
+}

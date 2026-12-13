@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000046",
+  "title": "Excavation Shade",
+  "slug": "excavation-shade",
+  "description": "Turn a lamp and slide a shade to photograph three tool cuts on four frames.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 46,
+  "controls": [
+    "See in-game controls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000042",
+  "title": "Crosswind Hall",
+  "slug": "crosswind-hall",
+  "description": "Trade speed for lift and fly a glider through three gates in shifting air.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 42,
+  "controls": [
+    "See in-game controls"
+  ]
+}

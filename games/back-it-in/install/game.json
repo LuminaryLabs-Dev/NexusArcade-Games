@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000028",
+  "title": "Back It In",
+  "slug": "back-it-in",
+  "description": "Guide an articulated cart and trailer into a tight loading bay.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 28,
+  "controls": [
+    "See in-game controls"
+  ]
+}

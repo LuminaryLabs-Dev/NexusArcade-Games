@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000056",
+  "title": "Lighthouse Footpath",
+  "slug": "lighthouse-footpath",
+  "description": "Light shore beacons to change the bridges without cutting off your route.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 56,
+  "controls": [
+    "See in-game controls"
+  ]
+}

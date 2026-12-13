@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000083",
+  "title": "Slip Cast",
+  "slug": "slip-cast",
+  "description": "Curl a stone past a guard, sweep for speed, and settle inside the house.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 83,
+  "controls": [
+    "See in-game controls"
+  ]
+}

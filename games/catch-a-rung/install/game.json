@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000038",
+  "title": "Catch a Rung",
+  "slug": "catch-a-rung",
+  "description": "Pump a pendulum swing and transfer to two rungs without dropping.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 38,
+  "controls": [
+    "See in-game controls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000089",
+  "title": "Third Bell",
+  "slug": "third-bell",
+  "description": "Pull and release foundry bell ropes on the beat while the bells swing back into place.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 89,
+  "controls": [
+    "See in-game controls"
+  ]
+}

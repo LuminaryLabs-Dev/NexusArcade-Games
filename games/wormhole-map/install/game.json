@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000098",
+  "title": "Wormhole Map",
+  "slug": "wormhole-map",
+  "description": "Slide and turn two torn leaves against a light table to recover a hidden crossing.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 98,
+  "controls": [
+    "See in-game controls"
+  ]
+}

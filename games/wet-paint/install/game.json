@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000095",
+  "title": "Wet Paint",
+  "slug": "wet-paint",
+  "description": "Roll across clean tiles and stay off the wet ones to open the next bay.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 95,
+  "controls": [
+    "See in-game controls"
+  ]
+}

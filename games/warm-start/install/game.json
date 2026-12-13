@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000092",
+  "title": "Warm Start",
+  "slug": "warm-start",
+  "description": "Sequence jobs around the machine’s heat. A cut can open up the next job or leave it too hot.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 92,
+  "controls": [
+    "See in-game controls"
+  ]
+}

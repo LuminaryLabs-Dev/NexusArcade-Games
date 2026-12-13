@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000075",
+  "title": "Quietly Outnumbered",
+  "slug": "quietly-outnumbered",
+  "description": "Sneak past two sweeping toy spotlights with one wind-up distraction.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 75,
+  "controls": [
+    "See in-game controls"
+  ]
+}

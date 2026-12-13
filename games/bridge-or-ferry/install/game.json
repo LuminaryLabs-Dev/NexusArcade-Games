@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000036",
+  "title": "Bridge or Ferry",
+  "slug": "bridge-or-ferry",
+  "description": "Read the tide and build a bridge or ferry both crates without spending timber.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 36,
+  "controls": [
+    "See in-game controls"
+  ]
+}

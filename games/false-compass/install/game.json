@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000047",
+  "title": "False Compass",
+  "slug": "false-compass",
+  "description": "Rotate one crew’s misoriented report so all three survey trails reach marked sites.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 47,
+  "controls": [
+    "See in-game controls"
+  ]
+}

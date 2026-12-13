@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000072",
+  "title": "Panning Shot",
+  "slug": "panning-shot",
+  "description": "Match a cyclist’s speed to capture two sharp photos as they ride.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 72,
+  "controls": [
+    "See in-game controls"
+  ]
+}

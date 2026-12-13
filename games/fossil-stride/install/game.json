@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000049",
+  "title": "Fossil Stride",
+  "slug": "fossil-stride",
+  "description": "Borrow different strides to cross gaps before your tread wears out.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 49,
+  "controls": [
+    "See in-game controls"
+  ]
+}

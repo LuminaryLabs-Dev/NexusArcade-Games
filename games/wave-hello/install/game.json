@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000093",
+  "title": "Wave Hello",
+  "slug": "wave-hello",
+  "description": "Send a crest and trough down one channel to strike two bell brackets.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 93,
+  "controls": [
+    "See in-game controls"
+  ]
+}

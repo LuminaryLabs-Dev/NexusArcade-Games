@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000034",
+  "title": "Brake Baton",
+  "slug": "brake-baton",
+  "description": "Arrange scooter passes and use the only brake to get all three riders downhill.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 34,
+  "controls": [
+    "See in-game controls"
+  ]
+}

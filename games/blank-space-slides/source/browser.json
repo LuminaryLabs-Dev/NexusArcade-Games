@@ -1,0 +1,6 @@
+{
+  "format": "arcade-browser/1",
+  "id": "NXA-000031",
+  "version": "0.1.0",
+  "module": "game.mjs"
+}

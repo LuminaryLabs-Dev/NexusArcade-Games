@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000035",
+  "title": "Brake Trail",
+  "slug": "brake-trail",
+  "description": "Paint three brake patches ahead of a cart racing toward sharp turns.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 35,
+  "controls": [
+    "See in-game controls"
+  ]
+}

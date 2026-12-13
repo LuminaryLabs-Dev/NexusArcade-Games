@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000081",
+  "title": "Sideband",
+  "slug": "sideband",
+  "description": "Tune a wandering signal and narrow the filter to recover three symbols.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 81,
+  "controls": [
+    "See in-game controls"
+  ]
+}

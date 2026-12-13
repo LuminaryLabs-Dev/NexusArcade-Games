@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000087",
+  "title": "Stand Up",
+  "slug": "stand-up",
+  "description": "Flip a bottle onto three shelves, changing reach and spin to land upright.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 87,
+  "controls": [
+    "See in-game controls"
+  ]
+}

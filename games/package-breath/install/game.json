@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000071",
+  "title": "Package Breath",
+  "slug": "package-breath",
+  "description": "Vent a swelling parcel to fit through three sorting gauges before it bursts.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 71,
+  "controls": [
+    "See in-game controls"
+  ]
+}

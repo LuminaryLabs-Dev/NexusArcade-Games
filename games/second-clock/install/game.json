@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000079",
+  "title": "Second Clock",
+  "slug": "second-clock",
+  "description": "Hold clockwork lifts in place with your weight and jump across a ravine.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 79,
+  "controls": [
+    "See in-game controls"
+  ]
+}

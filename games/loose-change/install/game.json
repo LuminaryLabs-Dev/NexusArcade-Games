@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000061",
+  "title": "Loose Change",
+  "slug": "loose-change",
+  "description": "Race a puck across seeded junctions. Score for five minutes, then keep riding.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 61,
+  "controls": [
+    "See in-game controls"
+  ]
+}

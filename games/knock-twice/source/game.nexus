@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000054",
+  "version": "0.1.0",
+  "startScene": "browser.json",
+  "scenes": [
+    "browser.json"
+  ],
+  "assets": [
+    "bridge.mjs",
+    "game.mjs",
+    "index.html",
+    "model.mjs"
+  ],
+  "requiredCapabilities": [
+    "browser-module"
+  ],
+  "saveNamespace": "nexus-arcade:knock-twice",
+  "inputActions": []
+}

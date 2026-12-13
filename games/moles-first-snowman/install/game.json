@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000065",
+  "title": "The Mole’s First Snowman",
+  "slug": "moles-first-snowman",
+  "description": "Pack a standing snowman from beneath the surface and decide when it is safe to peek.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 65,
+  "controls": [
+    "See in-game controls"
+  ]
+}

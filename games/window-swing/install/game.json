@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000097",
+  "title": "Window Swing",
+  "slug": "window-swing",
+  "description": "Steer a hanging cradle, settle beside three windows, and seal them before the shift ends.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 97,
+  "controls": [
+    "See in-game controls"
+  ]
+}

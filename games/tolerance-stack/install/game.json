@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000091",
+  "title": "Tolerance Stack",
+  "slug": "tolerance-stack",
+  "description": "Flip crooked shims to assemble a stack that hits both gauge marks.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 91,
+  "controls": [
+    "See in-game controls"
+  ]
+}

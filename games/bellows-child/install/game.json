@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000029",
+  "title": "Bellows Child",
+  "slug": "bellows-child",
+  "description": "Hold to breathe, then release just enough air to fit through each arch.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 29,
+  "controls": [
+    "See in-game controls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000052",
+  "title": "Hinge Light",
+  "slug": "hinge-light",
+  "description": "Turn three shutters until their shadows fit two different walls at once.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 52,
+  "controls": [
+    "See in-game controls"
+  ]
+}

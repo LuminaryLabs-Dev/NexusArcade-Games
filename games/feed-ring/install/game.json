@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000048",
+  "title": "Feed Ring",
+  "slug": "feed-ring",
+  "description": "Lead three fish through a reef gap with a lure that can get too far ahead.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 48,
+  "controls": [
+    "See in-game controls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000057",
+  "title": "Lodestone Lull",
+  "slug": "lodestone-lull",
+  "description": "Carry a swinging ceramic egg through iron ruins and settle it into the nest.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 57,
+  "controls": [
+    "See in-game controls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000043",
+  "title": "Debris Boom",
+  "slug": "debris-boom",
+  "description": "Tilt a floating boom to separate timber and marker floats.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 43,
+  "controls": [
+    "See in-game controls"
+  ]
+}

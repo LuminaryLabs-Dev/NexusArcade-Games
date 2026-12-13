@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000076",
+  "title": "Ramp or Roof",
+  "slug": "ramp-or-roof",
+  "description": "Turn a hinged panel into a ramp or shelter to get two carts through the rain.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 76,
+  "controls": [
+    "See in-game controls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000090",
+  "title": "Thumb Pass",
+  "slug": "thumb-pass",
+  "description": "Keep a spinning pen balanced through three finger transfers.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 90,
+  "controls": [
+    "See in-game controls"
+  ]
+}

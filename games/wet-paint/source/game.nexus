@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000095",
+  "version": "0.1.0",
+  "startScene": "browser.json",
+  "scenes": [
+    "browser.json"
+  ],
+  "assets": [
+    "NEXUSENGINE-LICENSE",
+    "bridge.mjs",
+    "engine.mjs",
+    "index.html",
+    "play.mjs",
+    "scene.json.gz",
+    "score-runtime/arcade-score-engine-kit.mjs",
+    "score-runtime/base.css",
+    "score-runtime/play.css",
+    "score-runtime/score-host-legacy.mjs",
+    "score-runtime/score-host.mjs",
+    "score-runtime/score-mechanics/inside-line.mjs",
+    "score-runtime/score-mechanics/loose-change.mjs",
+    "score-runtime/score-mechanics/spill-kit.mjs",
+    "score-runtime/score-mechanics/third-bell.mjs",
+    "score-runtime/score-mechanics/wet-paint.mjs"
+  ],
+  "requiredCapabilities": [
+    "browser-module"
+  ],
+  "saveNamespace": "nexus-arcade:wet-paint",
+  "inputActions": []
+}

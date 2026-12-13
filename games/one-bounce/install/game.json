@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000068",
+  "title": "One Bounce",
+  "slug": "one-bounce",
+  "description": "Scoop up the jacks and catch the ball after a single bounce.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 68,
+  "controls": [
+    "See in-game controls"
+  ]
+}

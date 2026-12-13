@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000031",
+  "title": "Blank Space Slides",
+  "slug": "blank-space-slides",
+  "description": "Pull connected holes to shuffle three painted tiles into their slots.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 31,
+  "controls": [
+    "See in-game controls"
+  ]
+}

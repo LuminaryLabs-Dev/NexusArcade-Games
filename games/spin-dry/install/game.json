@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000085",
+  "title": "Spin Dry",
+  "slug": "spin-dry",
+  "description": "Move wet bundles around the drum so the washer can reach speed without shaking.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 85,
+  "controls": [
+    "See in-game controls"
+  ]
+}

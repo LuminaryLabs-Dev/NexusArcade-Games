@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000060",
+  "title": "Long Way In",
+  "slug": "long-way-in",
+  "description": "Turn a rigid bench through two tight doorframes and park it in the delivery bay.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 60,
+  "controls": [
+    "See in-game controls"
+  ]
+}

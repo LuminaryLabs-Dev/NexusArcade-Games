@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000069",
+  "title": "One Liar",
+  "slug": "one-liar",
+  "description": "Arrange five lost objects and decide which witness got it wrong.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 69,
+  "controls": [
+    "See in-game controls"
+  ]
+}

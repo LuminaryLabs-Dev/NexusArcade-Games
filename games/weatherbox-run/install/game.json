@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000094",
+  "title": "Weatherbox Run",
+  "slug": "weatherbox-run",
+  "description": "Cross the current and hoist three rooftop boxes before the flood catches your skiff.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 94,
+  "controls": [
+    "See in-game controls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000078",
+  "title": "Scree Sieve",
+  "slug": "scree-sieve",
+  "description": "Tap and knock two stacked sieves to separate a rock, grit and fragile fines.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 78,
+  "controls": [
+    "See in-game controls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000032",
+  "title": "Border Colors",
+  "slug": "border-colors",
+  "description": "Match treaty borders and split feuding districts to solve two tabletop maps.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 32,
+  "controls": [
+    "See in-game controls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000037",
+  "title": "Canopy Catch",
+  "slug": "canopy-catch",
+  "description": "Catch snow in a cloth canopy and tip it into two baskets before thaw.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 37,
+  "controls": [
+    "See in-game controls"
+  ]
+}

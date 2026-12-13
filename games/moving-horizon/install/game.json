@@ -1,0 +1,17 @@
+{
+  "id": "NXA-000066",
+  "title": "Moving Horizon",
+  "slug": "moving-horizon",
+  "description": "Fly a dragonfly through three reed gaps using near and far views that update at different speeds.",
+  "genre": "Arcade",
+  "status": "prototype",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": false,
+  "sortOrder": 66,
+  "controls": [
+    "See in-game controls"
+  ]
+}
