@@ -1,0 +1,37 @@
+{
+  "id": "NXA-000006",
+  "title": "Knockout Circuit",
+  "slug": "knockout-circuit",
+  "description": "Piston-punch five named robot bosses, stack circuit upgrades, or play a predicted host-authoritative peer-to-peer match.",
+  "genre": "Arcade Fighter",
+  "status": "prototype",
+  "version": "0.5.0",
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "featured": true,
+  "accent": "gold",
+  "sortOrder": 1,
+  "controls": [
+    "A / D",
+    "Arrow keys",
+    "Space",
+    "Touch",
+    "Saved circuit",
+    "PeerJS",
+    "60 Hz prediction",
+    "Ready/rematch",
+    "Reconnect",
+    "Tap left during the warning to block",
+    "P to pause the circuit"
+  ],
+  "onlineDependencies": [
+    "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusEngine@8a60167fc945109408851c586a9355b1147438d5/src/index.js",
+    "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusEngine-Kits@2ef76f03c9f9713415bf9cc22757319058a0ef47/kits/network/multiplayer-host-kit/controller.js",
+    "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusEngine-Kits@2ef76f03c9f9713415bf9cc22757319058a0ef47/kits/network/peerjs-transport-provider-kit/index.js",
+    "https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js",
+    "https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"
+  ],
+  "registryPending": true,
+  "entry": "game.nexus",
+  "offlineSessionDigest": "0a112a4d67ae44043cae72dce147f5725c6e8e404965b430507965499ceb6103"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "knockout-circuit",
+  "session": "session.mjs",
+  "entry": "index.html",
+  "saveKey": "nexus.knockout-circuit.campaign.v1",
+  "offline": "Solo circuit",
+  "online": "Optional PeerJS room with the existing pinned Engine and Kits",
+  "onlineDependencies": [
+    "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusEngine@8a60167fc945109408851c586a9355b1147438d5/src/index.js",
+    "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusEngine-Kits@2ef76f03c9f9713415bf9cc22757319058a0ef47/kits/network/multiplayer-host-kit/controller.js",
+    "https://cdn.jsdelivr.net/gh/LuminaryLabs-Dev/NexusEngine-Kits@2ef76f03c9f9713415bf9cc22757319058a0ef47/kits/network/peerjs-transport-provider-kit/index.js",
+    "https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js",
+    "https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"
+  ]
+}

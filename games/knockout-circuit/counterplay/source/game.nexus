@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000006",
+  "version": "0.5.0",
+  "startScene": "circuit.json",
+  "scenes": [
+    "circuit.json"
+  ],
+  "assets": [
+    "app.mjs",
+    "arena.mjs",
+    "cue.mjs",
+    "fighters.mjs",
+    "index.html",
+    "session.mjs",
+    "simulation.mjs",
+    "vendor/three/LICENSE",
+    "vendor/three/three.core.js",
+    "vendor/three/three.module.js"
+  ],
+  "inputActions": [
+    "move",
+    "primary",
+    "secondary",
+    "pause",
+    "rotate",
+    "punch"
+  ],
+  "saveNamespace": "nexus-arcade:knockout-circuit:records:v1",
+  "requiredCapabilities": []
+}
