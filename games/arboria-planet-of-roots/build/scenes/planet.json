@@ -1,0 +1,15 @@
+{
+  "id": "arboria",
+  "seed": 76123,
+  "cells": 642,
+  "ruleSet": "restoration",
+  "entry": "src/main.mjs",
+  "rain": {
+    "rule": "scenes/rain.camel",
+    "grant": "read-rain-tariff",
+    "base": 50,
+    "mix": 4,
+    "coast": 6,
+    "sha256": "82c47c5aced8541691fbf0820b8113b85cb3280c85a9cd20058f8c8d5ff85e1e"
+  }
+}

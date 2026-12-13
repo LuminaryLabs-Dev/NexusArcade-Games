@@ -1,0 +1,9 @@
+tool object Grove() { handler = "nexus.input"; }
+workflow int[] Main() {
+  object grove = Grove();
+  int base = grove.base;
+  int coast = grove.coast;
+  int mix = grove.mix;
+  return [base, base - mix, base - 2 * mix, base - 3 * mix,
+          base - coast, base - coast - mix, base - coast - 2 * mix, base - coast - 3 * mix];
+}

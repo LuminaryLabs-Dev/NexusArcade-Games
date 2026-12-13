@@ -168,7 +168,7 @@ function finish(state, reason) {
   pushEvent(state, reason === 'mastery' ? 'mastery' : 'timeout', reason === 'mastery' ? 'Arboria restored!' : 'Restoration window closed.');
 }
 
-export function createArboriaGame({ seed = 76123, best = {}, freeze = [] } = {}) {
+export function createArboriaGame({ seed = 76123, best = {}, freeze = [], rainPrices = null } = {}) {
   const frozen = new Set(freeze);
   const allowedFrozen = new Set(['territory','resource','vegetation','weather','restoration','objectives']);
   if ([...frozen].some(id => !allowedFrozen.has(id))) throw new Error('Unknown frozen domain');
@@ -230,19 +230,38 @@ export function createArboriaGame({ seed = 76123, best = {}, freeze = [] } = {})
     if (cell.isWater) { pushEvent(state, 'reject', 'The ocean needs no watering.'); return false; }
     green(state, cellId, 0.65);
     const area = new Set([cellId, ...cell.neighbors]);
+    // A mixed-species edge conducts irrigation. One visit per tile even in cycles.
+    const byCell = new Map(state.trees.map(t => [t.cellId,t]));
+    for (const id of area) {
+      const root = byCell.get(id);
+      if (!root) continue;
+      for (const next of state.cells[id].neighbors) {
+        const other = byCell.get(next);
+        if (other && other.species !== root.species) area.add(next);
+      }
+    }
+    const irrigated = [];
     let nourished = 0;
-    for (const tree of state.trees) if (area.has(tree.cellId)) { tree.hydration = round6(clamp(tree.hydration + 0.8, 0, 2.5)); tree.growth = round6(clamp(tree.growth + 0.08, 0, 1)); nourished += 1; }
+    for (const tree of state.trees) if (area.has(tree.cellId) && tree.hydration <= 1.7) { tree.hydration = round6(clamp(tree.hydration + 0.8, 0, 2.5)); tree.growth = round6(clamp(tree.growth + 0.08, 0, 1)); irrigated.push(tree.cellId); nourished += 1; }
     if (nourished) state.energy += nourished * 4;
-    pushEvent(state, 'water', nourished ? `Watered ${nourished} tree${nourished === 1 ? '' : 's'} · +${nourished * 4} Sun Energy` : 'Soil refreshed.', { cellId, nourished });
+    pushEvent(state, 'water', nourished ? `Watered ${nourished} tree${nourished === 1 ? '' : 's'} · +${nourished * 4} Sun Energy` : 'Soil refreshed.', { cellId, nourished, irrigated });
     updateDerived(state); checkMissions(state); return true;
   };
+  function priceOfRain(){
+    if(!rainPrices)return RAIN_COST;
+    const coastal=state.trees.some(t=>state.cells[t.cellId].neighbors.some(i=>{
+      const c=state.cells[i];return c.unlocked&&c.isWater;
+    }));
+    return rainPrices[(coastal?4:0)+Math.max(0,diversity(state)-1)];
+  }
   const rain = () => {
+    const cost=priceOfRain();
     if (!ensurePlay()) return false;
     if (frozen.has('weather')) { pushEvent(state, 'ablation', 'Weather domain frozen.'); return false; }
     if (state.rainRemaining > 0) { pushEvent(state, 'reject', 'Rainstorm already active.'); return false; }
-    if (state.energy < RAIN_COST) { pushEvent(state, 'reject', `Need ${RAIN_COST} Sun Energy for rain.`); return false; }
+    if (state.energy < cost) { pushEvent(state, 'reject', `Need ${cost} Sun Energy for rain.`); return false; }
     if (frozen.has('resource')) { pushEvent(state, 'ablation', 'Resource domain frozen.'); return false; }
-    state.energy -= RAIN_COST; state.rainRemaining = RAIN_SECONDS;
+    state.energy -= cost; state.rainRemaining = RAIN_SECONDS;
     pushEvent(state, 'rain', 'A life-giving rainstorm sweeps across Arboria.'); updateDerived(state); return true;
   };
   const primary = () => {
@@ -272,6 +291,7 @@ export function createArboriaGame({ seed = 76123, best = {}, freeze = [] } = {})
       let generated = 0;
       for (const tree of state.trees) {
         if (frozen.has('vegetation')) continue;
+        tree.hydration = round6(Math.max(1,tree.hydration - dt * .06));
         tree.growth = round6(clamp(tree.growth + dt * 0.12 * tree.hydration, 0, 1));
         tree.energyClock += dt;
         if (tree.energyClock + 1e-9 >= ENERGY_INTERVAL) {
@@ -310,6 +330,7 @@ export function createArboriaGame({ seed = 76123, best = {}, freeze = [] } = {})
     s.missions = MISSIONS.map((m,index) => ({...m, complete: index < s.missionIndex, current: missionValue(state,m)}));
     s.currentMission = s.missionIndex < MISSIONS.length ? {...MISSIONS[s.missionIndex], current: missionValue(state,MISSIONS[s.missionIndex])} : null;
     s.selectedSpeciesId = SPECIES[s.selectedSpecies].id;
+    s.rainCost = priceOfRain();
     s.raining = s.rainRemaining > 0;
     s.remaining = round6(Math.max(0, SESSION_SECONDS - s.elapsed));
     return s;
