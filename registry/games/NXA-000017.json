@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "id": "NXA-000017",
   "slug": "switchyard",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "c88cd8dcd4de7ce2802d7d9c9df632e8f969b508",
+    "ref": "4d46e8851cdd65d8c2aaed82b093cb4a512a674b",
     "basePath": "games/switchyard/build"
   },
   "files": [
     {
       "path": "game.nexus",
       "bytes": 834,
-      "sha256": "838b15b87fe883806c892a87c0a49d286fbe8856e772abede4ad2fd67ec16119"
+      "sha256": "9e6ce34da2932a6835f2eaed7c03227f0ae71720f7e2146729db42cf1c60c08c"
     },
     {
       "path": "main.scene.json",
       "bytes": 14031,
-      "sha256": "2b7eb50be2c6839c34a36d1235e2a938a893afd53ec4d92026e05f34d81ff215"
+      "sha256": "3730658f63f4d23e29a7ed70b8e926c2e1aadc3a04c20694b5b12a0d79ab3c95"
     },
     {
       "path": "src/app.mjs",
@@ -33,8 +33,8 @@
     },
     {
       "path": "src/checks.mjs",
-      "bytes": 14536,
-      "sha256": "7c0fb9a9478c119d29fed4816a925fe2b07b5f62bd66764ff09d5687b3991e42"
+      "bytes": 15273,
+      "sha256": "63ee618275794cdd616a48181f098e55e8eca52e542581a3d571872b9f5e418c"
     },
     {
       "path": "src/constants.mjs",
@@ -53,8 +53,8 @@
     },
     {
       "path": "src/simulation.mjs",
-      "bytes": 39519,
-      "sha256": "9963c818e7761ec9726ad3c380ea32385bb34dec7ab03bbce51e1bb06b32c38e"
+      "bytes": 40118,
+      "sha256": "9f7bff691c6a529aa1493bef57afadb0220c1c45486995d15b6a6d22d83342ba"
     },
     {
       "path": "src/storage.mjs",
@@ -63,8 +63,8 @@
     },
     {
       "path": "src/ui.mjs",
-      "bytes": 22354,
-      "sha256": "ed0e6eb9ed8f6b22fb6fc2144b5db2c137b293f26c92965fe2e444fe59f4de76"
+      "bytes": 22902,
+      "sha256": "3535b5869ac737c076c62e009d65f7b540e682707a8a0259334559043391c4c3"
     },
     {
       "path": "style.css",
