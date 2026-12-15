@@ -499,6 +499,22 @@ export class Renderer2D {
 
       // 2. Render Lead Locomotive
       this.drawLocomotive(ctx, train);
+      const pair = this.sim.priority;
+      if (!pair || pair.hideAt || train.isDelivering || train.isCrashed) continue;
+      const first = train.id === pair.first.id;
+      if (!first && train.id !== pair.second.id) continue;
+      ctx.save();
+      ctx.translate(Math.max(35, train.locoPos.x), train.locoPos.y - 36);
+      ctx.fillStyle = first ? '#fde047' : '#e2e8f0';
+      ctx.beginPath();
+      ctx.roundRect(-31, -11, 62, 22, 6);
+      ctx.fill();
+      ctx.fillStyle = '#0f172a';
+      ctx.font = 'bold 15px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(first ? 'FIRST' : '2ND', 0, 1);
+      ctx.restore();
     }
   }
 

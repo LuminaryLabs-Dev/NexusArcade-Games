@@ -1,7 +1,7 @@
 import * as T from './three/three.module.js';
 import {createSceneRuntime, ENGINE_PIN} from './engine.mjs';
 import {installArcadeScoreEngineKit} from './score.mjs';
-import {mechanic,clamp} from './sim.mjs';
+import {mechanic,clamp,repairGuide} from './sim.mjs';
 const read=async f=>(await fetch('./'+f)).json();
 const d=await read('game.nexus'), info=await read(d.startScene),cfg=await read('system.json');
 if(cfg.engine.ref!==ENGINE_PIN||info.id!==d.id||!d.assets.includes('system.json'))throw Error('Configuration mismatch');
@@ -194,7 +194,12 @@ function draw(t){
   if(orbit){
    box2(755,111,336,445,ink+'db');
    text('LOCK   '+fmt(s.stage),781,147,19,cyan,'left');
-   text('Match the small lights.',781,193,23,white,'left');
+   if(s.linked){
+     const {count,next}=repairGuide(s);
+     text('LINKED   ·   '+count+' to repair',781,181,19,cyan,'left');
+     text(next>=0?'Use center on '+['inner','middle','outer'][next]+' ring':
+       count?'Trade for a missing gem':'Match the small lights.',781,206,17,white,'left');
+   }else text('Match the small lights.',781,193,23,white,'left');
    text('↑  ↓     Select a ring',781,235,18,light,'left');
    text('←  →    Turn one step',781,267,18,light,'left');
    text('Space   Swap the top gem',781,300,18,light,'left');

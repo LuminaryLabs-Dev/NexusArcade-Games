@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000100",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "startScene": "main.scene.json",
   "scenes": [
     "main.scene.json"
@@ -27,5 +27,6 @@
     "pause",
     "restart"
   ],
-  "saveNamespace": "nexus-arcade:cloud-pockets:v1"
+  "saveNamespace": "nexus-arcade:cloud-pockets:v1",
+  "releaseSignature": "d646d859fdafe861d589034420696be000becafec94ce5d48220f54cf983126918115a7b14aa61c12427965f002d718def0382ca7f92950ba671f5ee2f109fdd"
 }

@@ -100,6 +100,22 @@ const grants=Object.freeze({
   "NXA-000067@0.1.2": "fd097f3c350885501c9b199925f64ee71c6670351e9f1397ae3cbf69013549ee"
 });
 const sha=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('');
+// Existing grants keep pre-signing installations playable. New executable inventories
+// require the release authority, independently of the registry and storage cache.
+const authority={"kty":"EC","x":"N8n6zi4edurzIjVlbaV9lxMPTGODJv0zJBv_QPziZIo","y":"sl14OLkzO_fpvMQ5R8RbEmJpKbT0ekQI16Brv28ILvI","crv":"P-256"};
+export function releaseBytes(slug,descriptor,files){
+ const {releaseSignature,...project}=descriptor;
+ const payload=files.filter(f=>f.path!=='game.nexus')
+   .map(f=>[f.path,f.bytes,f.sha256]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);
+ return new TextEncoder().encode(JSON.stringify(['nexus-arcade/interface-release/v1',slug,project,payload]));
+}
+export async function verifyRelease(slug,descriptor,files){
+ const sig=descriptor.releaseSignature;
+ if(typeof sig!=='string'||!/^[a-f0-9]{128}$/.test(sig))return false;
+ const key=await crypto.subtle.importKey('jwk',authority,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
+ const bytes=Uint8Array.from(sig.match(/../g),v=>parseInt(v,16));
+ return crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,bytes,releaseBytes(slug,descriptor,files));
+}
 export function inventory(m){
  if(m.entry!=='game.nexus'||!/^NXA-\d{6}$/.test(m.id)||!/^\d+\.\d+\.\d+$/.test(m.version)||m.source.repository!=='LuminaryLabs-Dev/NexusArcade-Games'||m.source.basePath!=='games/'+m.slug+'/build'||!/^[\da-f]{40}$/.test(m.source.ref))throw Error('Invalid package identity');
  const files=new Map();
@@ -125,7 +141,7 @@ export async function preparePackage(game,m,url,signal){
  if(d.requiredCapabilities?.length===1&&d.requiredCapabilities[0]==='configured-scene')return null;
  if(d.requiredCapabilities?.length!==1||d.requiredCapabilities[0]!=='arcade-interface-v1')throw Error('Unsupported capability');
  const signature=await sha(new TextEncoder().encode(JSON.stringify(m.files.map(f=>[f.path,f.bytes,f.sha256]).sort())));
- if(grants[m.id+'@'+m.version]!==signature)throw Error('Unapproved executable inventory');
+ if(grants[m.id+'@'+m.version]!==signature && !await verifyRelease(m.slug,d,m.files))throw Error('Unapproved executable inventory');
  const declared=['game.nexus',...d.assets,...d.scenes];
  if(new Set(declared).size!==declared.length||declared.length!==files.size||declared.some(p=>!files.has(p)))throw Error('Incomplete package');
  const scene=await json(d.startScene);

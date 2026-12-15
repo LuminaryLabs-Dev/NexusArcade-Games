@@ -4,7 +4,7 @@
   "title": "Orbit Swap",
   "genre": "Orbital Puzzle",
   "description": "Turn brass rings to align the gems. Trade with the core to repair a broken sequence without bringing the forbidden shape inside.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "entry": "game.nexus",
   "status": "prototype",
   "offlineReady": true,

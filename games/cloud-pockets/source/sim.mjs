@@ -1,5 +1,13 @@
 export const clamp=(n,min,max)=>Math.max(min,Math.min(n,max));
 const mod=(n,m)=>((n%m)+m)%m;
+export const rainRadius=s=>1.28+s.powers[1]*.56;
+export function rainAim(s,axis=0){
+ const [left,right]=s.water;
+ if(!left&&!right)return null;
+ const preferred=axis?Number(axis>0):Number(right>left||(left===right&&s.vx>0));
+ const side=s.water[preferred]?preferred:1-preferred;
+ return {side,x:s.x+(side?1:-1)*1.04};
+}
 export function mechanic(isOrbit){
  return ({saved})=>{
  let s=saved||initial();
@@ -57,10 +65,9 @@ export function mechanic(isOrbit){
   s.x=clamp(s.x+s.vx,-4.9,4.9);
   const span=1.18+.13*s.powers[0];
   if(input.act){
-   const side=s.water[0]===s.water[1]?Number(s.vx>0):Number(s.water[1]>s.water[0]);
-   const edge=s.water[side]?side:1-side;
-   if(s.water[edge]){
-    s.water[edge]--;s.rain.push({x:s.x+(edge?1:-1)*1.04,y:1.52,side:edge});note('Rain released')
+   const aim=rainAim(s,input.axis);
+   if(aim){
+    s.water[aim.side]--;s.rain.push({...aim,y:1.52});note(aim.side?'Right wing rain':'Left wing rain')
    }else note('Catch an ember')
   }
   if(s.frames%Math.max(24,72-4*s.stage)===1){
@@ -80,7 +87,7 @@ export function mechanic(isOrbit){
   s.rain=s.rain.filter(e=>{
     e.y-=.091;if(e.y>-.65)return true;
     let hits=0;
-    s.flames.forEach((f,i)=>{if(f>0&&Math.abs(e.x-(i-2)*2.15)<1.28+s.powers[1]*.56){s.flames[i]=0;hits++}});
+    s.flames.forEach((f,i)=>{if(f>0&&Math.abs(e.x-(i-2)*2.15)<rainRadius(s)){s.flames[i]=0;hits++}});
     if(hits){score(90*hits);s.goal+=2*hits;note('Rain rescue',1)}
     return false
   });

@@ -676,6 +676,12 @@ export class GameSimulation {
       });
     }
 
+    // The first close pair approaches from opposite sides, reversing each wave.
+    this.priority = waveNum >= 7 ? {
+      first: this.spawnSchedule[3], second: this.spawnSchedule[2],
+      status: 'pending', reward: 300
+    } : null;
+
     // The first scheduled destination always has enough departures for the goal.
     const required = waveNum < 5 ? 1 : 2;
     this.express = {
@@ -687,6 +693,7 @@ export class GameSimulation {
   }
 
   startTutorial() {
+    this.priority = null;
     this.express = null;
     this.state = 'TUTORIAL';
     this.tutorialStep = 1;
@@ -901,6 +908,8 @@ export class GameSimulation {
 
   triggerCollision(t1, t2) {
     if (!['PLAYING', 'TUTORIAL'].includes(this.state) || t1.isCrashed || t2.isCrashed || t1.isRemoved || t2.isRemoved) return;
+    this.resolvePriority(t1, false);
+    this.resolvePriority(t2, false);
     t1.isCrashed = true;
     t2.isCrashed = true;
     this.audio.playCollisionCrash();
@@ -922,11 +931,28 @@ export class GameSimulation {
     }
   }
 
+  resolvePriority(train, correct) {
+    const pair = this.priority;
+    if (!pair || this.state !== 'PLAYING' || !['pending', 'leading'].includes(pair.status)) return;
+    if (train.id !== pair.first.id && train.id !== pair.second.id) return;
+    if (correct && train.id === pair.first.id) {
+      pair.status = 'leading';
+      return;
+    }
+    const earned = correct && pair.status === 'leading';
+    pair.status = earned ? 'earned' : 'missed';
+    pair.hideAt = this.waveTimer + 3;
+    if (earned) this.score += pair.reward;
+    this.spawnFloatingText(earned ? `PAIR +${pair.reward}` : 'PAIR MISSED',
+      600, 200, earned ? '#fde047' : '#fda4af');
+  }
+
   resolveStationArrival(train) {
     if (!['PLAYING', 'TUTORIAL'].includes(this.state) || train.isDelivering || train.isCrashed || train.isRemoved) return;
     const reachedStationId = this.committedBranchFinalToStation(train.committedBranchA, train.committedBranchFinal);
     const correct = reachedStationId === train.destination.id;
 
+    this.resolvePriority(train, correct);
     if (correct) {
       // Award base + streak bonus + fever multiplier + turbo speedrun bonus
       const isFever = this.streak >= 5;

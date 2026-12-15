@@ -433,7 +433,9 @@ export class UIManager {
   expressSummary() {
     const { station, delivered, required, reward } = this.sim.express;
     const result = delivered === required ? `+${reward} pts` : `${delivered}/${required} turbo arrivals`;
-    return `${station.label} Express · ${result}`;
+    const pair = this.sim.priority;
+    const extra = pair ? (pair.status === 'earned' ? ` · Pair +${pair.reward}` : ' · Pair missed') : '';
+    return `${station.label} Express · ${result}${extra}`;
   }
 
   showWaveClear(bonus) {
@@ -484,11 +486,22 @@ export class UIManager {
       const { station, delivered, required, reward } = contract;
       const complete = delivered === required;
       const goal = complete ? 'Complete' : `Turbo arrivals ${delivered}/${required}`;
-      const label = `${station.symbol} ${station.label} EXPRESS · ${goal} · +${reward}`;
+      let label = `${station.symbol} ${station.label} EXPRESS · ${goal} · +${reward}`;
+      const pair = this.sim.priority;
+      const showPair = pair && this.sim.waveTimer >= pair.second.time - 3 &&
+        (!pair.hideAt || this.sim.waveTimer < pair.hideAt);
+      if (showPair) {
+        const route = item => `${item.entrance} ${item.destination.symbol}`;
+        const step = pair.status === 'leading' ? `First in! Now ${route(pair.second)}` :
+          `${route(pair.first)} first → ${route(pair.second)}`;
+        label = pair.status === 'missed' ? 'Priority pair missed' :
+          pair.status === 'earned' ? `Priority pair complete +${pair.reward}` :
+          `Pair +${pair.reward} · ${step}`;
+      }
       if (this.expressBanner.textContent !== label) {
         this.expressBanner.textContent = label;
-        this.expressBanner.style.borderColor = complete ? '#86efac' : station.color;
-        this.expressBanner.classList.toggle('complete', complete);
+        this.expressBanner.style.borderColor = showPair ? '#fde047' : complete ? '#86efac' : station.color;
+        this.expressBanner.classList.toggle('complete', showPair ? pair.status === 'earned' : complete);
       }
     }
 

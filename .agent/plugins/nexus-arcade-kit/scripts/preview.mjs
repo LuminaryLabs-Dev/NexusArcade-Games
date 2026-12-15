@@ -40,7 +40,7 @@ const portable=report.runtime?.runtime==='arcade-interface-v1';
 if(portable){
  assert(mode==='native'&&!routes,'Use native preview without platformer replay for an interface package');
  const runtime=await readFile(new URL('./package-player.mjs',import.meta.url));
- assert.equal(hash(runtime),'c2f09b8f8137431cfb64da63a2d5f9b76293b7d7d845c538dcfd5c87373a4211');
+ assert.equal(hash(runtime),'2cd4275736d9f92f0e3a722624012738609c600f0c4da18015849c8935cb13ec');
  bytes.set('/_package-player.mjs',runtime);
 }
 const origin='https://preview.invalid';

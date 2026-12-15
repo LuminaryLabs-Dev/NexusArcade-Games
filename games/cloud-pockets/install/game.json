@@ -4,7 +4,7 @@
   "title": "Cloud Pockets",
   "genre": "Weather Arcade",
   "description": "Catch sparks on the wings of a rain cloud. Squeeze out showers to keep five treetops alive through a rising firestorm.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "entry": "game.nexus",
   "status": "prototype",
   "offlineReady": true,

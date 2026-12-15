@@ -5,6 +5,8 @@ description: Build, update and polish each game with a three-minute gameplay ree
 
 # Nexus Arcade Product Loop
 
+For a coordinator and workers, use the [timed pilot](../../references/timed-pilot.md) alongside the product checkpoint.
+
 Follow the [kit rules](../nexus-arcade-kit/SKILL.md#shared-rules) throughout this mode. For a bundled game, use [submission intake](../arcade-submission/SKILL.md) once and carry the candidate and report through this mode.
 
 Use this mode only for explicitly requested continuous or repeated product work. Keep the same game identity and the user's scope throughout. Start the next phase automatically while active. There is no default cycle limit. Honor explicit limits, cancellation and execution budgets. Do not start a background scheduler.

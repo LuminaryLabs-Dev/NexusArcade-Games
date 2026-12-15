@@ -1,5 +1,15 @@
 export const clamp=(n,min,max)=>Math.max(min,Math.min(n,max));
 const mod=(n,m)=>((n%m)+m)%m;
+export function repairGuide(s){
+ let count=0,next=-1;
+ s.rings.forEach((ring,i)=>ring.faces.forEach((face,k)=>{
+   const wanted=(i+s.stage+k)%3;
+   if(face===wanted)return;
+   count++;
+   if(next<0&&wanted===s.center)next=i;
+ }));
+ return {count,next};
+}
 export function mechanic(isOrbit){
  return ({saved})=>{
  let s=saved||initial();
@@ -10,13 +20,20 @@ export function mechanic(isOrbit){
  function note(text,kind=0){s.notes=[{text,kind,seq:++s.seq,at:s.frames}]}
  function target(i,k){return mod(i+s.stage+k,3)}
  function puzzle(){
-   s.center=rand(3);s.selected=0;s.moves=0;s.rings=[];
+   s.center=rand(3);s.selected=0;s.moves=0;s.goal=0;s.linked=s.stage>=8&&s.stage%2===0;s.rings=[];
    for(let i=0;i<3;i++){
     const offset=[1,2,4,5][rand(4)];const faces=Array.from({length:6},(_,k)=>target(i,k));
     if(i===s.stage%3&&s.stage>1){
       const missing=rand(6);s.center=faces[missing];faces[missing]=(s.center+1)%3;
     }
     s.rings.push({faces,offset,angle:offset,turn:0})
+   }
+   // The first repair releases the exact gem needed on the second ring.
+   // Reverse the two swaps with the same spare, leaving color three banned.
+   if(s.linked){
+     const second=(s.stage+1+rand(2))%3;
+     const slot=mod(s.center+1-second-s.stage,3)+3*rand(2);
+     s.rings[second].faces[slot]=s.center;
    }
    s.ban=(s.center+2)%3;
  }
@@ -43,7 +60,9 @@ export function mechanic(isOrbit){
   if(input.act){
    const k=mod(-r.offset,6);
    if(r.faces[k]===s.ban){hurt('Forbidden center');return}
-   ;[s.center,r.faces[k]]=[r.faces[k],s.center];s.moves++;note('Center swapped',1)
+   ;[s.center,r.faces[k]]=[r.faces[k],s.center];s.moves++;const remaining=repairGuide(s).count;
+   note(s.linked&&r.faces[k]===target(s.selected,k)?
+     (remaining===1?'Linked gem ready':remaining===0?'Now align the rings':'Gem restored'):'Center swapped',1)
   }
   s.goal=0;
   for(const [i,ring] of s.rings.entries())for(let k=0;k<6;k++){

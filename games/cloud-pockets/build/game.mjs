@@ -1,7 +1,7 @@
 import * as T from './three/three.module.js';
 import {createSceneRuntime, ENGINE_PIN} from './engine.mjs';
 import {installArcadeScoreEngineKit} from './score.mjs';
-import {mechanic,clamp} from './sim.mjs';
+import {mechanic,clamp,rainAim,rainRadius} from './sim.mjs';
 const read=async f=>(await fetch('./'+f)).json();
 const d=await read('game.nexus'), info=await read(d.startScene),cfg=await read('system.json');
 if(cfg.engine.ref!==ENGINE_PIN||info.id!==d.id||!d.assets.includes('system.json'))throw Error('Configuration mismatch');
@@ -31,7 +31,8 @@ const frames=[],marks=[],islands=[],lobes=[],embers=[],showers=[],fires=[];
 const base=group(world,orbit?-1.9:0,orbit?0:-.3,0);
 const glow=new T.MeshBasicMaterial({color:0x77ffe2}),orange=new T.MeshBasicMaterial({color:0xff9d58});
 const donut=(parent,r,w,m,x=0,y=0,z=0)=>mesh(parent,new T.TorusGeometry(r,w,8,72),m,x,y,z);
-let center,cloud;
+let center,cloud,guide,span,steering=0;
+const targets=[];
 if(orbit){
  base.rotation.x=-.27;
  const plate=mesh(base,new T.CylinderGeometry(3.88,4.05,.36,76),coal,0,0,-.46);plate.rotation.x=Math.PI/2;
@@ -57,6 +58,11 @@ if(orbit){
 }else{
  const cream=metal(0xfff7ed,.04),mint=metal(0xb6ffef,.04),green=metal(0x24836c,.02),leaf=metal(0x66cb82,.04),rock=metal(0x5a5075,0);
  cloud=group(base);
+ guide=group(base,0,0,1);
+ for(let i=0;i<6;i++)mesh(guide,sphere,glow,0,1.02-i*.24,0,.034,.066,.034);
+ span=group(guide,0,-.42);
+ mesh(span,box,glow,0,0,0,2,.04,.04);
+ for(const end of [-1,1])mesh(span,box,glow,end,.07,0,.026,.18,.04);
  for(const side of [-1,1]){
   const l=group(cloud,side*1.04,0);lobes.push(l);
   for(const [x,y,r] of [[0,0,.52],[-.44,0,.31],[.43,0,.31],[-.2,.22,.37],[.17,.18,.41]])mesh(l,sphere,cream,x,y,0,r,r*.83,r);
@@ -69,6 +75,7 @@ if(orbit){
   mesh(island,new T.CylinderGeometry(.97,1,.23,12),green,0,0,0).rotation.x=.18;
   mesh(island,new T.CylinderGeometry(.11,.2,1.14,7),brass,0,.64,0);
   for(let k=0;k<3;k++)mesh(island,new T.ConeGeometry(.66-k*.1,.92,9),k===1?green:leaf,0,.84+k*.34,0);
+  targets.push(donut(island,.81,.048,glow,0,1.04,.92));
   const fire=group(island,0,1.42,.48);fires.push(fire);
   for(let j=0;j<5;j++)mesh(fire,new T.ConeGeometry(.21,.78,5),j%2?orange:metal(0xff5128),.21*(j-2),Math.sin(j)*.2,.095*j).rotation.z=.16*(2-j)
  }
@@ -92,6 +99,10 @@ function drawWorld(s,t){
   });gem(center,s.center,t*.55)
  }else{
   cloud.position.set(s.mode==='intro'?-2.25:s.x,1.72+.048*Math.sin(t*2.6),.1);cloud.rotation.z=-s.vx*.4;
+  const aim=s.mode==='run'&&rainAim(s,steering);
+  guide.visible=!!aim;
+  if(aim){guide.position.x=aim.x;span.scale.x=rainRadius(s)}
+  targets.forEach((ring,i)=>{ring.visible=!!aim&&Math.abs(aim.x-islands[i].position.x)<rainRadius(s)});
   lobes.forEach((l,i)=>{l.scale.x=1+.11*s.powers[0];l.scale.y=.8+s.water[i]*.067});
   fires.forEach((f,i)=>{f.visible=!!s.flames[i];f.scale.y=.75+.34*s.flames[i]+.19*Math.sin(t*17+i)});
   for(const [pool,list] of [[embers,s.drops],[showers,s.rain]])pool.forEach((o,i)=>{const e=list[i];o.visible=!!e;if(e)o.position.set(e.x,e.y,.65)})
@@ -157,6 +168,7 @@ function tick(){
  const input={axis:clamp(Number(active('right'))-Number(active('left'))+axis,-1,1),...queued};
  for(const k in queued)delete queued[k];
  const prev=s.mode;
+ steering=input.axis;
  s=core.advance(input);
  if(s.mode==='run'&&s.frames>0){
   const beat=Math.floor(s.frames/(orbit?18:15));
@@ -205,7 +217,7 @@ function draw(t){
    text('Moves left   '+(25+4*s.powers[0]-s.moves),781,509,18,white,'left')
   }else{
    box2(26,97,250,78,ink+'d8');text('WAVE   '+fmt(s.stage)+'   ·   '+s.goal+' / 9',47,121,17,white,'left');text('Water     '+s.water[0]+'   |   '+s.water[1],47,152,19,cyan,'left');
-   box2(822,99,272,78,ink+'d8');text('Catch on either wing.',958,124,18);text('Rain on burning trees.',958,151,18,cyan)
+   box2(822,99,272,78,ink+'d8');text('Hold ← or → to aim.',958,124,18);text('Squeeze to water rings.',958,151,18,cyan)
   }
   const n=s.notes[0];if(n&&s.frames-n.at<65){box2(749,557,343,48,ink+'de');text(n.text,920,581,20,n.kind<0?'#ff9281':cyan)}
   const keys=orbit?[['◀','left'],['▶','right'],['Inner','up'],['Outer','down'],['Swap','act']]:[['◀    Left','left'],['Right    ▶','right'],['Squeeze rain','act']];
@@ -215,7 +227,7 @@ function draw(t){
   const x=orbit?698:606,w=W-x-32,c=x+w/2;
   box2(x,70,w,561,ink+'f4',25);text(orbit?'C E L E S T I A L    /    0 1':'F I R E   S E A S O N    /    0 2',c,119,14,cyan);
   text(up?'Choose a perk':ends?(s.hp>0?'Time’s up':'Run ended'):pause?'Paused':settings?'Settings':info.title,c,179,orbit?38:44,white,'center',900);
-  let description=orbit?['Align each ring to its lights.','Swap a gem at twelve o’clock.','Avoid the forbidden color.']:['Catch sparks with the cloud’s wings.','Leave a gap between catches.','Squeeze rain over the burning trees.'];
+  let description=orbit?['Align each ring to its lights.','Swap a gem at twelve o’clock.','Avoid the forbidden color.']:['Catch sparks with the cloud’s wings.','Hold ← or → to pick a wing.','Squeeze rain over the burning trees.'];
   if(up)description=['Build a stronger '+(orbit?'mechanism.':'storm.'),'Each choice stacks.'];
   if(ends)description=['Score  '+s.score+'    ·    Best  '+best,'Stage  '+s.stage+'   /   Perks  '+s.powers.join(' + ')];
   if(pause)description=['Break time left   '+Math.ceil(s.lease/60)+'s'];

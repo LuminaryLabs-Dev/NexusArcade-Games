@@ -67,6 +67,56 @@ export function runChecks() {
       assert(stops.filter(stop => stop === sim.express.station).length >= sim.express.required);
     }
   });
+  check('Priority alternates entrances from wave seven and clears on tutorial', () => {
+    const {sim} = fixture();
+    sim.setupWave(6); assert(!sim.priority);
+    for (const wave of [7,8,9,10,11,22]) {
+      sim.setupWave(wave);
+      const {first,second} = sim.priority;
+      assert(first.entrance === (wave % 2 ? 'S' : 'N') && second.entrance !== first.entrance);
+      assert(Math.abs(first.time - second.time - 0.8) < 0.001);
+    }
+    sim.startTutorial(); assert(!sim.priority);
+  });
+  check('Wave seven signal hold earns the priority bonus with real train movement', () => {
+    const {sim} = fixture();
+    sim.startStandardRun(); sim.setupWave(7);
+    const inputs = [[5.8,sim.switchA],[6.4,sim.switchC],[7.6,sim.signalN],
+      [10,sim.switchC],[12.2,sim.signalN],[13.2,sim.switchA],[15.6,sim.signalS],
+      [16.8,sim.switchA],[16.8,sim.switchB],[17.4,sim.switchC]];
+    for (let frame = 0; frame < 1200; frame++) {
+      while (inputs.length && frame >= Math.round(inputs[0][0] * 60)) inputs.shift()[1].toggle();
+      sim.update(SIM_DT);
+    }
+    assert(sim.priority.status === 'earned' && sim.lives === 3 && sim.waveDeliveredCount === 4);
+    assert(sim.score === 460 + 250 + 300); // Four deliveries, near miss, priority pair.
+    sim.restartWave();
+    assert(sim.priority.status === 'pending' && sim.score === 0 && sim.waveTimer === 0);
+  });
+  check('Priority requires both correct routes in order, pays once and fails on collision', () => {
+    const {sim} = fixture();
+    sim.startStandardRun(); sim.setupWave(7);
+    const train = (item, wrong = false) => {
+      const t = new Train(item.id, item.entrance, item.destination, item.speed);
+      const index = Object.keys(STATIONS).indexOf(item.destination.id);
+      t.committedBranchA = index >> 1;
+      t.committedBranchFinal = (index % 2) ^ Number(wrong);
+      return t;
+    };
+    const {first, second} = sim.priority;
+    sim.resolveStationArrival(train(second)); sim.resolveStationArrival(train(first));
+    assert(sim.priority.status === 'missed' && sim.score === 210 && sim.lives === 3);
+    sim.restartWave();
+    sim.resolveStationArrival(train(first)); sim.resolveStationArrival(train(second, true));
+    assert(sim.priority.status === 'missed' && sim.score === 100 && sim.lives === 2);
+    sim.restartWave();
+    sim.triggerCollision(train(first), train(second));
+    assert(sim.priority.status === 'missed' && sim.lives === 2);
+    sim.restartWave();
+    sim.resolveStationArrival(train(first)); sim.resolveStationArrival(train(second));
+    sim.resolvePriority(train(second), true);
+    assert(sim.priority.status === 'earned' && sim.score === 510);
+  });
   check('Express requires correct turbo arrivals, pays once and resets on retry', () => {
     const { sim } = fixture();
     sim.startStandardRun();
