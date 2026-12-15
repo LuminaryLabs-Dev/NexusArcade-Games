@@ -1,6 +1,6 @@
 # Executable builder workflow
 
-Use [gameplay evolution](evolution.md) for scoped review in v0.9 and [engine domains, scale and particles](engine-and-scale.md) for authoring. Start a new original title with scripts/new-game.mjs. Every scoped correction returns through scripts/product-loop.mjs evolve review. The independent production gate additionally requires observed human play.
+Use [gameplay evolution](evolution.md) for scoped review in v0.10 and [engine domains, scale and particles](engine-and-scale.md) for authoring. Start a new original title with scripts/new-game.mjs. Every scoped correction returns through scripts/product-loop.mjs evolve review. The independent production gate additionally requires observed human play.
 
 
 This is a resumable production harness, not a model bundled with the repository. It launches a configured Node worker, with Codex as the default. Model credentials, tools, network and permissions must exist in the actual executor. Installation is not proof of model execution. No command sends outreach or automatically authorizes publishing.

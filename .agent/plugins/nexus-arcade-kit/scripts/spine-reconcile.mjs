@@ -35,7 +35,7 @@ export function reconcile(root,priorFile,releaseFile,output){
  const next={schema:2,game:s.game,gameId:s.gameId,version:s.version,revision:release.revision,priorRevision:prior.revision,
   candidateSha256:r.candidateSha256,identity:install.title,creativeIntent:s.creativeIntent,primaryObjective:s.primaryObjective,
   gameplay:{coreMechanics:s.preserve,interactions:s.implement,strategies:s.strategies,synergies:s.playerExperience,progression:r.progression,replayDrivers:r.reasonsToReplay},
-  session:s.session,quality:r.quality,evidence,release,
+  session:s.session,quality:r.quality,spatial:r.spatial,spatialContract:s.spatial,evidence,release,
   evolution:{currentPass:s.pass,currentScope:s.scope,completedImprovements:[...(prior.evolution?.completedImprovements??[]),s.plan],
    rejectedApproaches:[...(prior.evolution?.rejectedApproaches??[]),...rows.filter(x=>x.review.verdict!=='PASS').map(x=>({hash:x.review.candidateSha256,reasons:x.review.failures}))],
    knownWeaknesses:r.weaknesses,nextHighestImpactImprovement:release.nextAction}};

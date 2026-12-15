@@ -48,7 +48,7 @@ export class UIManager {
     this.tutStepTitle = document.getElementById('tut-step-title');
     this.tutText = document.getElementById('tut-text');
 
-    const inputMethods = ['handleWorldClick', 'toggleSwitchA', 'toggleSwitchB', 'toggleSwitchC', 'toggleSignalN', 'toggleSignalS', 'triggerBrakeAction', 'triggerTurboAction'];
+    const inputMethods = ['armBridge', 'handleWorldClick', 'toggleSwitchA', 'toggleSwitchB', 'toggleSwitchC', 'toggleSignalN', 'toggleSignalS', 'triggerBrakeAction', 'triggerTurboAction'];
     for (const name of inputMethods) {
       const apply = this[name].bind(this);
       controller.bindAction(name, (...args) => {
@@ -56,6 +56,7 @@ export class UIManager {
       });
       this[name] = (...args) => controller.send(name, args);
     }
+    controller.bindAction('cabinetPause',()=>{if(this.sim.state==='PLAYING')this.pauseGame()});
     this.bindEvents();
     this.updateTitleRecords();
   }
@@ -65,26 +66,20 @@ export class UIManager {
   dispose() { this.abort.abort(); }
 
   bindEvents() {
-    // Canvas Click / Tap dispatching
-    this.listen(this.renderer.canvas, 'pointerdown', (e) => {
+    // Click the same world anchor that labels the switch. Hidden DOM buttons remain
+    // semantic actions for keyboard users and the approved rooftop input bridge.
+    this.listen(this.renderer.canvas, 'pointerdown', e => {
       this.audio.ensureContext();
-      const pos = this.renderer.screenToWorld(e.clientX, e.clientY);
-      this.handleWorldClick(pos.x, pos.y);
+      this.renderer.canvas.focus({preventScroll:true});
+      this.renderer.pick(e.clientX,e.clientY)?.action();
     });
-
-    // Pointer move for train inspection and path preview
-    this.listen(this.renderer.canvas, 'pointermove', (e) => {
-      const pos = this.renderer.screenToWorld(e.clientX, e.clientY);
-      let found = null;
-      for (const t of this.sim.trains) {
-        if (!t.isRemoved && Math.hypot(pos.x - t.locoPos.x, pos.y - t.locoPos.y) < 32) {
-          found = t;
-          break;
-        }
-      }
-      this.sim.inspectedTrain = found;
+    this.listen(this.renderer.canvas, 'pointermove', e => {
+      const hit=this.renderer.pick(e.clientX,e.clientY);
+      this.renderer.canvas.style.cursor=hit?'pointer':'default';
+      const train=hit?.id.match(/^(?:train|loco)([0-9]+)$/);
+      this.sim.inspectedTrain=train?this.sim.trains[Number(train[1])]:null;
     });
-
+    this.listen(this.renderer.canvas, 'pointerleave',()=>{this.sim.inspectedTrain=null});
     // Keyboard Shortcuts
     this.listen(window, 'keydown', (e) => {
       if (e.repeat || e.target?.matches?.('input, textarea, select, [contenteditable=true]')) return;
@@ -96,6 +91,19 @@ export class UIManager {
 
 
       const key = e.key.toUpperCase();
+      const view=this.renderer;
+      if (view.settings || !['PLAYING','TUTORIAL'].includes(this.sim.state)) {
+        if(key==='ENTER'&&!e.target?.closest?.('button')) {
+          e.preventDefault();view.targets[view.menuIndex||0]?.action();view.menuIndex=0;return;
+        }
+        if(key.startsWith('ARROW')&&view.targets.length){
+          e.preventDefault();const n=view.targets.length;
+          view.menuIndex=((view.menuIndex||0)+n+(['ARROWLEFT','ARROWUP'].includes(key)?-1:1))%n;return;
+        }
+        if(view.settings){if(key==='ESCAPE')document.getElementById('btn-close-settings').click();return}
+      }
+      if(key==='F'){this.armBridge();return}
+      if(key==='Q'){view.turn();return}
       if (key === 'A') {
         this.toggleSwitchA();
       } else if (key === 'B') {
@@ -131,11 +139,28 @@ export class UIManager {
 
     // Bottom Bar Buttons
     this.listen(this.btnSigN, 'click', () => { this.audio.ensureContext(); this.toggleSignalN(); });
-    this.listen(this.btnSigS, 'click', () => { this.audio.ensureContext(); this.toggleSignalS(); });
+    this.listen(this.btnSigS, 'click', () => {
+      this.audio.ensureContext();this.toggleSignalS();
+      if(this.renderer.cabinet&&this.sim.state==='PLAYING'){
+        const now=performance.now();
+        if(now-(this.lastSouth??-Infinity)<420){this.armBridge();this.lastSouth=-Infinity}
+        else this.lastSouth=now;
+      }
+    });
     this.listen(this.btnSwA, 'click', () => { this.audio.ensureContext(); this.toggleSwitchA(); });
     this.listen(this.btnSwB, 'click', () => { this.audio.ensureContext(); this.toggleSwitchB(); });
     this.listen(this.btnSwC, 'click', () => { this.audio.ensureContext(); this.toggleSwitchC(); });
-    this.listen(this.btnBrake, 'click', () => { this.audio.ensureContext(); this.triggerBrakeAction(); });
+    this.listen(this.btnBrake, 'click', () => { this.audio.ensureContext();
+      if(this.renderer.cabinet&&this.sim.state==='PLAYING'){
+        const now=performance.now();
+        if(now-(this.lastBrake??-Infinity)<420){
+          this.lastBrake=-Infinity;
+          this.triggerBrakeAction();
+          this.controller.send('cabinetPause');return;
+        }
+        this.lastBrake=now;
+      }
+      this.triggerBrakeAction(); });
     this.listen(this.btnTurbo, 'click', () => { this.audio.ensureContext(); this.triggerTurboAction(); });
 
     // HUD Top Buttons
@@ -333,6 +358,10 @@ export class UIManager {
     this.updateControlsUI();
   }
 
+  armBridge() {
+    if(this.sim.toggleBridge())this.audio.playSwitchClick();
+  }
+
   toggleSignalS() {
     this.sim.signalS.toggle(this.audio);
     this.updateControlsUI();
@@ -389,14 +418,18 @@ export class UIManager {
   }
 
   showPanel(panel) {
+    this.lastSouth=this.lastBrake=-Infinity;this.renderer.menuIndex=0;
+    if(panel===this.panelSettings)this.renderer.settings=true;
     panel.classList.add('active');
   }
 
   hidePanel(panel) {
+    if(panel===this.panelSettings)this.renderer.settings=false;
     panel.classList.remove('active');
   }
 
   hideAllPanels() {
+    this.lastSouth=this.lastBrake=-Infinity;this.renderer.menuIndex=0;this.renderer.settings=false;this.sim.inspectedTrain=null;
     const panels = [
       this.panelTitle, this.panelPause, this.panelWaveClear,
       this.panelVictory, this.panelGameOver, this.panelSettings, this.panelTests

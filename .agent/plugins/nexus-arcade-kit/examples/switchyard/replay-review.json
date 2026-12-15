@@ -1,24 +1,24 @@
 {
   "baseline": "baseline.json",
-  "previousTrace": "baseline-trace.json",
-  "bundle": "replay.json",
-  "trace": "replay-trace.json",
+  "previousTrace": "prior-trace.json",
+  "bundle": "release.json",
+  "trace": "release-trace.json",
   "reviewer": "coordinator",
   "captures": [
     {
+      "run": "bridge-0",
+      "file": "release-crossing.png",
+      "sha256": "21e1e2526df41d4674c6d4a13fb3da6e9dc00381cb522c995b9786478c400355"
+    },
+    {
       "run": "touch-0",
-      "file": "replay-touch-0.png",
-      "sha256": "197803b7e9799a9ba0975a982faf54cd76f9cb37c2d0fcd9d55db933a635e538"
+      "file": "release-touch-0.png",
+      "sha256": "2a9ec0612c1bc72939a29506604da9d00cf086502c5f230f20434c2b6bd6633d"
     },
     {
       "run": "keys-1",
-      "file": "replay-keys-1.png",
-      "sha256": "689b588077f837fdde6b0453f0100f1aa91b06f36351775211145ea8d1084af8"
-    },
-    {
-      "run": "cold-1",
-      "file": "replay-cold-1.png",
-      "sha256": "4cb2b492d97582bc0be15532cea9a824bc97ee6021ece2b2373512d6acc81658"
+      "file": "release-keys-1.png",
+      "sha256": "2627ac59242bcb21a92755d17ce9ff1b5dcb392b1eb960643ef60b09b6f29d36"
     }
   ],
   "observations": {
@@ -28,7 +28,7 @@
     },
     "naturalEnding": {
       "run": "cold-0",
-      "note": "Doing nothing left 3/6 safe, 310 points and zero lives at 40.37 seconds."
+      "note": "Waiting through Dawn delivered three of six, exhausted all lives and ended at 40.367 seconds."
     },
     "replay": {
       "run": "cold-1",
@@ -55,31 +55,15 @@
       "note": "Dusk used a different safe sequence. The completed Express and streak still rewarded delivery accuracy."
     },
     "comparison": {
-      "run": "habit-0",
-      "note": "The same B script that cleared 0.2.2 lost on Dawn at 2/6."
+      "run": "bridge-0",
+      "note": "F on Dawn sends South over A. The same B timings score 1100 versus 950 on ground with six arrivals and all lives intact."
     },
     "weakest": {
-      "run": "touch-0",
-      "note": "All six marks are legible at 844 by 390, but the static strip makes it easy to lose which delivery is next."
+      "run": "bridge-0",
+      "note": "The viaduct makes the merge legible but riders still see an extra menu drawn by the rooftop host."
     }
   },
-  "ratings": {
-    "feedback": {
-      "score": 84,
-      "run": "cold-1",
-      "observation": "Retry changed Dawn to Noon and reset the counter to zero before the next train."
-    },
-    "interactionDepth": {
-      "score": 74,
-      "run": "keys-1",
-      "observation": "Delaying South while using the whistle shifted the next switch window and retained all three lives."
-    },
-    "strategicDiversity": {
-      "score": 72,
-      "run": "keys-0",
-      "observation": "Holding B through adjacent Amber stops gave 6/6 and 950 without turbo."
-    }
-  },
+  "ratings": {},
   "gates": {
     "installation": {
       "status": "passed",
@@ -99,7 +83,7 @@
     "saves": {
       "status": "passed",
       "run": "keys-0",
-      "note": "Save namespace and storage module preserved. Wave restart restores counters."
+      "note": "The namespace stayed unchanged. Read back mute, volume and reduced motion after changing settings."
     },
     "stability": {
       "status": "passed",
@@ -109,13 +93,14 @@
     "devices": {
       "status": "passed",
       "run": "touch-0",
-      "note": "Chrome desktop and touch emulation only. Hardware excluded from this scoped review."
+      "note": "Chrome desktop and touch emulation with the shared player and cabinet adapter. VR hardware remains a separate gate."
     }
   },
   "weaknesses": [
-    "All six marks are legible at 844 by 390, but the static strip makes it easy to lose which delivery is next."
+    "The viaduct makes the merge legible but riders still see an extra menu drawn by the rooftop host."
   ],
   "reasonsToReplay": [
-    "Improve the streak, try a different order and earn a timed express bonus."
-  ]
+    "Try the raised line, adjust for the grade at B or aim for a faster whistle contract."
+  ],
+  "spatial": "release-space.json"
 }

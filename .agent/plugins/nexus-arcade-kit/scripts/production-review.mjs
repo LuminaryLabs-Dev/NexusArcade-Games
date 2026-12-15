@@ -39,7 +39,7 @@ export async function review(r,base){
   session(q.session);
   assert.equal(q.discovery,'public','Isolated installs remain pending');
   assert.equal(q.publishable,true);
-  assert.equal(q.threeDimensional,true);
+  // The reviewed scene and device proof establish dimensionality.
   assert.equal(q.original,true);
   assert.deepEqual(q.blockers,[]);
   for(const k of ['start','choice','failure','recovery','win','replay','close','reopen','headset','isolation','pacing','restart','progression','mastery','settings','results','identity','independentReview'])text(q.tests?.[k],k);
@@ -62,6 +62,7 @@ export async function review(r,base){
   const result=verify(root,r.candidateSha256);
   assert.equal(result.reviewer,q.reviewer);
   production(result);
+  assert.equal(result.spatial.vr.hostCommit,q.rooftopCommit,'Recheck VR on this host revision');
 }
 
 // The first seven collection passes require a proven functional release.

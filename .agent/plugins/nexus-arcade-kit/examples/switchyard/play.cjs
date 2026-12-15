@@ -16,21 +16,27 @@ async function play(browser,group,scenarios){
  await p.goto('http://127.0.0.1:'+server.address().port+'/');
  await p.evaluate(async m=>{const {preparePackage,webSession}=await import('/loader.mjs'),s=new AbortController().signal;window.player=webSession(m,await preparePackage(m,m,k=>location.origin+'/'+k,s),s);document.body.append(player.container);await player.start()},m);
  const f=p.frames().at(-1);await f.evaluate(()=>window.focus());await wait(400);
- const snap=()=>f.evaluate(()=>{const s=switchyard.sim;return {state:s.state,t:+s.waveTimer.toFixed(3),score:s.score,lives:s.lives,b:s.switchB.state,signal:s.signalS.isGreen,delivered:s.waveDeliveredCount,express:s.express?.delivered,opening:s.opening?.name||'Original',pattern:s.spawnSchedule.map(x=>x.destination.id[0]).join(''),label:document.querySelector('#express-contract').textContent}});
- const click=id=>f.locator('#btn-'+id)[touch?'tap':'click']();
+ const snap=()=>f.evaluate(()=>{const s=switchyard.sim;return {bridgeDelivered:s.bridgeDelivered??0,z:Math.max(0,...s.trains.map(t=>Math.round(t.locoPos.z||0))),armed:!!s.bridgeArmed,state:s.state,t:+s.waveTimer.toFixed(3),score:s.score,lives:s.lives,b:s.switchB.state,signal:s.signalS.isGreen,delivered:s.waveDeliveredCount,express:s.express?.delivered,opening:s.opening?.name||'Original',pattern:s.spawnSchedule.map(x=>x.destination.id[0]).join(''),label:document.querySelector('#express-contract').textContent}});
+ const click=async id=>{
+  const v=await f.evaluate(id=>{const a=switchyard.renderer.anchors?.[id]||switchyard.renderer.anchors?.['desk-'+id];return a?[a.u*innerWidth,a.v*innerHeight]:null},id);
+  if(!v) return f.locator('#btn-'+id)[touch?'tap':'click']();
+  if(touch)await p.touchscreen.tap(...v);else await p.mouse.click(...v);
+  await f.evaluate(()=>new Promise(ok=>requestAnimationFrame(()=>ok(1))));
+ };
  let previous;
  for(const [i,strategy] of scenarios.entries()){
   const id=group+'-'+i,retry=previous?.state==='GAME_OVER';
-  if(previous&&!retry){await click('next-wave');await wait(300);await click('pause');await click('quit-title')}
+  if(previous&&!retry){await click('next-wave');await wait(300);await click('pause');await wait(170);await click('quit-title');await wait(200)}
   const start=Date.now();await click(retry?'retry-run':'play-standard');
   let a=await snap(),run={id,group,strategy,start:a,wallStart:start-started,restartMs:retry?Date.now()-start:null,actions:[],events:[]};
-  if(touch){await click('pause');await click('restart-current');run.practice=await snap()}
+  if(touch){await wait(160);await click('pause');await wait(160);await click('restart-current');run.practice=await snap()}
   let moves=(strategy==='idle'?[]:plans[strategy==='blind'?'CACACA':a.pattern]).map(t=>[t,'b']);
   if(['express','signal','spam'].includes(strategy))moves.push([15,'w']);
   if(strategy==='spam')moves.push([15.1,'w'],[15.2,'w'],[15.4,'w']);
+  if(strategy==='bridge')moves.push([2,'f']);
   if(strategy==='signal'){moves.push([10,'2'],[13.5,'2']);for(const m of moves)if(m[0]===20.6)m[0]=21.5}
   moves.sort((a,b)=>a[0]-b[0]);
-  let last='',shot=false;
+  let last='',shot=false,top=false;
   while(Date.now()-start<110000){
    a=await snap();const key=[a.score,a.lives,a.state,a.b,a.signal,a.delivered].join();
    if(last!==key){last=key;run.events.push(a)}
@@ -39,10 +45,11 @@ async function play(browser,group,scenarios){
     let [,key]=moves.shift();if(touch)await click(key==='b'?'sw-b':'turbo-whistle');else await p.keyboard.press(key);
     run.actions.push({t:a.t,key,after:await snap()});
    }
+   if(!top&&strategy==='bridge'&&a.t>=15.7){await p.screenshot({path:dir+'-crossing.png'});run.crest=a;top=true}
    if(!shot&&a.t>18){await p.screenshot({path:dir+'-'+id+'.png'});shot=true}
    await wait(65)
   }
-  run.end=a;run.wallMs=Date.now()-start;previous=a;
+  await wait(360);run.end=a;run.wallMs=Date.now()-start;previous=a;
   await p.screenshot({path:dir+'-'+id+'-end.png'});
   console.log(id,strategy,a.pattern,a.state,a.score,a.delivered,a.lives,run.restartMs);
   trace.runs.push(run);
@@ -51,6 +58,9 @@ async function play(browser,group,scenarios){
 }
 (async()=>{
  server.listen(0,'127.0.0.1');const browser=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader']});
- try{trace.browser=browser.version();await Promise.all([play(browser,'cold',['idle','express']),play(browser,'keys',['route','signal','express']),play(browser,'touch',['express']),play(browser,'exploit',['spam']),play(browser,'habit',['blind'])])}
+ try{trace.browser=browser.version();
+  const jobs={keys:['route','signal','express'],cold:['idle','express'],bridge:['bridge'],habit:['blind'],exploit:['spam'],touch:['express']};
+  let queue=process.env.GROUPS_LIST?.split(',')||Object.keys(jobs);
+  await Promise.all(Array.from({length:3},async()=>{while(queue.length){const id=queue.shift();await play(browser,id,jobs[id])}}))}
  finally{trace.elapsedMs=Date.now()-started;trace.runs.sort((a,b)=>a.id.localeCompare(b.id));fs.writeFileSync(dir+'-trace.json',JSON.stringify(trace,null,2)+'\n');await browser.close();server.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

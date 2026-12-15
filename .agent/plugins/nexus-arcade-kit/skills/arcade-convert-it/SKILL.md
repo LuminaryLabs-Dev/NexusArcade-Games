@@ -14,3 +14,7 @@ Implement a playable slice, then expand within scope. Keep authored maps, balanc
 Use games/<slug>/source, build and install metadata. Protect other games from global build churn. Run arcade-validate-it and retain unproven device/browser gates. Integration and release need their respective authorization. Provide the exact candidate, behavior changes, reuse findings, validation and next action.
 
 For new games and scene migrations, follow [the live-scene package contract](../../references/live-scenes.md) through packaging, inspection and per-title qualification.
+
+## Spatial gameplay
+
+For game creation, conversion, updates and acceptance, follow [spatial evolution](../../references/spatial-evolution.md). Capture conversion, depth expansion and consolidation on one signed candidate. Keep essential feedback, menus and controls in the world and retain accessible alternatives. Record cabinet play separately from physical headset approval. Apply the same checks to a one-line game request.

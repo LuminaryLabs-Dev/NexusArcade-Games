@@ -1,7 +1,7 @@
 import { AudioSystem } from './audio.mjs';
 import { StorageManager } from './storage.mjs';
 import { GameSimulation } from './simulation.mjs';
-import { Renderer2D } from './renderer.mjs';
+import { YardView } from './renderer.mjs';
 import { UIManager } from './ui.mjs';
 import { createYardRuntime, ENGINE_PIN } from './runtime.mjs';
 
@@ -13,7 +13,12 @@ export function mountSwitchyard() {
   audio.muted = storage.memoryData.settings.muted;
   audio.volume = storage.memoryData.settings.volume / 100;
   const sim = new GameSimulation(audio, storage);
-  const renderer = new Renderer2D(document.getElementById('game-canvas'), sim);
+  const renderer = new YardView(document.getElementById('game-canvas'), sim);
+  renderer.canvas.addEventListener('webglcontextlost', e => {
+    e.preventDefault();
+    if (['PLAYING','TUTORIAL'].includes(sim.state)) sim.ui.pauseGame();
+  }, {signal:lifetime.signal});
+  renderer.canvas.addEventListener('webglcontextrestored', () => renderer.restore(), {signal:lifetime.signal});
   const runtime = createYardRuntime(sim);
   const ui = new UIManager(sim, renderer, audio, storage, runtime);
   sim.ui = ui;
@@ -35,7 +40,7 @@ export function mountSwitchyard() {
   function dispose() {
     if (disposed) return;
     disposed = true; cancelAnimationFrame(frame); lifetime.abort(); ui.dispose();
-    runtime.dispose(); sim.ui = null;
+    renderer.dispose(); runtime.dispose(); sim.ui = null;
     if (audio.ctx && audio.ctx.state !== 'closed') audio.ctx.close().catch(() => {});
     if (window.gameUI === ui) delete window.gameUI;
   }

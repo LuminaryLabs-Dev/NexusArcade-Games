@@ -28,3 +28,7 @@ Never clone repositories or edit deployment files, YAML or CI workflows. Use Git
 ## Shared player releases
 
 Read [shared player](../../references/shared-player.md) for package creation, migration or publication. Run the package inspector with the actual release inventory. A launch, an interface session, configured NexusEngine gameplay, device testing and production review are distinct milestones.
+
+## Spatial gameplay
+
+For game creation, conversion, updates and acceptance, follow [spatial evolution](../../references/spatial-evolution.md). Capture conversion, depth expansion and consolidation on one signed candidate. Keep essential feedback, menus and controls in the world and retain accessible alternatives. Record cabinet play separately from physical headset approval. Apply the same checks to a one-line game request.

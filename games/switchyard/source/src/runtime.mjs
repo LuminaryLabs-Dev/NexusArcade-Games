@@ -34,14 +34,14 @@ export function createYardRuntime(sim) {
           if (!entities.has(train.id)) entities.set(train.id, world.addEntity());
           world.setComponent(entities.get(train.id), TrainView, {
             id: train.id, entrance: train.entrance, destination: train.destination.id,
-            stage: train.stage, x: train.locoPos.x, y: train.locoPos.y,
+            stage: train.stage, z: train.locoPos.z, carZ: train.carPos.z, viaBridge: train.viaBridge, x: train.locoPos.x, y: train.locoPos.y,
             routeA: train.committedBranchA, routeFinal: train.committedBranchFinal,
             crashed: train.isCrashed, delivering: train.isDelivering
           });
         }
         world.setResource(YardState, { state: sim.state, wave: sim.currentWave,
           score: sim.score, lives: sim.lives, streak: sim.streak,
-          activeTime: sim.waveTimer, activeTrains: active.size });
+          bridgeArmed: sim.bridgeArmed, bridgeDelivered: sim.bridgeDelivered, activeTime: sim.waveTimer, activeTrains: active.size });
       } }
     ]
   });

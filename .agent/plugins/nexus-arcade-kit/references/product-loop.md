@@ -1,6 +1,8 @@
 # Product Loop reports
 
-Use [gameplay evolution](evolution.md) for scoped review in v0.9 and [engine domains, scale and particles](engine-and-scale.md) for authoring. Start a new original title with scripts/new-game.mjs. Every scoped correction returns through scripts/product-loop.mjs evolve review. The independent production gate additionally requires observed human play.
+Run [spatial evolution](spatial-evolution.md) for every game. Require all three stages for scoped acceptance. Full production also requires a verified spatial host and physical headset.
+
+Use [gameplay evolution](evolution.md) for scoped review in v0.10 and [engine domains, scale and particles](engine-and-scale.md) for authoring. Start a new original title with scripts/new-game.mjs. Every scoped correction returns through scripts/product-loop.mjs evolve review. The independent production gate additionally requires observed human play.
 
 
 From the kit root use `node scripts/product-loop.mjs advance FILE REVISION REPORT.json` after each verified phase. Use status FILE to read the current revision. Use restart FILE REVISION "reason" to archive a stale attempt without closing its cycle. Keep a single writer. Legacy checkpoints resume from baseline with previous progress retained but no retroactive media credit.

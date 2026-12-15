@@ -5,6 +5,7 @@ import {replay} from './replay-review.mjs';
 import {score} from './quality-score.mjs';
 import {shaderReview} from './shader-evolution.mjs';
 
+import {stages,requireVR} from './spatial-evolution.mjs';
 export const sequence=['coldStart','naturalEnding','replay','alternative','experiment','failureRecovery','exploit','progression','comparison','weakest'];
 export const gates=['installation','accessibility','controls','saves','stability','devices'];
 const compare=(a,op,b)=>Number.isFinite(a)&&(op==='>='?a>=b:op==='<='?a<=b:a===b);
@@ -44,6 +45,8 @@ export function assess(root,contract,file){
   for(const r of old.runs)assert.equal(runs[r.id]?.strategy,r.strategy,'Unmatched scenario '+r.id);
  }
  const failures=[],blockers=[];
+ const spatial=stages({scope:s,hash:candidate.hash,report,trace:t,current,before,read,baseline});
+ for(const gate of spatial.results)if(gate.verdict==='ITERATE')failures.push(...gate.failures.map(reason=>gate.stage+' · '+reason));
  const check=(ok,issue)=>{if(!ok)failures.push(issue)};
  const observations=report.observations;
  assert(new Set(report.captures.map(c=>c.run)).size>=2,'Capture multiple runs');
@@ -89,11 +92,12 @@ export function assess(root,contract,file){
  return {game:s.game,gameId:s.gameId,version:candidate.meta.version,pass:s.pass,scope:s.scope,worker:s.worker,reviewer:t.reviewer,kind:t.kind,
   candidateSha256:candidate.hash,baselineSha256:s.baselineSha256,delta,artifacts,criteria,metrics,pacing,quality,replays:current.replays,
   progression:current.audit,observations,weaknesses:report.weaknesses,reasonsToReplay:report.reasonsToReplay,gates:report.gates,
-  failures,blockers,verdict:blockers.length?'BLOCKED':failures.length?'ITERATE':'PASS'};
+  spatial,failures,blockers,verdict:blockers.length?'BLOCKED':failures.length?'ITERATE':'PASS'};
 }
 export function production(result){
  assert.equal(result.verdict,'PASS');assert.equal(result.kind,'human','Human gameplay required');
  assert(result.quality.total>=90,'Production candidate required');
  assert(result.replays.voluntaryReplayRate!=null,'Observe real replay choice');
  for(const k of gates)assert.equal(result.gates[k].status,'passed');
+ requireVR(result);
 }

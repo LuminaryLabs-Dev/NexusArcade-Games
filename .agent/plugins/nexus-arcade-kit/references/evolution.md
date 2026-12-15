@@ -1,5 +1,7 @@
 # Gameplay evolution
 
+Run [spatial evolution](spatial-evolution.md) for every game. Require all three stages for scoped acceptance. Full production also requires a verified spatial host and physical headset.
+
 Start from the relevant game, current release and Spine. Keep one objective and multiple ways to advance it. Design the repeatable player action first. Improve one observed weakness at a time. Finish the library pass before returning for deeper work.
 
 ```mermaid

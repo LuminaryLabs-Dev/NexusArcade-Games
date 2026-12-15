@@ -33,11 +33,14 @@ export class TrackPath {
             t * t * t * this.params.y3;
       }
 
+      const z = this.params.height && i < steps ? this.params.height * Math.sin(Math.PI * t) ** 2 : 0;
       if (prev) {
-        dist += Math.hypot(x - prev.x, y - prev.y);
+        dist += this.params.height
+          ? Math.hypot(x - prev.x, y - prev.y, z - prev.z)
+          : Math.hypot(x - prev.x, y - prev.y);
       }
-      raw.push({ x, y, dist });
-      prev = { x, y };
+      raw.push({ x, y, z, dist });
+      prev = { x, y, z };
     }
 
     this.length = dist;
@@ -67,7 +70,7 @@ export class TrackPath {
         angle = Math.atan2(y - prevP.y, x - prevP.x);
         if (i === 1) prevP.angle = angle;
       }
-      this.points.push({ x, y, angle, dist: targetDist });
+      this.points.push({ x, y, z: p1.z + (p2.z - p1.z) * frac, angle, dist: targetDist });
     }
   }
 
@@ -82,6 +85,7 @@ export class TrackPath {
     return {
       x: p0.x + (p1.x - p0.x) * frac,
       y: p0.y + (p1.y - p0.y) * frac,
+      z: p0.z + (p1.z - p0.z) * frac,
       angle: p0.angle,
       dist: d
     };
@@ -105,6 +109,11 @@ export class TopologyManager {
     });
     this.paths['S_MERGE'] = new TrackPath('S_MERGE', 'bezier', {
       x0: 240, y0: 530, x1: 330, y1: 530, x2: 360, y2: 360, x3: 430, y3: 360
+    });
+
+    // South bypass crosses the trunk at full clearance and rejoins at B.
+    this.paths.S_BRIDGE = new TrackPath('S_BRIDGE', 'bezier', {
+      x0: 240, y0: 530, x1: 465, y1: 530, x2: 525, y2: 230, x3: 750, y3: 230, height: 76
     });
 
     // 3. Shared Trunk (from Merge x=430 to Switch A x=560, y=360)
@@ -223,6 +232,7 @@ export class Train {
     this.history = []; // Recorded locomotive positions for carriage trailing
 
     // Route choices committed when crossing junction commit zones
+    this.viaBridge = false;
     this.committedBranchA = null; // 0 (UPPER) or 1 (LOWER)
     this.committedBranchFinal = null; // 0 or 1 for Switch B or C
 
@@ -238,8 +248,8 @@ export class Train {
     this.nearMissTracked = new Set(); // Prevent duplicate close-call rewards
 
     // Visuals & Incident removal
-    this.locoPos = { x: 0, y: 0, angle: 0 };
-    this.carPos = { x: 0, y: 0, angle: 0 };
+    this.locoPos = { x: 0, y: 0, z: 0, angle: 0 };
+    this.carPos = { x: 0, y: 0, z: 0, angle: 0 };
     this.isDelivering = false;
     this.deliveryProgress = 0; // 0 to 1 easing into station
     this.isCrashed = false;
@@ -347,6 +357,9 @@ export class Train {
       curSpeed = this.speed * 2.0;
     }
 
+    // The grade costs time, even with the whistle.
+    if (this.viaBridge && this.stage === 'BRANCH_1') curSpeed *= 0.90;
+
     // Advance locomotive along current segment
     const moveStep = Math.min(curSpeed * dt, Math.max(0, this.approachLimit - this.pathDist));
     this.pathDist += moveStep;
@@ -384,6 +397,7 @@ export class Train {
       return sim.topology.getPath('TRUNK');
     }
     if (this.stage === 'BRANCH_1') {
+      if (this.viaBridge) return sim.topology.getPath('S_BRIDGE');
       return this.committedBranchA === 0 ? sim.topology.getPath('A_UPPER') : sim.topology.getPath('A_LOWER');
     }
     if (this.stage === 'BRANCH_2') {
@@ -426,7 +440,14 @@ export class Train {
 
   advanceStage(sim, overflow) {
     if (this.stage === 'APPROACH') {
-      this.stage = 'MERGE';
+      if (this.entrance === 'S' && sim.bridgeArmed && sim.state === 'PLAYING') {
+        sim.bridgeArmed = false;
+        this.viaBridge = true;
+        this.committedBranchA = 0; // B is the only exit. A is never reserved.
+        this.stage = 'BRANCH_1';
+      } else {
+        this.stage = 'MERGE';
+      }
       this.pathDist = overflow;
     } else if (this.stage === 'MERGE') {
       this.stage = 'TRUNK';
@@ -452,12 +473,13 @@ export class Train {
 
   updateTransforms(curPath) {
     const pt = curPath.getPointAt(this.pathDist);
-    this.locoPos = { x: pt.x, y: pt.y, angle: pt.angle };
+    this.locoPos = { x: pt.x, y: pt.y, z: pt.z, angle: pt.angle };
 
     // Record position history for smooth trailing carriage
     if (!this.history.length || this.history[this.history.length - 1].dist !== this.totalTraveled) this.history.push({
       x: pt.x,
       y: pt.y,
+      z: pt.z,
       angle: pt.angle,
       dist: this.totalTraveled
     });
@@ -476,7 +498,7 @@ export class Train {
       this.carPos = {
         x: pt.x - dirX * TRAIN_DIMS.carOffset,
         y: pt.y - dirY * TRAIN_DIMS.carOffset,
-        angle: pt.angle
+        z: 0, angle: pt.angle
       };
     } else {
       // Lookup along history trail
@@ -490,6 +512,7 @@ export class Train {
           this.carPos = {
             x: h0.x + (h1.x - h0.x) * frac,
             y: h0.y + (h1.y - h0.y) * frac,
+            z: h0.z + (h1.z - h0.z) * frac,
             angle: h0.angle
           };
           found = true;
@@ -504,8 +527,8 @@ export class Train {
 
   getHitSpheres() {
     return [
-      { x: this.locoPos.x, y: this.locoPos.y, r: 14 },
-      { x: this.carPos.x, y: this.carPos.y, r: 13 }
+      { x: this.locoPos.x, y: this.locoPos.y, z: this.locoPos.z ?? 0, r: 14 },
+      { x: this.carPos.x, y: this.carPos.y, z: this.carPos.z ?? 0, r: 13 }
     ];
   }
 }
@@ -525,6 +548,7 @@ export class GameSimulation {
     this.audio = audio;
     this.storage = storage;
     this.topology = new TopologyManager();
+    this.resetBridge();
 
     // Switches
     this.switchA = new SwitchTrack('A', 'SWITCH A', 560, 360, ['UPPER', 'LOWER']);
@@ -598,7 +622,19 @@ export class GameSimulation {
     this.state = 'PLAYING';
   }
 
+  resetBridge() {
+    this.bridgeArmed = false;
+    this.bridgeDelivered = 0;
+  }
+
+  toggleBridge() {
+    if (this.state !== 'PLAYING') return false;
+    this.bridgeArmed = !this.bridgeArmed;
+    return true;
+  }
+
   setupWave(waveNum) {
+    this.resetBridge();
     this.waveCheckpoint = { score: this.score, streak: this.streak, lives: this.lives };
     this.currentWave = waveNum;
     this.opening = waveNum === 1 ? OPENINGS[Math.max(0, this.openingIndex)] : null;
@@ -709,6 +745,7 @@ export class GameSimulation {
   }
 
   startTutorial() {
+    this.resetBridge();
     this.opening = null;
     this.priority = null;
     this.express = null;
@@ -893,8 +930,8 @@ export class GameSimulation {
         const t2 = this.trains[j];
         if (t2.isCrashed || t2.isDelivering || t2.isRemoved) continue;
 
-        // Collision is only possible on shared tracks (MERGE, TRUNK, or same branch)
-        const canCollide = (t1.stage === 'TRUNK' || t2.stage === 'TRUNK') ||
+        // Bridge vehicles can meet ground traffic across stage boundaries at B.
+        const canCollide = t1.viaBridge || t2.viaBridge || (t1.stage === 'TRUNK' || t2.stage === 'TRUNK') ||
                            (t1.stage === 'MERGE' && t2.stage === 'MERGE') ||
                            (t1.stage === t2.stage && t1.committedBranchA === t2.committedBranchA && t1.committedBranchFinal === t2.committedBranchFinal);
 
@@ -907,7 +944,7 @@ export class GameSimulation {
 
         for (const s1 of spheres1) {
           for (const s2 of spheres2) {
-            if (Math.hypot(s1.x - s2.x, s1.y - s2.y) < (s1.r + s2.r)) {
+            if (Math.hypot(s1.x - s2.x, s1.y - s2.y, s1.z - s2.z) < (s1.r + s2.r)) {
               hit = true;
               break;
             }
@@ -987,6 +1024,12 @@ export class GameSimulation {
           this.score += contract.reward;
           this.spawnFloatingText(`EXPRESS +${contract.reward}`, train.destination.x - 80, train.destination.y - 36, '#86efac');
         }
+      }
+
+      if (train.viaBridge && this.state === 'PLAYING') {
+        this.bridgeDelivered++;
+        this.score += 150;
+        this.spawnFloatingText('VIADUCT +150', train.destination.x - 80, train.destination.y - 62, '#67e8f9');
       }
 
       this.score += points;

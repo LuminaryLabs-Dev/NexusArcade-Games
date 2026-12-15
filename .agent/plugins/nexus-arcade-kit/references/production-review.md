@@ -1,5 +1,7 @@
 # Publishability review
 
+Run [spatial evolution](spatial-evolution.md) for every game. Require all three stages for scoped acceptance. Full production also requires a verified spatial host and physical headset.
+
 Read [Arcade production §13], [Consumer Integration] and [Craft Review]. Confirm current instructions and source pins. Guides do not authorize publication.
 
 ## One page per pass

@@ -1,27 +1,26 @@
 {
   "game": "switchyard",
   "gameId": "NXA-000017",
-  "worker": "evolve_switchyard",
+  "worker": "yard_3d",
   "model": "gpt-6.3-astra",
   "effort": "low",
-  "role": "replayability",
-  "version": "0.2.3",
-  "started": "2026-12-15T18:55:07Z",
-  "scope": "Replay the opening dispatch",
+  "role": "gameplay",
+  "version": "0.3.0",
+  "scope": "A grade-separated South viaduct and a physical signal desk",
   "creativeIntent": "Read the yard and act on the next two stations under pressure.",
   "primaryObjective": "Maximize safe deliveries through the railway network.",
   "progressKey": "delivered",
-  "weakness": "Alternating B clears every opening after a retry.",
-  "plan": "Rotate three balanced opening timetables on a new standard run, and hold the pattern during wave practice.",
+  "weakness": "Flat routes cannot pass at different heights. Both the dispatcher controls and trip status are screen overlays.",
+  "plan": "Move the yard and its controls into the world. Let South cross above A toward B for a risky contract. Keep the old ground service and timed Express.",
   "playerExperience": [
-    "Read the six-stop preview",
-    "Choose whether to switch, hold a signal or accelerate",
-    "Recover and try another route"
+    "Choose whether to avoid the merge before reaching the junction",
+    "Balance track occupancy, service reliability and contract value",
+    "Read and control the yard from within the scene"
   ],
   "implement": [
-    "Three opening orders",
-    "Safe delivery count and symbols",
-    "Immediate recovery preview"
+    "Depth-tested world with elevated track and independent camera projection",
+    "Reserve a single high line, manage a shared B turnout and earn a safe crossing premium",
+    "Use modelled signal controls, timetable and physical results boards on both hosts"
   ],
   "preserve": [
     "Switch controls",
@@ -37,20 +36,30 @@
   ],
   "allowedFiles": [
     "install/game.json",
+    "build/game.nexus",
+    "build/main.scene.json",
     "build/src/simulation.mjs",
-    "build/src/ui.mjs",
+    "build/src/runtime.mjs",
     "build/src/checks.mjs",
     "build/src/renderer.mjs",
-    "build/main.scene.json",
-    "build/game.nexus",
+    "build/src/geometry.mjs",
+    "build/src/cabinet.mjs",
+    "build/src/ui.mjs",
+    "build/src/app.mjs",
+    "build/style.css",
+    "source/game.nexus",
+    "source/main.scene.json",
     "source/src/simulation.mjs",
-    "source/src/ui.mjs",
+    "source/src/runtime.mjs",
     "source/src/checks.mjs",
     "source/src/renderer.mjs",
-    "source/main.scene.json",
-    "source/game.nexus"
+    "source/src/geometry.mjs",
+    "source/src/cabinet.mjs",
+    "source/src/ui.mjs",
+    "source/src/app.mjs",
+    "source/style.css"
   ],
-  "baselineSha256": "50ae1e033592ee9879a5b1f49d6276d6424ac66018b7a05273deae90f6ec7736",
+  "baselineSha256": "37361de6fcc3211a94320236436dbc153ec3cb0c80e84d752683f334d6bc238c",
   "strategies": [
     {
       "id": "route",
@@ -69,6 +78,12 @@
       "action": "Hold South at 10 seconds, release at 13.5 and route the new gap.",
       "tradeoff": "Later South arrival changes the switch window.",
       "contribution": "Separate arrivals to protect safe throughput."
+    },
+    {
+      "id": "bridge",
+      "action": "Reserve the viaduct for South before the split",
+      "tradeoff": "Bypass A and commit to B, sharing its throat with ground trains.",
+      "contribution": "Complete the same safe delivery for a height-route premium."
     }
   ],
   "session": {
@@ -104,7 +119,7 @@
     {
       "metric": "metrics.viable",
       "op": ">=",
-      "value": 3,
+      "value": 4,
       "reason": "Test three distinct ways to make deliveries."
     },
     {
@@ -196,7 +211,42 @@
       "op": "===",
       "value": 6,
       "reason": "Retain delivered on Dusk"
+    },
+    {
+      "metric": "runs.bridge-0.end.bridgeDelivered",
+      "op": ">=",
+      "value": 1,
+      "reason": "Deliver over the elevated bypass."
+    },
+    {
+      "metric": "runs.bridge-0.end.score",
+      "op": ">=",
+      "value": 1100,
+      "reason": "Earn the viaduct premium."
     }
   ],
-  "pass": 1
+  "pass": 1,
+  "spatial": {
+    "source": "2d",
+    "unit": "yard units",
+    "scaleReference": "1200-wide rail yard with a viaduct rising 76 units",
+    "dimension": "z",
+    "spatialDecision": "Reserve South above A before the split and release into B.",
+    "tradeoff": "The longer grade avoids a merge but requires a later switch at B.",
+    "input": "f",
+    "state": "bridgeDelivered",
+    "stateKey": "bridge",
+    "benefit": "score",
+    "direction": "higher",
+    "controlRun": "keys-0",
+    "spatialRun": "bridge-0",
+    "minTravel": 60,
+    "minimumGain": 150,
+    "anchors": {
+      "objective": "CYAN",
+      "status": "timetable",
+      "control": "desk-bridge",
+      "recovery": "restart-current"
+    }
+  }
 }

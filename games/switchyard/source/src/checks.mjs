@@ -246,5 +246,69 @@ export function runChecks() {
   check('Wave completion bonus cannot be applied twice', () => {
     const {sim}=fixture();sim.startStandardRun();sim.completeWave();const score=sim.score;sim.completeWave();assert(sim.score===score);
   });
+  check('Dawn bypass consumes one South dispatch and pays once on delivery', () => {
+    for (const elevated of [false, true]) {
+      const {sim, audio} = fixture();
+      sim.startStandardRun();
+      let sawBridge = false, sawLock = false;
+      for (let i = 0; i < 2700; i++) {
+        if ([60,984,1476,1764,2040].includes(i)) sim.switchB.toggle(audio);
+        if (elevated && i === 120) assert(sim.toggleBridge());
+        sim.update(SIM_DT);
+        const train = sim.trains.find(t => t.viaBridge);
+        if (!train) continue;
+        assert(!sim.bridgeArmed && train.id === 'T_1_1' && !sim.switchA.reservations.has(train.id));
+        if (train.locoPos.z > 70 && train.carPos.z < train.locoPos.z) sawBridge = true;
+        if (sim.switchB.reservations.has(train.id)) sawLock = true;
+        if (train.isDelivering) sim.resolveStationArrival(train);
+      }
+      assert(sawBridge === elevated && sawLock === elevated);
+      assert(sim.state === 'WAVE_CLEAR' && sim.lives === 3 && sim.waveDeliveredCount === 6);
+      assert(sim.score === (elevated ? 1100 : 950) && sim.bridgeDelivered === Number(elevated));
+      sim.restartWave();
+      assert(sim.bridgeDelivered === 0 && !sim.bridgeArmed && sim.score === 0);
+    }
+  });
+  check('Viaduct clears an occupied trunk but both trains conflict at B', () => {
+    for (const lower of [true,false]) {
+      const {sim} = fixture();
+      sim.startStandardRun();
+      sim.spawnSchedule = [
+        {id:'south', entrance:'S', destination:STATIONS.AMBER, speed:100, time:0},
+        {id:'north', entrance:'N', destination:lower ? STATIONS.LIME : STATIONS.AMBER, speed:100, time:lower ? 0.34 : 0.70}
+      ];
+      sim.toggleBridge();
+      sim.switchA.state = Number(lower);
+      sim.switchC.state = 1;
+      let crossed = false;
+      for (let i = 0; i < 900; i++) {
+        sim.update(SIM_DT);
+        const [a,b] = sim.trains;
+        if (!a || !b) continue;
+        if (a.locoPos.z > 70 && Math.hypot(a.locoPos.x-b.locoPos.x,a.locoPos.y-b.locoPos.y) < 5) {
+          assert(!a.isCrashed && !b.isCrashed);
+          crossed = true;
+        }
+      }
+      if (lower) assert(crossed && sim.lives === 3 && sim.waveDeliveredCount === 2);
+      else assert(sim.lives === 2 && sim.bridgeDelivered === 0 && sim.waveDeliveredCount === 0);
+    }
+  });
+  check('Bypass respects holds, cancellation, reset, tutorial and wrong stations', () => {
+    const {sim} = fixture();
+    sim.startStandardRun();
+    sim.toggleBridge(); sim.toggleBridge(); assert(!sim.bridgeArmed);
+    sim.toggleBridge(); sim.restartWave(); assert(!sim.bridgeArmed);
+    sim.toggleBridge();
+    sim.signalS.isGreen = false;
+    sim.spawnSchedule = [{id:'wrong', entrance:'S', destination:STATIONS.LIME, speed:100, time:0}];
+    ticks(sim, 210);
+    assert(sim.bridgeArmed && !sim.trains[0].viaBridge);
+    sim.signalS.isGreen = true;
+    ticks(sim, 780);
+    assert(!sim.bridgeArmed && sim.lives === 2 && sim.bridgeDelivered === 0 && sim.score === 0);
+    sim.toggleBridge(); sim.startTutorial();
+    assert(!sim.bridgeArmed && !sim.toggleBridge());
+  });
   return results;
 }

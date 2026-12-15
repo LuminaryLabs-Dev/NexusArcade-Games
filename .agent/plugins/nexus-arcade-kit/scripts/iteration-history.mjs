@@ -53,6 +53,7 @@ export function progress(root){
  const h=history(root),r=h.rows.at(-1),best=h.rows.findLast(x=>x.review.verdict==='PASS');
  return {game:h.scope.game,scope:h.scope.scope,pass:h.scope.pass,worker:h.scope.worker,role:h.scope.role,
   iteration:h.rows.length,elapsedSeconds:Math.floor((Date.now()-Date.parse(h.started))/1000),verdict:r?.review.verdict??'READY',
+  stages:r?.review.spatial?.results,vr:r?.review.spatial?.vr,
   priorBest:best?.review.candidateSha256,comparisons:r?.review.criteria.map(c=>[c.metric,c.previous,c.actual]),
   next:r?.designReview?'Design review':r?.review.blockers[0]??r?.review.failures[0]??(best?'Publish and verify':'Execute approved plan')};
 }

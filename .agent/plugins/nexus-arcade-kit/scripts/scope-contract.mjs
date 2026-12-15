@@ -4,6 +4,7 @@ import {readFileSync,realpathSync} from 'node:fs';
 import {resolve,sep} from 'node:path';
 import {inventory,evaluate} from './submission.mjs';
 import {inspectPackage} from './project-package.mjs';
+import {validateSpatial} from './spatial-evolution.mjs';
 export const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 export const passes=['Playable games','Enjoyment and response','Depth and synergies','Progression and replay','World, assets and shaders','Audio and presentation','Performance, balance and accessibility','Independent production verification'];
 export const roles='gameplay progression systems replayability balance environment blender shader feedback audio interface performance independent-reviewer'.split(' ');
@@ -38,6 +39,7 @@ export function validateScope(s){
  }
  assert(s.baselineSha256===null||/^[a-f0-9]{64}$/.test(s.baselineSha256));
  if(s.role==='shader'){text(s.shader);assert(s.allowedFiles.includes(s.shader))}
+ validateSpatial(s);
  return s;
 }
 export function inspect(bytes,s){

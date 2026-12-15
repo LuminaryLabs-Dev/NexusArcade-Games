@@ -1,5 +1,7 @@
 # Single prompt production trial
 
+Run [spatial evolution](spatial-evolution.md) for every game. Require all three stages for scoped acceptance. Full production also requires a verified spatial host and physical headset.
+
 Follow [gameplay evolution](evolution.md) through actual gameplay and handoff. Use [consumer domains and scale](engine-and-scale.md) for the first playable scene. Run scripts/new-game.mjs only for an unseeded local trial. Skip checkpoint creation if state.json already exists.
 
 When asked to make a new game, use Game Building immediately. A fresh worker receives the creative brief in one line. Recover context from the active kit, authorized workspace and pinned project files, never from a presumed previous chat. If running as a Coordination worker, read the installed worker-protocol and operate inside the recorded scope. Keep trial work under work/nexus-arcade/trials/<unique-slug>/ with no project, plugin or remote writes outside it. Return to the parent for integration. Never delegate recursively.
