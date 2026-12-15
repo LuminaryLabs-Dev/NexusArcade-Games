@@ -22,7 +22,7 @@ for(const file of states){
  assert.equal(game.slug,state.game);
  const r=state.history.filter(h=>h.completed).at(-1)?.reports;
  const p=r?.['game-polish'],actual=r?.['spine-reconciliation']?.actual;
- if(!p?.review||p.version!==game.version||p.gameId!==id||p.game!==game.slug||!actual)continue;
+ if(p?.acceptance==='scoped'||!p?.review||p.version!==game.version||p.gameId!==id||p.game!==game.slug||!actual)continue;
  await review(p,dirname(resolve(p.source.evidence)));
  const bank=r['content-bank'],reel=r['highlight-reel'];
  assert(bank.verified&&bank.remote?.sha256===reel.media.sha256&&bank.assetId===actual.assetId);

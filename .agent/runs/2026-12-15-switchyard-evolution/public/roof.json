@@ -1,0 +1,19 @@
+{
+  "before": "SCORE\n0\nSTREAK\n0\nWAVE\n1/10\n⏸\nESC\n🔊\nM\nNorth: GO\n[1]\nSouth: GO\n[2]\nA: UPPER\n[A]\nB: AMBER\n[B]\nC: MAGENTA\n[C]\n🛑 BRAKE\n[E]\n⚡ TURBO\n[W]\n🚂 ⇄ 🏁\nSWITCHYARD\n\nTop-down miniature",
+  "after": "SCORE\n100\nSTREAK\nx1\nWAVE\n1/10\nDawn ● ▲ ▲ ● ▲ ● · Safe 1/6 · ● Turbo +200\nS\n●\nCYAN\n⏸\nESC\n🔊\nM\nNorth: GO\n[1]\nSouth: GO\n[2]\nA: UPPER\n[A]\nB: AMBER\n[B]\nC: MAGENTA\n[C]\n🛑 BRAKE",
+  "id": "NXA-000017",
+  "slug": "switchyard",
+  "unit": 1,
+  "ref": "065090fec0eaccfd0363427cfee4973c55052dad",
+  "canvas": true,
+  "changed": true,
+  "issues": [],
+  "installed": "NXA-000017",
+  "base": "https://luminarylabs-dev.github.io/NexusArcade-VR/runtime/NXA-000017/0.2.3/",
+  "sim": "PLAYING",
+  "action": {
+    "sim": "PLAYING",
+    "score": 100
+  },
+  "offlineReopen": "TITLE"
+}

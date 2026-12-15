@@ -1,0 +1,242 @@
+{
+  "url": "https://luminarylabs.dev/nexus-arcade/?game=switchyard#library",
+  "registry": "065090fec0eaccfd0363427cfee4973c55052dad",
+  "version": "0.2.3",
+  "runs": [
+    {
+      "opening": {
+        "state": "PLAYING",
+        "t": 0.1,
+        "name": "Dawn",
+        "pattern": "CAACAC",
+        "score": 0,
+        "delivered": 0,
+        "lives": 3,
+        "express": 0,
+        "hud": "Dawn  ● ▲ ▲ ● ▲ ● · Safe 0/6 · ● Turbo +200"
+      },
+      "inputs": [
+        [
+          1.017,
+          "b"
+        ],
+        [
+          16.417,
+          "b"
+        ],
+        [
+          20.633,
+          "b"
+        ],
+        [
+          24.6,
+          "b"
+        ],
+        [
+          29.4,
+          "b"
+        ],
+        [
+          34.033,
+          "b"
+        ]
+      ],
+      "restartMs": null,
+      "end": {
+        "state": "GAME_OVER",
+        "t": 35.5,
+        "name": "Dawn",
+        "pattern": "CAACAC",
+        "score": 210,
+        "delivered": 2,
+        "lives": 0,
+        "express": 0,
+        "hud": "Dawn  ● ▲ ▲ ● ▲ ● · Safe 2/6 · ● Turbo +200"
+      },
+      "rewards": [
+        {
+          "state": "PLAYING",
+          "t": 0.117,
+          "name": "Dawn",
+          "pattern": "CAACAC",
+          "score": 0,
+          "delivered": 0,
+          "lives": 3,
+          "express": 0,
+          "hud": "Dawn  ● ▲ ▲ ● ▲ ● · Safe 0/6 · ● Turbo +200"
+        },
+        {
+          "state": "PLAYING",
+          "t": 18,
+          "name": "Dawn",
+          "pattern": "CAACAC",
+          "score": 100,
+          "delivered": 1,
+          "lives": 3,
+          "express": 0,
+          "hud": "Dawn  ● ▲ ▲ ● ▲ ● · Safe 1/6 · ● Turbo +200"
+        },
+        {
+          "state": "PLAYING",
+          "t": 22.767,
+          "name": "Dawn",
+          "pattern": "CAACAC",
+          "score": 210,
+          "delivered": 2,
+          "lives": 3,
+          "express": 0,
+          "hud": "Dawn  ● ▲ ▲ ● ▲ ● · Safe 2/6 · ● Turbo +200"
+        }
+      ],
+      "hint": "Misrouted to wrong station (Expected AMBER ▲) Retry on Noon. The order changes after train 2. Leave B in place for matching stops."
+    },
+    {
+      "opening": {
+        "state": "PLAYING",
+        "t": 0,
+        "name": "Noon",
+        "pattern": "CACCAA",
+        "score": 0,
+        "delivered": 0,
+        "lives": 3,
+        "express": 0,
+        "hud": "Noon  ● ▲ ● ● ▲ ▲ · Safe 0/6 · ● Turbo +200"
+      },
+      "inputs": [
+        [
+          1,
+          "b"
+        ],
+        [
+          10.05,
+          "2"
+        ],
+        [
+          13.517,
+          "2"
+        ],
+        [
+          15,
+          "w"
+        ],
+        [
+          16.433,
+          "b"
+        ],
+        [
+          21.517,
+          "b"
+        ],
+        [
+          29.417,
+          "b"
+        ]
+      ],
+      "restartMs": 36,
+      "capture": "live-play.png",
+      "end": {
+        "state": "WAVE_CLEAR",
+        "t": 41.033,
+        "name": "Noon",
+        "pattern": "CACCAA",
+        "score": 1200,
+        "delivered": 6,
+        "lives": 3,
+        "express": 1,
+        "hud": "Noon  ● ▲ ● ● ▲ ▲ · Safe 6/6 · ● Turbo ✓"
+      },
+      "rewards": [
+        {
+          "state": "PLAYING",
+          "t": 0.017,
+          "name": "Noon",
+          "pattern": "CACCAA",
+          "score": 0,
+          "delivered": 0,
+          "lives": 3,
+          "express": 0,
+          "hud": "Noon  ● ▲ ● ● ▲ ▲ · Safe 0/6 · ● Turbo +200"
+        },
+        {
+          "state": "PLAYING",
+          "t": 16.5,
+          "name": "Noon",
+          "pattern": "CACCAA",
+          "score": 350,
+          "delivered": 1,
+          "lives": 3,
+          "express": 1,
+          "hud": "Noon  ● ▲ ● ● ▲ ▲ · Safe 1/6 · ● Turbo ✓"
+        },
+        {
+          "state": "PLAYING",
+          "t": 23.8,
+          "name": "Noon",
+          "pattern": "CACCAA",
+          "score": 460,
+          "delivered": 2,
+          "lives": 3,
+          "express": 1,
+          "hud": "Noon  ● ▲ ● ● ▲ ▲ · Safe 2/6 · ● Turbo ✓"
+        },
+        {
+          "state": "PLAYING",
+          "t": 26.717,
+          "name": "Noon",
+          "pattern": "CACCAA",
+          "score": 580,
+          "delivered": 3,
+          "lives": 3,
+          "express": 1,
+          "hud": "Noon  ● ▲ ● ● ▲ ▲ · Safe 3/6 · ● Turbo ✓"
+        },
+        {
+          "state": "PLAYING",
+          "t": 30.867,
+          "name": "Noon",
+          "pattern": "CACCAA",
+          "score": 710,
+          "delivered": 4,
+          "lives": 3,
+          "express": 1,
+          "hud": "Noon  ● ▲ ● ● ▲ ▲ · Safe 4/6 · ● Turbo ✓"
+        },
+        {
+          "state": "PLAYING",
+          "t": 35.65,
+          "name": "Noon",
+          "pattern": "CACCAA",
+          "score": 850,
+          "delivered": 5,
+          "lives": 3,
+          "express": 1,
+          "hud": "Noon  ● ▲ ● ● ▲ ▲ · Safe 5/6 · ● Turbo ✓"
+        },
+        {
+          "state": "PLAYING",
+          "t": 40.367,
+          "name": "Noon",
+          "pattern": "CACCAA",
+          "score": 1150,
+          "delivered": 6,
+          "lives": 3,
+          "express": 1,
+          "hud": "Noon  ● ▲ ● ● ▲ ▲ · Safe 6/6 · ● Turbo ✓"
+        },
+        {
+          "state": "WAVE_CLEAR",
+          "t": 41.033,
+          "name": "Noon",
+          "pattern": "CACCAA",
+          "score": 1200,
+          "delivered": 6,
+          "lives": 3,
+          "express": 1,
+          "hud": "Noon  ● ▲ ● ● ▲ ▲ · Safe 6/6 · ● Turbo ✓"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

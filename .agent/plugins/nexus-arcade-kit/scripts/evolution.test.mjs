@@ -95,3 +95,9 @@ test('collection cannot skip games or repeat a completed pass',t=>{
  const q=read(f);q.jobs[0].phase='done';writeFileSync(f,JSON.stringify(q));
  assert.match(run('pilot','next-pass',f),/Pass 2/);assert.equal(read(f).history.length,1);
 });
+
+test('a functional release cannot satisfy pass eight or mix both verdicts',async()=>{
+ const {reviewPass}=await import('./production-review.mjs');
+ await assert.rejects(reviewPass({pass:8,scopedPlay:{evolution:'unused'}},'.'),/Final pass/);
+ await assert.rejects(reviewPass({pass:1,scopedPlay:{},review:{}},'.'),/one review mode/);
+});

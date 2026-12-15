@@ -1,0 +1,69 @@
+{
+  "id": "NXA-000017",
+  "mode": "public",
+  "slug": "switchyard",
+  "errors": [],
+  "registry": "065090fec0eaccfd0363427cfee4973c55052dad",
+  "label": "Install Switchyard",
+  "status": "Switchyard 0.2.3 is verified and ready. Press Play to launch.",
+  "before": "SCORE\n0\nSTREAK\n0\nWAVE\n1/10\nNEXT:\n⏸\nESC\n🔊\nM\nNorth: GO\n[1]\nSouth: GO\n[2]\nA: UPPER\n[A]\nB: AMBER\n[B]\nC: MAGENTA\n[C]\n🛑 BRAKE\n[E]\n⚡ TURBO\n[W]\n🚂 ⇄ 🏁\nSWITCHYARD\n\nTop-down miniature railway dispatch arcade. Route approaching trains to their matching stations and keep the junction clear.\n\nBEST SCORE\n0\nYAR",
+  "path": "https://luminarylabs.dev/nexus-arcade/sessions/9403ac7d-a869-4f82-a2a0-d69b66941dd4/runtime/NXA-000017/0.2.3/",
+  "begin": {
+    "mode": "PLAYING",
+    "stage": 1,
+    "score": 0,
+    "clock": 0.6666666666666671,
+    "switchA": 0
+  },
+  "opening": [
+    "Dawn",
+    "CAACAC"
+  ],
+  "changed": {
+    "mode": "PLAYING",
+    "stage": 1,
+    "score": 0,
+    "clock": 0.9166666666666679,
+    "switchA": 1
+  },
+  "play": {
+    "mode": "PLAYING",
+    "stage": 1,
+    "score": 100,
+    "clock": 22.799999999999986,
+    "switchA": 0
+  },
+  "pause": {
+    "mode": "PAUSED",
+    "stage": 1,
+    "score": 100,
+    "clock": 22.833333333333318,
+    "switchA": 0
+  },
+  "restart": {
+    "mode": "PLAYING",
+    "stage": 1,
+    "score": 0,
+    "clock": 0.39999999999999997,
+    "switchA": 0
+  },
+  "proof": {
+    "opening": "Dawn",
+    "pattern": "CAACAC",
+    "score": 0,
+    "stage": 1,
+    "mode": "PLAYING"
+  },
+  "after": "SCORE\n0\nSTREAK\nx0\nWAVE\n1/10\nDawn ● ▲ ▲ ● ▲ ● · Safe 0/6 · ● Turbo +200\nNEXT:\nN\n●\nCYAN\nS\n▲\nAMBER\n⏸\nESC\n🔊\nM\nNorth: GO\n[1]\nSouth: GO\n[2]\nA: UPPER\n[A]\nB: AMBER\n[B]\nC: MAGENTA\n[C]\n🛑 BRAKE\n[E]\n⚡ TURBO\n[W]\n🚂 ⇄ 🏁\nSWITCHYARD\n\nTop-down miniature railway dispatch arcade. Route approaching trains to their m",
+  "delta": true,
+  "closed": true,
+  "offline": true,
+  "offlineState": {
+    "mode": "TITLE",
+    "stage": 1,
+    "score": 0,
+    "clock": 0,
+    "switchA": 0
+  },
+  "reopened": true
+}

@@ -1,0 +1,20 @@
+{
+  "game": "switchyard",
+  "version": "0.2.3",
+  "revision": "f72488f422f2ad2e09923dc92f64649da6f54b16",
+  "candidateSha256": "37361de6fcc3211a94320236436dbc153ec3cb0c80e84d752683f334d6bc238c",
+  "install": "public/install.json",
+  "manifest": "public/manifest.json",
+  "source": "4d46e8851cdd65d8c2aaed82b093cb4a512a674b",
+  "registry": "065090fec0eaccfd0363427cfee4973c55052dad",
+  "website": "https://luminarylabs.dev/nexus-arcade/?game=switchyard#library",
+  "rooftop": "https://luminarylabs-dev.github.io/NexusArcade-VR/",
+  "recording": {
+    "sha256": "cc04ed57cc0a53f674d5065f87f389fb31601e8a375358499a8b3984a4badda8",
+    "seconds": 180,
+    "source": "Signed 0.2.3 package played in Chrome",
+    "bankVerified": false
+  },
+  "nextAction": "Highlight the next unresolved stop in the preview and measure wrong turns in independent play.",
+  "productionApproved": false
+}

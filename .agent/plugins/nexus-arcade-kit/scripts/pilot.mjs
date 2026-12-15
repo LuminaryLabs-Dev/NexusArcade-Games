@@ -55,7 +55,11 @@ function validate(job,record){
    assert.deepEqual(record.discrepancies,[]);
    const state=read(record.productCheckpoint);
    assert.equal(state.game,job.slug);assert.equal(state.gameId,job.id);
-   assert(state.history.some(h=>h.completed&&h.reports?.['game-polish']?.candidateSha256===job.hash&&h.reports['content-bank']?.assetId===record.assetId),'Full product evidence required');
+   const matched=state.history.findLast(h=>h.completed&&h.reports?.['game-polish']?.candidateSha256===job.hash&&h.reports['content-bank']?.assetId===record.assetId);
+   assert(matched,'Full product evidence required');
+   const play=matched.reports['game-polish'];
+   if(play.acceptance==='scoped')assert(job.pass<8&&job.pass===play.pass,'Pass mismatch');
+   else assert(play.review,'Independent production review required');
  }
 }
 assert(path&&['init','start','advance','status','iterate','next-pass'].includes(cmd),'pilot.mjs init FILE INDEX | start FILE SLUG | advance FILE SLUG REPORT | status FILE | iterate FILE SLUG | next-pass FILE');

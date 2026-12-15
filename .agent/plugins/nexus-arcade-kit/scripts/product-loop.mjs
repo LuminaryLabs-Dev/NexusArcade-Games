@@ -1,5 +1,5 @@
 import {evolve} from './evolution.mjs';
-import {review} from './production-review.mjs';
+import {reviewPass} from './production-review.mjs';
 import { mkdir, readFile, writeFile, rename, rm } from 'node:fs/promises';
 import { createReadStream } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -42,7 +42,7 @@ async function verify(s,r,base) {
       if(s.phase==='game-polish') {
         fields(r,'version playtest website rooftop');
         assert.equal(r.passed,true);
-        await review(r,base);
+        r.acceptance=await reviewPass(r,base);
       }
       break;
     case 'highlight-reel':
@@ -74,8 +74,8 @@ async function verify(s,r,base) {
     }
     case 'spine-reconciliation': {
       const spine=a['spine-update'];
-      assert(build.review,'Legacy build needs a current production review before closure');
-      await review(build,dirname(build.source.evidence));
+      assert(build.review||build.scopedPlay,'Missing current gameplay evidence');
+      assert.equal(await reviewPass(build,dirname(build.source.evidence)),build.acceptance??'production');
       fields(r,'spineRevision comparison');
       assert.equal(r.spineRevision,spine.spineRevision);
       assert.equal(r.nextAction,spine.nextAction);

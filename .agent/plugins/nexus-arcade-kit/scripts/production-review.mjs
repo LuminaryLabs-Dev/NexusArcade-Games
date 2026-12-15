@@ -1,6 +1,6 @@
 import {history,verify} from './iteration-history.mjs';
 import {production} from './gameplay-review.mjs';
-import {session} from './scope-contract.mjs';
+import {session,local,inspect,sha} from './scope-contract.mjs';
 import {inventory,evaluate} from './submission.mjs';
 import {inspectPackage} from './project-package.mjs';
 import assert from 'node:assert/strict';
@@ -62,4 +62,39 @@ export async function review(r,base){
   const result=verify(root,r.candidateSha256);
   assert.equal(result.reviewer,q.reviewer);
   production(result);
+}
+
+// The first seven collection passes require a proven functional release.
+// Only review() can produce a final production decision.
+export async function reviewPass(r,base){
+ if(!r.scopedPlay){await review(r,base);return 'production'}
+ assert(!r.review,'Supply one review mode');
+ assert(Number.isInteger(r.pass)&&r.pass>=1&&r.pass<=7,'Final pass requires production evidence');
+ const q=r.scopedPlay,root=resolve(base,q.evolution);
+ const {scope,rows}=history(root);
+ assert.equal(scope.pass,r.pass);
+ const result=verify(root,r.candidateSha256);
+ for(const k of ['gameId','game','version'])assert.equal(r[k],result[k],'Scoped '+k);
+ const read=key=>JSON.parse(local(root,key));
+ const published=read(q.release),web=read(q.website),roof=read(q.rooftop);
+ assert.equal(published.integrity,'PASS');assert.equal(published.entry,'game.nexus');
+ assert.equal(published.id,r.gameId);assert.equal(published.slug,r.game);
+ assert.equal(published.version,r.version);assert.match(published.registry,/^[0-9a-f]{40}$/);
+ assert.match(published.source,/^[0-9a-f]{40}$/);
+ const manifest=read(q.manifest);
+ assert.equal(manifest.source.ref,published.source);
+ assert.equal(manifest.version,r.version);assert.equal(manifest.id,r.gameId);assert.equal(manifest.slug,r.game);
+ const {files,entry}=inspect(local(root,read(rows.at(-1).file).bundle),scope);
+ const paths=new Set([...files.keys()].filter(k=>k.startsWith('build/')));
+ for(const f of manifest.files){
+  const name='build/'+f.path;assert(paths.delete(name),'Invalid release inventory');
+  const b=files.get(name);assert.equal(b.length,f.bytes);assert.equal(sha(b),f.sha256);
+ }
+ assert.equal(paths.size,0);assert.equal(manifest.files.length,published.files);
+ if(entry.releaseSignature)assert.equal(published.interfaceApproval,'verified-signature');
+ assert.equal(web.id,r.gameId);assert.equal(web.mode,'public');assert.equal(web.registry,published.registry);
+ assert.deepEqual(web.errors,[]);assert(web.delta&&web.closed&&web.offline&&web.reopened,'Live website lifecycle');
+ assert.equal(roof.installed,r.gameId);assert.equal(roof.ref,published.registry);
+ assert.deepEqual(roof.issues,[]);assert(roof.changed&&roof.offlineReopen,'Live cabinet lifecycle');
+ return 'scoped';
 }

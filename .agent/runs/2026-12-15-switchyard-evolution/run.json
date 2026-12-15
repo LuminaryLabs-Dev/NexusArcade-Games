@@ -1,0 +1,49 @@
+{
+  "gameId": "NXA-000017",
+  "game": "switchyard",
+  "version": "0.2.3",
+  "prior": "0.2.2",
+  "passNumber": 1,
+  "scope": "Replay the opening dispatch",
+  "role": "replayability",
+  "worker": "gpt-6.3-astra",
+  "reasoning": "low",
+  "verdict": "PASS",
+  "productionApproved": false,
+  "collectionFunctionalCount": 3,
+  "collectionTotal": 100,
+  "kit": "0.9.0",
+  "source": "4d46e8851cdd65d8c2aaed82b093cb4a512a674b",
+  "registry": "065090fec0eaccfd0363427cfee4973c55052dad",
+  "pointer": "f72488f422f2ad2e09923dc92f64649da6f54b16",
+  "timingUTC": {
+    "started": "2026-12-15T18:55:07Z",
+    "signedCandidate": "2026-12-15T19:00:56Z",
+    "verdict": "2026-12-15T19:07:19Z",
+    "published": "2026-12-15T19:15:53Z",
+    "liveReplay": "2026-12-15T19:17:59Z"
+  },
+  "elapsedToPublicationSeconds": 1246,
+  "elapsedToLiveReplaySeconds": 1372,
+  "tests": {
+    "kit": 14,
+    "switchyard": 34,
+    "failed": 0,
+    "install": "Clean isolated Codex installation and personal cache matched their sources",
+    "review": "Rejected repeated baseline, wrong build, self-review, missing outcome, pending device gate, altered evidence, stale registry and mismatched manifest",
+    "shortPrompt": "Created provisional trial, Spine, state, scope and effects. Full new-title authorship was outside this pilot."
+  },
+  "media": {
+    "sha256": "cc04ed57cc0a53f674d5065f87f389fb31601e8a375358499a8b3984a4badda8",
+    "seconds": 180,
+    "source": "Signed 0.2.3 package played in Chrome",
+    "bankVerified": false
+  },
+  "nextProductPhase": "content-bank",
+  "nextAction": "Highlight the next unresolved stop in the preview and measure wrong turns in independent play.",
+  "priorities": [
+    "Actual human replay and accessibility review",
+    "Physical controls and Quest validation",
+    "Full-run and production review"
+  ]
+}

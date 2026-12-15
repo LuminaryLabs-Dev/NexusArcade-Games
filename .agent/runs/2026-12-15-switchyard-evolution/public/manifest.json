@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "NXA-000017",
+  "slug": "switchyard",
+  "version": "0.2.3",
+  "entry": "game.nexus",
+  "offlineReady": true,
+  "source": {
+    "repository": "LuminaryLabs-Dev/NexusArcade-Games",
+    "ref": "4d46e8851cdd65d8c2aaed82b093cb4a512a674b",
+    "basePath": "games/switchyard/build"
+  },
+  "files": [
+    {
+      "path": "game.nexus",
+      "bytes": 834,
+      "sha256": "9e6ce34da2932a6835f2eaed7c03227f0ae71720f7e2146729db42cf1c60c08c"
+    },
+    {
+      "path": "main.scene.json",
+      "bytes": 14031,
+      "sha256": "3730658f63f4d23e29a7ed70b8e926c2e1aadc3a04c20694b5b12a0d79ab3c95"
+    },
+    {
+      "path": "src/app.mjs",
+      "bytes": 2250,
+      "sha256": "38863a9fb538d217b7f089865fd4676b048731802c889c31e04929c07b032e1c"
+    },
+    {
+      "path": "src/audio.mjs",
+      "bytes": 8432,
+      "sha256": "6056926b75c6f670daefcdef4dc69cc75187c2c49a5576487cba38780ce3a245"
+    },
+    {
+      "path": "src/checks.mjs",
+      "bytes": 15273,
+      "sha256": "63ee618275794cdd616a48181f098e55e8eca52e542581a3d571872b9f5e418c"
+    },
+    {
+      "path": "src/constants.mjs",
+      "bytes": 1184,
+      "sha256": "96ee66eb588d8cd35b2aec8a2d9f685a9e80b73dc5f23edaf8011edb9b5625ae"
+    },
+    {
+      "path": "src/renderer.mjs",
+      "bytes": 22679,
+      "sha256": "1c645c7b6b82e1eaaa35faac0118e1cd55a0e57390324f942d3f3f56bcb451d4"
+    },
+    {
+      "path": "src/runtime.mjs",
+      "bytes": 3978,
+      "sha256": "dc7c7c3bab2744d4967dee7dc923e89b0eda0bfae5ade6ab5bf66d36861a999d"
+    },
+    {
+      "path": "src/simulation.mjs",
+      "bytes": 40118,
+      "sha256": "9f7bff691c6a529aa1493bef57afadb0220c1c45486995d15b6a6d22d83342ba"
+    },
+    {
+      "path": "src/storage.mjs",
+      "bytes": 2233,
+      "sha256": "c32e6c419bb3622cd8638a66c63bf4dcf822fab067b4fe1ca3a25b773c161844"
+    },
+    {
+      "path": "src/ui.mjs",
+      "bytes": 22902,
+      "sha256": "3535b5869ac737c076c62e009d65f7b540e682707a8a0259334559043391c4c3"
+    },
+    {
+      "path": "style.css",
+      "bytes": 14793,
+      "sha256": "de1069a213ce729ec8b50bb8049aed3a4112245d98434b97abc737ce0b03903d"
+    },
+    {
+      "path": "vendor/NexusEngine-LICENSE.txt",
+      "bytes": 1070,
+      "sha256": "4a0ae6ed06f277f289a4b0c20b6949640aa02bc491f0cb46b2be24d843256ca7"
+    },
+    {
+      "path": "vendor/nexusengine.mjs",
+      "bytes": 1184038,
+      "sha256": "ccee3bb178afdeef69e60b7ed67ed8d930a9a3717c39f333a68cfa2f54ce3f79"
+    },
+    {
+      "path": "vendor/provenance.json",
+      "bytes": 420,
+      "sha256": "eb0604ca0e3a4ba1f1b65e8865c60733942ddd47f82ff2009d9279e4a8c33703"
+    }
+  ],
+  "runtimeDependencies": []
+}

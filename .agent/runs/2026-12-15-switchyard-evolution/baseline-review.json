@@ -1,0 +1,105 @@
+{
+  "baseline": "baseline.json",
+  "previousTrace": "baseline-trace.json",
+  "bundle": "baseline.json",
+  "trace": "baseline-trace.json",
+  "reviewer": "coordinator",
+  "captures": [
+    {
+      "run": "touch-0",
+      "file": "baseline-touch-0.png",
+      "sha256": "e7a25be1cacb51f94aadbad1bc399ede52d4e11df36d258cb5cf3aef36656906"
+    },
+    {
+      "run": "keys-1",
+      "file": "baseline-keys-1.png",
+      "sha256": "423d49fd520ae7f2ea85dde55de8b5fa5870ed3622b3e0638b971b7cc096c537"
+    },
+    {
+      "run": "cold-1",
+      "file": "baseline-cold-1.png",
+      "sha256": "6b0f43b6735461082c0daa57b9ed28af5e65223484a1987d9a45c2cb92b193cb"
+    }
+  ],
+  "observations": {
+    "coldStart": {
+      "run": "cold-0",
+      "note": "The idle yard sends every train to Amber."
+    },
+    "naturalEnding": {
+      "run": "cold-0",
+      "note": "Three missed Cyan deliveries ended the attempt."
+    },
+    "replay": {
+      "run": "cold-1",
+      "note": "The retry repeated CACACA."
+    },
+    "alternative": {
+      "run": "keys-0",
+      "note": "Six B presses cleared the yard with 950."
+    },
+    "experiment": {
+      "run": "keys-1",
+      "note": "Signal plus whistle kept all lives."
+    },
+    "failureRecovery": {
+      "run": "cold-1",
+      "note": "The repeated order allowed a full recovery."
+    },
+    "exploit": {
+      "run": "exploit-0",
+      "note": "Whistle spam paid once."
+    },
+    "progression": {
+      "run": "keys-2",
+      "note": "The order repeated on the third launch."
+    },
+    "comparison": {
+      "run": "habit-0",
+      "note": "Blind alternation still earns the full safe score."
+    },
+    "weakest": {
+      "run": "keys-2",
+      "note": "The next preview is redundant."
+    }
+  },
+  "ratings": {},
+  "gates": {
+    "installation": {
+      "status": "passed",
+      "run": "keys-0",
+      "note": "Installed with the unmodified shared player, including the release signature."
+    },
+    "accessibility": {
+      "status": "passed",
+      "run": "touch-0",
+      "note": "Cyan circle and Amber triangle are distinguishable without color. Checked landscape at 844x390."
+    },
+    "controls": {
+      "status": "passed",
+      "run": "keys-1",
+      "note": "Keyboard route, hold, whistle and touch switches registered."
+    },
+    "saves": {
+      "status": "passed",
+      "run": "keys-0",
+      "note": "Save namespace and storage module preserved. Wave restart restores counters."
+    },
+    "stability": {
+      "status": "passed",
+      "run": "exploit-0",
+      "note": "No uncaught browser errors or duplicated contract award."
+    },
+    "devices": {
+      "status": "passed",
+      "run": "touch-0",
+      "note": "Chrome desktop and touch emulation only. Hardware excluded from this scoped review."
+    }
+  },
+  "weaknesses": [
+    "The next preview is redundant."
+  ],
+  "reasonsToReplay": [
+    "Improve the streak, try a different order and earn a timed express bonus."
+  ]
+}
