@@ -333,10 +333,10 @@
       "id": "NXA-000017",
       "title": "Switchyard",
       "slug": "switchyard",
-      "description": "Route trains through three switches and four stations. Time a turbo arrival at the Express station for a bonus across ten waves and an unlockable endless yard. From wave seven, deliver the priority pair in order for 300 extra points.",
+      "description": "Dispatch trains across a 3D island railway. Match symbols, hold signals or send the next South train over A to B for a 150-point high-line bonus. F reserves the viaduct. Q changes the view. Ten shifts and endless service.",
       "genre": "Railway Dispatch",
       "status": "playable",
-      "version": "0.2.3",
+      "version": "0.3.0",
       "featured": false,
       "sortOrder": 17,
       "controls": [
