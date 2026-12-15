@@ -1,0 +1,102 @@
+{
+  "gameId": "NXA-000100",
+  "game": "cloud-pockets",
+  "version": "0.1.3",
+  "revision": "038b67ede3b4ea912ac50802a8ffba0f88fa039d",
+  "stage": "functional upgrade released",
+  "priorVersion": "0.1.2",
+  "candidateSha256": "578de9c1073f42387d6767f7780bc26686a4d64f6bb6c979c66e0b7a9233e426",
+  "gameplay": "Selectable rain wing with landing preview",
+  "complexity": "Bounded functional pass",
+  "scenes": [
+    "main.scene.json"
+  ],
+  "assets": {
+    "manifest": "registry/games/NXA-000100.json",
+    "count": 11
+  },
+  "commits": {
+    "core": "35eca0668c42ce38b5db31c6f4a42dcc0711818a",
+    "site": "252f3a1cb7b919fead826be94263950bc64f5d94",
+    "vr": "f8f3859f3125140c3af3ab34687b961bb7decca3",
+    "compat": "193520d2774b4db11bfb9df802b29f03cf5d35f9",
+    "content": "c88cd8dcd4de7ce2802d7d9c9df632e8f969b508",
+    "catalog": "0dc2e24ad0df355dba95db594969febcbb2b6862",
+    "pointer": "038b67ede3b4ea912ac50802a8ffba0f88fa039d"
+  },
+  "website": "https://luminarylabs.dev/nexus-arcade/?game=cloud-pockets#library",
+  "rooftop": "https://luminarylabs-dev.github.io/NexusArcade-VR/",
+  "playtest": {
+    "gameId": "NXA-000100",
+    "slug": "cloud-pockets",
+    "version": "0.1.3",
+    "candidateSha256": "578de9c1073f42387d6767f7780bc26686a4d64f6bb6c979c66e0b7a9233e426",
+    "registry": "0dc2e24ad0df355dba95db594969febcbb2b6862",
+    "verified": true,
+    "websiteAction": {
+      "mode": "run",
+      "score": 0,
+      "stage": 1,
+      "frames": 98,
+      "water": [
+        2,
+        2
+      ],
+      "events": [
+        "Right wing rain"
+      ]
+    },
+    "rooftopAction": {
+      "mode": "run",
+      "score": 0,
+      "event": "Right wing rain"
+    },
+    "websiteOffline": "intro",
+    "rooftopOffline": "intro",
+    "upgrade": {
+      "from": "0.1.2",
+      "to": "0.1.3",
+      "label": "Install Cloud Pockets",
+      "hits": 1,
+      "rejection": "Cloud Pockets was not installed: NXA-000100/game.nexus: expected 713 bytes, received 2",
+      "retry": "Cloud Pockets 0.1.3 is verified and ready. Press Play to launch.",
+      "saveRetained": true
+    },
+    "files": 11,
+    "physicalHeadset": false,
+    "productionApproved": false
+  },
+  "controls": {
+    "slug": "cloud-pockets",
+    "version": "0.1.3",
+    "errors": [],
+    "touch": "Left wing rain",
+    "emulatedGamepad": "pause and resume"
+  },
+  "extendedPlay": {
+    "stage": 23,
+    "score": 15567,
+    "hp": 0,
+    "mode": "results",
+    "frames": 7720,
+    "durationSeconds": 141.646,
+    "replay": true
+  },
+  "defects": [
+    "Physical headset verification and independent production approval outstanding."
+  ],
+  "nextAction": "Test physical headset input and obtain independent play review before approval.",
+  "media": {
+    "durationSeconds": 180,
+    "sha256": "3f21c050f5c62cd8379b31c8111f65dff9f6021cdfabc58ec079821a207fd111",
+    "contentBankVerified": true,
+    "capture": "Matching gameplay code before release signature"
+  },
+  "timing": {
+    "startApproxUTC": "2026-12-15T17:42:15+00:00",
+    "candidateSeconds": 83,
+    "publishedSeconds": 1250,
+    "latestRoofCheckUTC": "2026-12-15T18:15:57.969738+00:00"
+  },
+  "productionApproved": false
+}

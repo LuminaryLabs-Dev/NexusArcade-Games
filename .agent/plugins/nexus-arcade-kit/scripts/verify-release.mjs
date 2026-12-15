@@ -52,7 +52,19 @@ for (const file of files) {
 if (!seen.has(entry)) throw Error('Missing entry');
 const {inspectPackage}=await import('./project-package.mjs');
 const runtime=inspectPackage(game,seen,name=>content.get(name));
-console.log(JSON.stringify({runtime,
+let interfaceApproval;
+if(runtime.runtime==='arcade-interface-v1'){
+  const d=JSON.parse(content.get('game.nexus'));
+  if(Object.hasOwn(d,'releaseSignature')){
+    const {verifyRelease}=await import('./package-player.mjs');
+    if(!await verifyRelease(slug,d,files))throw Error('Invalid player signature for '+slug);
+    interfaceApproval='verified-signature';
+  }else{
+    // Legacy byte grants are enforced at launch by the pinned host.
+    interfaceApproval='unsigned-check-host-grant';
+  }
+}
+console.log(JSON.stringify({runtime,interfaceApproval,
   slug, id: game.id, version: game.version, registry: pointer.ref, source: source.ref,
   files: seen.size, bytes, integrity: 'PASS', entry,
   website: 'https://luminarylabs.dev/nexus-arcade/?game=' + slug + '#library',

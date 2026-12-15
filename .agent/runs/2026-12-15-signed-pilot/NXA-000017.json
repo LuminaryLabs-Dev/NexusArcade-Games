@@ -1,0 +1,132 @@
+{
+  "gameId": "NXA-000017",
+  "game": "switchyard",
+  "version": "0.2.2",
+  "revision": "038b67ede3b4ea912ac50802a8ffba0f88fa039d",
+  "stage": "functional upgrade released",
+  "priorVersion": "0.2.1",
+  "candidateSha256": "50ae1e033592ee9879a5b1f49d6276d6424ac66018b7a05273deae90f6ec7736",
+  "gameplay": "Priority train pairs from wave seven",
+  "complexity": "Bounded functional pass",
+  "scenes": [
+    "main.scene.json"
+  ],
+  "assets": {
+    "manifest": "registry/games/NXA-000017.json",
+    "count": 15
+  },
+  "commits": {
+    "core": "35eca0668c42ce38b5db31c6f4a42dcc0711818a",
+    "site": "252f3a1cb7b919fead826be94263950bc64f5d94",
+    "vr": "f8f3859f3125140c3af3ab34687b961bb7decca3",
+    "compat": "193520d2774b4db11bfb9df802b29f03cf5d35f9",
+    "content": "c88cd8dcd4de7ce2802d7d9c9df632e8f969b508",
+    "catalog": "0dc2e24ad0df355dba95db594969febcbb2b6862",
+    "pointer": "038b67ede3b4ea912ac50802a8ffba0f88fa039d"
+  },
+  "website": "https://luminarylabs.dev/nexus-arcade/?game=switchyard#library",
+  "rooftop": "https://luminarylabs-dev.github.io/NexusArcade-VR/",
+  "playtest": {
+    "gameId": "NXA-000017",
+    "slug": "switchyard",
+    "version": "0.2.2",
+    "candidateSha256": "50ae1e033592ee9879a5b1f49d6276d6424ac66018b7a05273deae90f6ec7736",
+    "registry": "0dc2e24ad0df355dba95db594969febcbb2b6862",
+    "verified": true,
+    "websiteAction": {
+      "mode": "PLAYING",
+      "stage": 1,
+      "score": 100,
+      "clock": 22.78333333333332,
+      "switchA": 0
+    },
+    "rooftopAction": {
+      "sim": "PLAYING",
+      "score": 100
+    },
+    "websiteOffline": "TITLE",
+    "rooftopOffline": "TITLE",
+    "upgrade": {
+      "from": "0.2.1",
+      "to": "0.2.2",
+      "label": "Install Switchyard",
+      "hits": 1,
+      "rejection": "Switchyard was not installed: NXA-000017/game.nexus: expected 834 bytes, received 2",
+      "retry": "Switchyard 0.2.2 is verified and ready. Press Play to launch.",
+      "saveRetained": true
+    },
+    "files": 15,
+    "physicalHeadset": false,
+    "productionApproved": false
+  },
+  "controls": {
+    "slug": "switchyard",
+    "version": "0.2.2",
+    "errors": [],
+    "touch": "switch A"
+  },
+  "extendedPlay": {
+    "wave": 7,
+    "score": 23808,
+    "lives": 3,
+    "priority": {
+      "first": {
+        "id": "T_7_3",
+        "entrance": "S",
+        "destination": {
+          "id": "AMBER",
+          "label": "AMBER",
+          "symbol": "▲",
+          "color": "#f59e0b",
+          "glow": "#fde68a",
+          "dark": "#b45309",
+          "x": 1050,
+          "y": 130
+        },
+        "time": 9.301786400693649,
+        "speed": 125,
+        "spawned": true
+      },
+      "second": {
+        "id": "T_7_2",
+        "entrance": "N",
+        "destination": {
+          "id": "CYAN",
+          "label": "CYAN",
+          "symbol": "●",
+          "color": "#06b6d4",
+          "glow": "#a5f3fc",
+          "dark": "#0e7490",
+          "x": 1050,
+          "y": 290
+        },
+        "time": 8.501786400693648,
+        "speed": 125,
+        "spawned": true
+      },
+      "status": "earned",
+      "reward": 300,
+      "hideAt": 22.916666666666817
+    },
+    "state": "WAVE_CLEAR",
+    "durationSeconds": 322.378,
+    "replay": false
+  },
+  "defects": [
+    "Physical headset verification and independent production approval outstanding."
+  ],
+  "nextAction": "Test physical headset input and obtain independent play review before approval.",
+  "media": {
+    "durationSeconds": 180,
+    "sha256": "a0e4524149a8ae7957f2c94f745c24c72eb682f45ca0cb8cb74db64e5cb2fd55",
+    "contentBankVerified": true,
+    "capture": "Matching gameplay code before release signature"
+  },
+  "timing": {
+    "startApproxUTC": "2026-12-15T17:41:30+00:00",
+    "candidateSeconds": 144,
+    "publishedSeconds": 1295,
+    "latestRoofCheckUTC": "2026-12-15T18:16:19.955358+00:00"
+  },
+  "productionApproved": false
+}

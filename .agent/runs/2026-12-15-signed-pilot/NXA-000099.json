@@ -1,0 +1,104 @@
+{
+  "gameId": "NXA-000099",
+  "game": "orbit-swap",
+  "version": "0.1.3",
+  "revision": "038b67ede3b4ea912ac50802a8ffba0f88fa039d",
+  "stage": "functional upgrade released",
+  "priorVersion": "0.1.2",
+  "candidateSha256": "6053398dda5f7b9c5211a79b6f76b7fdb465fd6f3dbe5c7016f38fcfe3ea4740",
+  "gameplay": "Linked ring defects on even locks from eight",
+  "complexity": "Bounded functional pass",
+  "scenes": [
+    "main.scene.json"
+  ],
+  "assets": {
+    "manifest": "registry/games/NXA-000099.json",
+    "count": 11
+  },
+  "commits": {
+    "core": "35eca0668c42ce38b5db31c6f4a42dcc0711818a",
+    "site": "252f3a1cb7b919fead826be94263950bc64f5d94",
+    "vr": "f8f3859f3125140c3af3ab34687b961bb7decca3",
+    "compat": "193520d2774b4db11bfb9df802b29f03cf5d35f9",
+    "content": "c88cd8dcd4de7ce2802d7d9c9df632e8f969b508",
+    "catalog": "0dc2e24ad0df355dba95db594969febcbb2b6862",
+    "pointer": "038b67ede3b4ea912ac50802a8ffba0f88fa039d"
+  },
+  "website": "https://luminarylabs.dev/nexus-arcade/?game=orbit-swap#library",
+  "rooftop": "https://luminarylabs-dev.github.io/NexusArcade-VR/",
+  "playtest": {
+    "gameId": "NXA-000099",
+    "slug": "orbit-swap",
+    "version": "0.1.3",
+    "candidateSha256": "6053398dda5f7b9c5211a79b6f76b7fdb465fd6f3dbe5c7016f38fcfe3ea4740",
+    "registry": "0dc2e24ad0df355dba95db594969febcbb2b6862",
+    "verified": true,
+    "websiteAction": {
+      "mode": "run",
+      "score": 0,
+      "stage": 1,
+      "frames": 75,
+      "moves": 1,
+      "water": [
+        3,
+        3
+      ],
+      "events": [
+        "Clockwise"
+      ]
+    },
+    "rooftopAction": {
+      "mode": "run",
+      "score": 0,
+      "moves": 1,
+      "event": "Clockwise"
+    },
+    "websiteOffline": "intro",
+    "rooftopOffline": "intro",
+    "upgrade": {
+      "from": "0.1.2",
+      "to": "0.1.3",
+      "label": "Install Orbit Swap",
+      "hits": 1,
+      "rejection": "Orbit Swap was not installed: NXA-000099/game.nexus: expected 710 bytes, received 2",
+      "retry": "Orbit Swap 0.1.3 is verified and ready. Press Play to launch.",
+      "saveRetained": true
+    },
+    "files": 11,
+    "physicalHeadset": false,
+    "productionApproved": false
+  },
+  "controls": {
+    "slug": "orbit-swap",
+    "version": "0.1.3",
+    "errors": [],
+    "touch": "Clockwise",
+    "emulatedGamepad": "pause and resume"
+  },
+  "extendedPlay": {
+    "stage": 43,
+    "score": 24996,
+    "hp": 5,
+    "mode": "results",
+    "frames": 18000,
+    "durationSeconds": 315.728,
+    "replay": true
+  },
+  "defects": [
+    "Physical headset verification and independent production approval outstanding."
+  ],
+  "nextAction": "Test physical headset input and obtain independent play review before approval.",
+  "media": {
+    "durationSeconds": 180,
+    "sha256": "53f62f7590fb4c3ecdfd7ed6a639ee0e74781c5754bd4e9e2ea17c914b442bad",
+    "contentBankVerified": true,
+    "capture": "Matching gameplay code before release signature"
+  },
+  "timing": {
+    "startApproxUTC": "2026-12-15T17:41:52+00:00",
+    "candidateSeconds": 73,
+    "publishedSeconds": 1273,
+    "latestRoofCheckUTC": "2026-12-15T18:15:57.976315+00:00"
+  },
+  "productionApproved": false
+}

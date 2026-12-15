@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "nexus-arcade-kit",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Assemble single-file game submissions, maintain Nexus Arcade, build games, update gameplay, polish presentation or run a continuous product loop.",
   "author": {
     "name": "Luminary Labs"
