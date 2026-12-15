@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "id": "NXA-000017",
   "slug": "switchyard",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "entry": "game.nexus",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
+    "ref": "c88cd8dcd4de7ce2802d7d9c9df632e8f969b508",
     "basePath": "games/switchyard/build"
   },
   "files": [
     {
       "path": "game.nexus",
-      "bytes": 680,
-      "sha256": "bc087a460ef66221a091e1156b7e28d5fddc11a60173465c24b8efe4fb0b4a36"
+      "bytes": 834,
+      "sha256": "838b15b87fe883806c892a87c0a49d286fbe8856e772abede4ad2fd67ec16119"
     },
     {
       "path": "main.scene.json",
       "bytes": 14031,
-      "sha256": "ee6e5b2f766587758ed2896434f5d53d97b4e9b952d22ed8356fef4d22af1cea"
+      "sha256": "2b7eb50be2c6839c34a36d1235e2a938a893afd53ec4d92026e05f34d81ff215"
     },
     {
       "path": "src/app.mjs",
@@ -33,8 +33,8 @@
     },
     {
       "path": "src/checks.mjs",
-      "bytes": 11887,
-      "sha256": "d50a8073ccde9cc5e0f577e6d73c43c44d396c9c7a09aa80ff8ca4123a98626b"
+      "bytes": 14536,
+      "sha256": "7c0fb9a9478c119d29fed4816a925fe2b07b5f62bd66764ff09d5687b3991e42"
     },
     {
       "path": "src/constants.mjs",
@@ -43,8 +43,8 @@
     },
     {
       "path": "src/renderer.mjs",
-      "bytes": 22010,
-      "sha256": "7383bdf31e1bd1a481802d560f84e4ff1dc65e44a869ddf11c0a69ec0eba7909"
+      "bytes": 22679,
+      "sha256": "1c645c7b6b82e1eaaa35faac0118e1cd55a0e57390324f942d3f3f56bcb451d4"
     },
     {
       "path": "src/runtime.mjs",
@@ -53,8 +53,8 @@
     },
     {
       "path": "src/simulation.mjs",
-      "bytes": 38481,
-      "sha256": "65f905246d62be38a1e60a175586f8427536450eb36a71b187c952ceccd42fc4"
+      "bytes": 39519,
+      "sha256": "9963c818e7761ec9726ad3c380ea32385bb34dec7ab03bbce51e1bb06b32c38e"
     },
     {
       "path": "src/storage.mjs",
@@ -63,8 +63,8 @@
     },
     {
       "path": "src/ui.mjs",
-      "bytes": 21514,
-      "sha256": "d6bbe9dcc349581267315e69661c14abc69c4735fe4550bd05a66896986b47d9"
+      "bytes": 22354,
+      "sha256": "ed0e6eb9ed8f6b22fb6fc2144b5db2c137b293f26c92965fe2e444fe59f4de76"
     },
     {
       "path": "style.css",
