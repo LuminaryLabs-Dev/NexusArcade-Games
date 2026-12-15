@@ -1,3 +1,4 @@
+import {evolve} from './evolution.mjs';
 import {review} from './production-review.mjs';
 import { mkdir, readFile, writeFile, rename, rm } from 'node:fs/promises';
 import { createReadStream } from 'node:fs';
@@ -133,4 +134,4 @@ async function run(){
   }finally{await rm(temp,{force:true});}
   return s;
 }
-run().then(s=>console.log(JSON.stringify(s))).catch(e=>{console.error(e.message);process.exitCode=1;});
+(command==='evolve'?Promise.resolve().then(()=>evolve(process.argv.slice(3))):run()).then(s=>console.log(JSON.stringify(s))).catch(e=>{console.error(process.env.DEBUG?e.stack:e.message);process.exitCode=1;});

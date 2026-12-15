@@ -1,0 +1,13 @@
+# Timed coordinator pilot
+
+One worker owns one game and one assembled submission. The coordinator owns the queue, approvals, independent review, host pins, publishing and Spines. Only dispatch workers when authorized. Use GPT-6.3 Astra low for this pilot. A limited pilot stops at its specified count. Keep the denominator equal to the pinned library size.
+
+1. Start a run with node scripts/pilot.mjs init FILE INDEX. Start each game with node scripts/pilot.mjs start FILE SLUG. An optional ISO start time restores a documented start. Check status with node scripts/pilot.mjs status FILE. Keep paths stable and write from the same working directory.
+2. Read the current game Spine and immutable release. Ask the worker “What makes this game fun, what is missing and what one improvement would you make? Plan only.” Record the answer. Approve one bounded mechanic, feedback, progression, control, recovery and acceptance test. Avoid exposing another worker's files.
+3. Authorize implementation only after scope approval. Have the worker return a single assembled update, mirrored source and build, tests and a replay. Start the next alignment while the coordinator reviews the first bundle. Measure overlapping wall times independently.
+4. Advance with node scripts/pilot.mjs advance FILE SLUG REPORT. Each JSON report needs slug, id, phase and evidence. Read scripts/pilot.mjs for phase fields. After build, bind every report to the bundle sha256. Correct failures before proceeding. Start a fresh attempt log on a changed bundle, preserving prior evidence.
+5. Check actual gameplay, feedback and recovery independently. Reuse shared checks only for unchanged dependencies. Batch approved runtime hashes and host locks when authorized. Never move the registry pointer until both deployed hosts support the candidate. Verify live identities and input before marking public.
+6. Continue the existing product-loop checkpoint and its full evidence gates. Capture and verify 180 seconds, verify the bank asset by ID, parent and SHA-256, then reconcile the Spine against readback. A candidate clip stays labeled development until verified. Only count a completed matching product checkpoint. Report elapsed seconds, blocked stages and completed/total separately.
+7. Finish functional coverage for all registered games before returning for depth and polish passes. Keep a separate queue per pass and retain earlier checkpoints. Production approval requires independent and device evidence.
+
+Apply [gameplay evolution](evolution.md). Include the approved evolution directory and objective in scope. Review and publish reread the immutable build, evidence and reviewer identity. Route failed reviews through iterate and complete the collection before next-pass.

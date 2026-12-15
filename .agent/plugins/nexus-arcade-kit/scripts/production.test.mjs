@@ -9,7 +9,7 @@ import path from 'node:path';
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const meta={id:'NXA-999721',title:'Pilot',slug:'pilot',entry:'game.nexus',version:'0.1.0',registryPending:true};
 const d={...meta,schemaVersion:1,scenes:['scene.json'],startScene:'scene.json',inputActions:['jump'],saveNamespace:'pilot',assets:[],requiredCapabilities:['configured-scene']};
-const scene={composition:{schema:'nexusengine.composition-tree/1',registryHash:'sha256:'+'a'.repeat(64),rootNodeId:'root',nodes:[{id:'root'}]},sceneFormat:'nexusengine.configured-scene/1',engine:{ref:engineRef,repository:'LuminaryLabs-Dev/NexusEngine'},packet:{assembly:{nodes:[{id:'pilot'}]}},settings:{seconds:300},bindings:{pilot:{player:true,characterId:'pilot',playerId:'p'}}};
+const scene={composition:{schema:'nexusengine.composition-tree/1',registryHash:'sha256:'+'a'.repeat(64),rootNodeId:'root',nodes:[{id:'root'}]},sceneFormat:'nexusengine.configured-scene/1',engine:{ref:engineRef,repository:'LuminaryLabs-Dev/NexusEngine'},packet:{assembly:{nodes:[{id:'pilot'}]}},settings:{seconds:45},bindings:{pilot:{player:true,characterId:'pilot',playerId:'p'}}};
 const check=(s=scene,m=meta,g=d)=>inspectPackage(m,new Set(['game.nexus','scene.json']),p=>JSON.stringify(p==='game.nexus'?g:s));
 test('actual configured-scene contract and legacy HTML',()=>{
  for(const composition of [undefined,{schema:'nexusengine.composition/1'},{...scene.composition,nodes:[]}])
@@ -30,12 +30,12 @@ test('publication needs live discovery, all cabinets, matched source and bytes',
  await writeFile(path.join(dir,'bundle'),bytes);
  const payload=hash(JSON.stringify(files.slice(2).map(f=>[f.path.slice(6),hash(f.text)])));
  const r={candidateSha256:hash(bytes),version:meta.version,gameId:meta.id,game:meta.slug,cycle:1};
- const q=r.review={...r,engine:engineRef,bundle:'bundle',discovery:'public',publishable:true,original:true,threeDimensional:true,tests:{},blockers:[],payload,websitePayload:payload,timing:{active:300,pause:120,wall:420},expectedCabinets:['a','b'],cabinets:['a','b'].map(id=>({id,play:'fixture',payload,passed:true}))};
+ const q=r.review={...r,engine:engineRef,bundle:'bundle',discovery:'public',publishable:true,original:true,threeDimensional:true,tests:{},blockers:[],payload,websitePayload:payload,session:{type:'short-rounds',expectedEngagementMinutes:5,forcedTimeLimit:false,naturalEnding:'Finish',restartBehavior:'Replay',continueReason:'Higher route'},expectedCabinets:['a','b'],cabinets:['a','b'].map(id=>({id,play:'fixture',payload,passed:true}))};
  for(const k of ['consumer','websiteCommit','rooftopCommit','source'])q[k]='a'.repeat(40);
  for(const k of 'lock provider rollback intent core kit rules host publicApi saveCompatibility visual interaction accessibility performance audio reviewer deviations'.split(' '))q[k]='fixture';
- for(const k of 'start choice failure recovery win replay close reopen headset isolation countdown pauseExpiry wallLimit progression finalMinute settings results identity independentReview'.split(' '))q.tests[k]='fixture';
- await review(r,dir);
- for(const bad of [{discovery:'isolated'},{cabinets:q.cabinets.slice(1)},{websitePayload:'wrong'},{tests:{}},{version:'other'},{timing:{active:90}},{blockers:['unverified']}])
+ for(const k of 'start choice failure recovery win replay close reopen headset isolation pacing restart progression mastery settings results identity independentReview'.split(' '))q.tests[k]='fixture';
+ await assert.rejects(review(r,dir),/Gameplay review workspace/);
+ for(const bad of [{discovery:'isolated'},{cabinets:q.cabinets.slice(1)},{websitePayload:'wrong'},{tests:{}},{version:'other'},{session:{type:'unknown'}},{blockers:['unverified']}])
    await assert.rejects(review({...r,review:{...q,...bad}},dir));
  await writeFile(path.join(dir,'bundle'),bytes+' ');
  await assert.rejects(review(r,dir),/Bundle changed/);

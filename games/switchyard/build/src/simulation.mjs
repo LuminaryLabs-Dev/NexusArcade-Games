@@ -513,6 +513,13 @@ export class Train {
 // =============================================================================
 // SECTION 7: GAME SIMULATION & RULES
 // =============================================================================
+// Session-local rotation. Restart Wave reuses the active timetable.
+const OPENINGS = [
+  { name: 'Dawn', routes: 'CAACAC' },
+  { name: 'Noon', routes: 'CACCAA' },
+  { name: 'Dusk', routes: 'CAACCA' }
+];
+
 export class GameSimulation {
   constructor(audio, storage) {
     this.audio = audio;
@@ -528,6 +535,7 @@ export class GameSimulation {
     this.signalN = new EntranceSignal('SIG_N', 'NORTH SIGNAL', 'N', 240, 190, 240, 140);
     this.signalS = new EntranceSignal('SIG_S', 'SOUTH SIGNAL', 'S', 240, 530, 240, 580);
 
+    this.openingIndex = -1;
     // Gameplay state
     this.state = 'TITLE'; // 'TITLE', 'PLAYING', 'PAUSED', 'WAVE_CLEAR', 'VICTORY', 'GAME_OVER', 'TUTORIAL'
     this.isEndless = false;
@@ -558,7 +566,12 @@ export class GameSimulation {
     this.tutorialHoldingSatisfied = false;
   }
 
+  get nextOpening() {
+    return OPENINGS[(this.openingIndex + 1) % OPENINGS.length];
+  }
+
   startStandardRun() {
+    this.openingIndex = (this.openingIndex + 1) % OPENINGS.length;
     this.isEndless = false;
     this.currentWave = 1;
     this.score = 0;
@@ -588,6 +601,7 @@ export class GameSimulation {
   setupWave(waveNum) {
     this.waveCheckpoint = { score: this.score, streak: this.streak, lives: this.lives };
     this.currentWave = waveNum;
+    this.opening = waveNum === 1 ? OPENINGS[Math.max(0, this.openingIndex)] : null;
     this.waveTimer = 0;
     this.waveDeliveredCount = 0;
     this.waveResolvedCount = 0;
@@ -664,7 +678,9 @@ export class GameSimulation {
       // Step backwards through every unlocked station, even with three tracks.
       const count = availableDestinations.length;
       const destIdx = (waveNum + i * (count - 1)) % count;
-      const destination = availableDestinations[destIdx];
+      const destination = this.opening
+        ? (this.opening.routes[i] === 'C' ? STATIONS.CYAN : STATIONS.AMBER)
+        : availableDestinations[destIdx];
 
       this.spawnSchedule.push({
         id: `T_${waveNum}_${i}`,
@@ -693,6 +709,7 @@ export class GameSimulation {
   }
 
   startTutorial() {
+    this.opening = null;
     this.priority = null;
     this.express = null;
     this.state = 'TUTORIAL';

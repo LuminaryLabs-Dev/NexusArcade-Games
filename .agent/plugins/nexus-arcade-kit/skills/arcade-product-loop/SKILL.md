@@ -27,3 +27,5 @@ Follow the [checkpoint contract](../../references/product-loop.md) in order. The
 After each phase advance with its JSON report. Preserve failed evidence and resume at the unmet gate. If a build or accepted record changes, restart review for the same cycle and invalidate stale evidence. Never claim an upload or deployment from a local report alone. Report progress, blockers, next action and the complete active goal after every cycle. For a catalog mission keep separate checkpoints per permanent game ID, select the next unmet objective and stop at the user's completion criteria. Never infer write authority from a loop.
 
 Follow the [production review](../../references/production-review.md) for the worker trial, current consumer checks, publishability evidence, remote receipts and catalog count.
+
+Use [gameplay evolution](../../references/evolution.md) for the one-objective scope, natural sessions, evidence, corrections and review gates. Check [engine domains, scale and particles](../../references/engine-and-scale.md) against the exact consumer before authoring.

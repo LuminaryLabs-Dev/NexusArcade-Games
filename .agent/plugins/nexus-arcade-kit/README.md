@@ -1,5 +1,8 @@
 # Nexus Arcade Kit
 
+Use [gameplay evolution](references/evolution.md) for scoped review in v0.9 and [engine domains, scale and particles](references/engine-and-scale.md) for authoring. Start a new original title with scripts/new-game.mjs. Every scoped correction returns through scripts/product-loop.mjs evolve review. The independent production gate additionally requires observed human play.
+
+
 Version 0.7.0. A Codex-style plugin and resumable CLI for one Engine-backed Arcade game at a time. It uses the existing game-definition workflow and adds a required quality-and-repair loop before authorized registration.
 
 Canonical location: `.agent/plugins/nexus-arcade-kit/`. Repository discovery: `.agents/plugins/marketplace.json`. Portable identity: `plugin.json`; Codex compatibility identity: `.codex-plugin/plugin.json`. No new MCP server, automatic publishing hook or credentials are included.

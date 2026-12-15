@@ -1,11 +1,13 @@
 ---
 name: nexus-arcade-kit
-description: Assemble a single game submission or select Nexus Arcade Maintenance, Game Building, Game Updating, Game Polish or Product Loop from the requested outcome.
+description: Make a new game, evolve actual gameplay, assemble a single submission or select Nexus Arcade Maintenance, Game Building, Game Updating, Game Polish or Product Loop from the requested outcome.
 ---
 
 # Nexus Arcade Kit
 
-For “make a new game”, load [single prompt production](../../references/new-game.md) first. Use its working Spine and candidate handoff.
+“Make a new game with [@Nexus Arcade Kit](plugin://nexus-arcade-kit@personal)” is a complete brief. Select Game Building. Read [single prompt production](../../references/new-game.md), [gameplay evolution](../../references/evolution.md) and [engine and scale](../../references/engine-and-scale.md). Reuse an assigned trial or run node scripts/new-game.mjs from the installed kit with an absolute, authorized trial parent. Choose an original idea, scope it, build the actual game, play it, correct defects, assemble it and return the tested package and Spine. Continue beyond scaffolding. No publishing authority is implied.
+
+For upgrades, use [gameplay evolution](../../references/evolution.md) before coding. Five minutes is expected engagement. Scope one objective and multiple strategies. Review actual play, fix the highest-impact failure and replay until the scoped tests pass or a documented blocker remains.
 
 For a single bundle, folder handoff, or request to collect game parts, first use [submission intake](../arcade-submission/SKILL.md). This is a shared input step for all modes.
 

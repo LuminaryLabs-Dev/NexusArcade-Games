@@ -11,4 +11,6 @@ Pin the existing game ID, slug, registration state and source revision. Reproduc
 
 For a complexity target, use the [scope rubric](../../references/submission.md#scope-and-parity). Carry the target and observable playtest criteria through packing, assembly, gap repair and final playtesting. For existing mirrored games set mirrorSource to true. Repack and check the exact final bytes before integration.
 
-Apply the [five-minute run contract](../../references/production-review.md#five-minute-run-contract) and track missing host capabilities separately.
+Apply the [natural session review](../../references/production-review.md#natural-session-review) and track missing host capabilities separately.
+
+Use [gameplay evolution](../../references/evolution.md) for the one-objective scope, natural sessions, evidence, corrections and review gates. Check [engine domains, scale and particles](../../references/engine-and-scale.md) against the exact consumer before authoring.

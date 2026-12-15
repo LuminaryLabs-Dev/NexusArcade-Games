@@ -14,6 +14,22 @@ function ticks(sim, count) { for (let i = 0; i < count; i++) sim.update(SIM_DT);
 export function runChecks() {
   const results = [];
   function check(name, fn) { try { fn(); results.push({ name, passed: true }); } catch (e) { results.push({ name, passed: false, error: e.message }); } }
+  check('Balanced opening rotates on new runs and survives wave restart', () => {
+    const {sim} = fixture();
+    const route = () => sim.spawnSchedule.map(item => item.destination.id[0]).join('');
+    for (const expected of ['CAACAC', 'CACCAA', 'CAACCA', 'CAACAC']) {
+      const next = sim.nextOpening;
+      sim.startStandardRun();
+      assert(sim.opening === next && route() === expected);
+      ticks(sim, 420);
+      sim.restartWave();
+      assert(sim.opening === next && route() === expected && !sim.spawnSchedule.some(item => item.spawned));
+      sim.setupWave(2);
+      assert(!sim.opening && route() === 'ACACAC');
+    }
+    sim.startTutorial(); assert(!sim.opening);
+    sim.startEndlessRun(); assert(!sim.opening);
+  });
   check('Green signal actually releases a train beyond the approach', () => {
     const {sim} = fixture(); sim.state = 'PLAYING'; sim.waveTotalTrains = 99;
     const train = new Train('release', 'N', STATIONS.AMBER, 100); sim.trains = [train];

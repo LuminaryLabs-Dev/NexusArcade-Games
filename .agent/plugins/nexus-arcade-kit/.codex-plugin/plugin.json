@@ -1,7 +1,7 @@
 {
   "name": "nexus-arcade-kit",
-  "version": "0.8.0",
-  "description": "Assemble single-file game submissions, maintain Nexus Arcade, build games, update gameplay, polish presentation or run a continuous product loop.",
+  "version": "0.9.0",
+  "description": "Create and evolve games with evidence, assemble single-file submissions, maintain Nexus Arcade, build games, update gameplay, polish presentation or run a continuous product loop.",
   "skills": "./skills/",
   "interface": {
     "displayName": "Nexus Arcade Kit",

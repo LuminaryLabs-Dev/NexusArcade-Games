@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "NXA-000017",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "startScene": "main.scene.json",
   "scenes": [
     "main.scene.json"
@@ -32,5 +32,5 @@
     "restart"
   ],
   "saveNamespace": "nexus-arcade:switchyard",
-  "releaseSignature": "6f94b34a47c8988158ad17c2bbc6d387b0eb3abf4673b6f19af07b7f17c89e28d7dafb60c99ad7ecf6d4baaaf6267e318628fb55a05f071b19533dd3d21e00d3"
+  "releaseSignature": "a5875f3c209d495fc219fe86c1154e19b0f186f3578493eac459e5a9c588763fdb0aa8e5b88150ebfcab1924ee44d4986d5683c858003e59565d4edd74af096a"
 }

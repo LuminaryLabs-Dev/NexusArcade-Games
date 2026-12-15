@@ -14,7 +14,7 @@ export function compose(base,definition){
  assert.equal(base.engine.repository,'LuminaryLabs-Dev/NexusEngine');
  assert.equal(base.sceneFormat,'nexusengine.configured-scene/1');
  assert.match(slug,/^[a-z0-9]+(-[a-z0-9]+)*$/);
- assert(title&&settings?.seconds===300&&settings.goal>0);
+ assert(title&&settings?.goal>0&&(settings.seconds==null||(Number.isFinite(settings.seconds)&&settings.seconds>0)));
  const source=base.packet,{hash,...body}=source;
  assert.equal(hash,digest(body),'Review a valid evaluated packet before selecting templates');
  const s=copy(base),p=s.packet;

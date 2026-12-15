@@ -147,6 +147,7 @@ export class UIManager {
       this.audio.ensureContext();
       this.hideAllPanels();
       this.controller.resetInput(); this.sim.startStandardRun();
+      this.updateHUD();
     });
 
     this.listen(document.getElementById('btn-start-tutorial'), 'click', () => {
@@ -188,7 +189,7 @@ export class UIManager {
     this.listen(document.getElementById('btn-restart-current'), 'click', () => {
       this.hideAllPanels();
       if (this.resumeState === 'TUTORIAL') { this.controller.resetInput(); this.sim.startTutorial(); this.updateTutorialBanner(1); }
-      else { this.controller.resetInput(); this.sim.restartWave(); }
+      else { this.controller.resetInput(); this.sim.restartWave(); this.updateHUD(); }
     });
     this.listen(document.getElementById('btn-quit-title'), 'click', () => {
       this.hideAllPanels();
@@ -219,6 +220,7 @@ export class UIManager {
     this.listen(document.getElementById('btn-retry-run'), 'click', () => {
       this.hideAllPanels();
       this.controller.resetInput(); this.sim.startStandardRun();
+      this.updateHUD();
     });
     this.listen(document.getElementById('btn-go-title'), 'click', () => {
       this.hideAllPanels();
@@ -455,7 +457,11 @@ export class UIManager {
   }
 
   showGameOver(reason) {
-    document.getElementById('game-over-reason').textContent = reason || 'Incident capacity exceeded.';
+    const cause = reason || 'Incident capacity exceeded.';
+    const retry = this.sim.opening
+      ? ` Retry on ${this.sim.nextOpening.name}. The order changes after train 2. Leave B in place for matching stops.`
+      : '';
+    document.getElementById('game-over-reason').textContent = cause + retry;
     document.getElementById('go-score').textContent = this.sim.score.toLocaleString();
     document.getElementById('go-wave').textContent = this.sim.isEndless ? `Endless W${this.sim.currentWave}` : `Wave ${this.sim.currentWave}`;
     this.showPanel(this.panelGameOver);
@@ -487,6 +493,10 @@ export class UIManager {
       const complete = delivered === required;
       const goal = complete ? 'Complete' : `Turbo arrivals ${delivered}/${required}`;
       let label = `${station.symbol} ${station.label} EXPRESS · ${goal} · +${reward}`;
+      if (this.sim.opening) {
+        const route = this.sim.spawnSchedule.map(item => item.destination.symbol).join(' ');
+        label = `${this.sim.opening.name}  ${route} · Safe ${this.sim.waveDeliveredCount}/6 · ${station.symbol} Turbo ${complete ? '✓' : '+200'}`;
+      }
       const pair = this.sim.priority;
       const showPair = pair && this.sim.waveTimer >= pair.second.time - 3 &&
         (!pair.hideAt || this.sim.waveTimer < pair.hideAt);

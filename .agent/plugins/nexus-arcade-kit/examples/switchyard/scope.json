@@ -1,0 +1,202 @@
+{
+  "game": "switchyard",
+  "gameId": "NXA-000017",
+  "worker": "evolve_switchyard",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "role": "replayability",
+  "version": "0.2.3",
+  "started": "2026-12-15T18:55:07Z",
+  "scope": "Replay the opening dispatch",
+  "creativeIntent": "Read the yard and act on the next two stations under pressure.",
+  "primaryObjective": "Maximize safe deliveries through the railway network.",
+  "progressKey": "delivered",
+  "weakness": "Alternating B clears every opening after a retry.",
+  "plan": "Rotate three balanced opening timetables on a new standard run, and hold the pattern during wave practice.",
+  "playerExperience": [
+    "Read the six-stop preview",
+    "Choose whether to switch, hold a signal or accelerate",
+    "Recover and try another route"
+  ],
+  "implement": [
+    "Three opening orders",
+    "Safe delivery count and symbols",
+    "Immediate recovery preview"
+  ],
+  "preserve": [
+    "Switch controls",
+    "Ten waves and endless mode",
+    "Express contracts, priority pairs and saves",
+    "Public installation compatibility"
+  ],
+  "exclude": [
+    "Engine changes",
+    "Other games",
+    "Save migration",
+    "Economy redesign"
+  ],
+  "allowedFiles": [
+    "install/game.json",
+    "build/src/simulation.mjs",
+    "build/src/ui.mjs",
+    "build/src/checks.mjs",
+    "build/src/renderer.mjs",
+    "build/main.scene.json",
+    "build/game.nexus",
+    "source/src/simulation.mjs",
+    "source/src/ui.mjs",
+    "source/src/checks.mjs",
+    "source/src/renderer.mjs",
+    "source/main.scene.json",
+    "source/game.nexus"
+  ],
+  "baselineSha256": "50ae1e033592ee9879a5b1f49d6276d6424ac66018b7a05273deae90f6ec7736",
+  "strategies": [
+    {
+      "id": "route",
+      "action": "Use B to match the upcoming symbols. Hold for identical stations.",
+      "tradeoff": "Leave the whistle unused for a wider timing window.",
+      "contribution": "Deliver all six safely."
+    },
+    {
+      "id": "express",
+      "action": "Whistle while the first train approaches Cyan.",
+      "tradeoff": "Act sooner to preserve the streak.",
+      "contribution": "Advance the same six deliveries with a contract bonus."
+    },
+    {
+      "id": "signal",
+      "action": "Hold South at 10 seconds, release at 13.5 and route the new gap.",
+      "tradeoff": "Later South arrival changes the switch window.",
+      "contribution": "Separate arrivals to protect safe throughput."
+    }
+  ],
+  "session": {
+    "type": "standard-arcade",
+    "expectedEngagementMinutes": 5,
+    "forcedTimeLimit": false,
+    "naturalEnding": "A dispatch resolves when all scheduled trains arrive or the yard runs out of lives. Ten waves complete the shift.",
+    "restartBehavior": "Retry changes the opening. Restart Wave restores the checkpoint.",
+    "continueReason": "Improve on the previous safe count while attempting an express bonus."
+  },
+  "outcomes": {
+    "success": [
+      "WAVE_CLEAR",
+      "VICTORY"
+    ],
+    "failure": [
+      "GAME_OVER"
+    ]
+  },
+  "acceptance": [
+    {
+      "metric": "metrics.changedRetries",
+      "op": ">=",
+      "value": 1,
+      "reason": "Give Retry Run a different opening."
+    },
+    {
+      "metric": "metrics.clearedPatterns",
+      "op": ">=",
+      "value": 3,
+      "reason": "Clear three balanced schedules."
+    },
+    {
+      "metric": "metrics.viable",
+      "op": ">=",
+      "value": 3,
+      "reason": "Test three distinct ways to make deliveries."
+    },
+    {
+      "metric": "metrics.maxRestartMs",
+      "op": "<=",
+      "value": 2000,
+      "reason": "Return to play within two seconds."
+    },
+    {
+      "metric": "metrics.stableRestarts",
+      "op": ">=",
+      "value": 1,
+      "reason": "Practice must keep the same timetable."
+    },
+    {
+      "metric": "metrics.firstActionSeconds",
+      "op": "<=",
+      "value": 10,
+      "reason": "Let the first switch affect the yard early."
+    },
+    {
+      "metric": "runs.habit-0.end.delivered",
+      "op": "<=",
+      "value": 5,
+      "reason": "Break the memorized alternating solution."
+    },
+    {
+      "metric": "runs.exploit-0.end.score",
+      "op": "===",
+      "value": 1200,
+      "reason": "Reject repeated whistle rewards."
+    },
+    {
+      "metric": "runs.touch-0.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Clear on a touch viewport."
+    },
+    {
+      "metric": "runs.keys-0.end.score",
+      "op": "===",
+      "value": 950,
+      "reason": "Retain score on Dawn"
+    },
+    {
+      "metric": "runs.keys-0.end.lives",
+      "op": "===",
+      "value": 3,
+      "reason": "Retain lives on Dawn"
+    },
+    {
+      "metric": "runs.keys-0.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Retain delivered on Dawn"
+    },
+    {
+      "metric": "runs.keys-1.end.score",
+      "op": "===",
+      "value": 1200,
+      "reason": "Retain score on Noon"
+    },
+    {
+      "metric": "runs.keys-1.end.lives",
+      "op": "===",
+      "value": 3,
+      "reason": "Retain lives on Noon"
+    },
+    {
+      "metric": "runs.keys-1.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Retain delivered on Noon"
+    },
+    {
+      "metric": "runs.keys-2.end.score",
+      "op": "===",
+      "value": 1200,
+      "reason": "Retain score on Dusk"
+    },
+    {
+      "metric": "runs.keys-2.end.lives",
+      "op": "===",
+      "value": 3,
+      "reason": "Retain lives on Dusk"
+    },
+    {
+      "metric": "runs.keys-2.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Retain delivered on Dusk"
+    }
+  ],
+  "pass": 1
+}
