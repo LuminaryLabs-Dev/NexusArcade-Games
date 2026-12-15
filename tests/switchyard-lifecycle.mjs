@@ -13,11 +13,17 @@ async function exercise(){
   const frame=document.querySelector('iframe');
   async function open(){
     const loaded=new Promise(resolve=>frame.onload=resolve);
-    frame.src='/build/index.html';
+    const {surface,preparePackage}=await import('/package-player.mjs');
+    const manifest=await (await fetch('/manifest.json')).json();
+    const pkg=await preparePackage(manifest,manifest,key=>location.origin+'/build/'+key,new AbortController().signal);
+    frame.srcdoc=surface;
     await loaded;
+    await pkg.mount(frame);
     const w=frame.contentWindow;
     for(let i=0;i<150&&!w.switchyard;i++)await new Promise(resolve=>setTimeout(resolve,100));
     check(w.switchyard?.sim.state==='TITLE','Title did not mount');
+    const gl=w.switchyard.renderer.view.gl;
+    check(gl.getParameter(gl.DEPTH_BITS)>0&&gl.isEnabled(gl.DEPTH_TEST),'Missing depth test');
     return w.switchyard;
   }
   function click(name){
@@ -68,6 +74,11 @@ async function exercise(){
 
 const game=await realpath(process.argv[2]||'games/switchyard');
 const root=await realpath(path.join(game,'build'));
+const player=await readFile(new URL('../.agent/plugins/nexus-arcade-kit/scripts/package-player.mjs',import.meta.url));
+const manifest=await readFile(path.join(game,'install/manifest.json')).catch(e=>{
+  if(e.code!=='ENOENT')throw e;
+  return readFile(new URL('../registry/games/NXA-000017.json',import.meta.url));
+});
 const chrome=[process.env.CHROME_PATH,'google-chrome','chromium','chromium-browser','/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'].find(x=>x&&spawnSync(x,['--version'],{stdio:'ignore'}).status===0);
 assert(chrome,'Set CHROME_PATH to Chrome or Chromium');
 const content={'.html':'text/html','.mjs':'text/javascript','.js':'text/javascript','.css':'text/css','.nexus':'application/json','.json':'application/json'};
@@ -75,6 +86,8 @@ const driver='<!doctype html><body><iframe width="1280" height="720"></iframe><s
 const server=createServer(async(req,res)=>{
   try{
     if(req.url==='/'){res.writeHead(200,{'Content-Type':'text/html'});res.end(driver);return}
+    if(req.url==='/package-player.mjs'){res.writeHead(200,{'Content-Type':'text/javascript'});res.end(player);return}
+    if(req.url==='/manifest.json'){res.writeHead(200,{'Content-Type':'application/json'});res.end(manifest);return}
     if(!req.url.startsWith('/build/'))throw Error('Not a game file');
     const file=await realpath(path.join(root,req.url.slice(7)));
     if(!file.startsWith(root+path.sep))throw Error('Outside build');

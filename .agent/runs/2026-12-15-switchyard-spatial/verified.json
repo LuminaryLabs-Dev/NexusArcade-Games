@@ -1,0 +1,518 @@
+{
+  "game": "switchyard",
+  "gameId": "NXA-000017",
+  "version": "0.3.0",
+  "pass": 1,
+  "scope": "A grade-separated South viaduct and a physical signal desk",
+  "worker": "yard_3d",
+  "reviewer": "coordinator",
+  "kind": "automated",
+  "candidateSha256": "8519979612da3e7a88754864afc301cdc67876c9ac670e8c0c5cd8da7882be88",
+  "baselineSha256": "37361de6fcc3211a94320236436dbc153ec3cb0c80e84d752683f334d6bc238c",
+  "delta": [
+    "build/game.nexus",
+    "build/main.scene.json",
+    "build/src/app.mjs",
+    "build/src/checks.mjs",
+    "build/src/renderer.mjs",
+    "build/src/runtime.mjs",
+    "build/src/simulation.mjs",
+    "build/src/ui.mjs",
+    "build/style.css",
+    "install/game.json",
+    "source/game.nexus",
+    "source/main.scene.json",
+    "source/src/app.mjs",
+    "source/src/checks.mjs",
+    "source/src/renderer.mjs",
+    "source/src/runtime.mjs",
+    "source/src/simulation.mjs",
+    "source/src/ui.mjs",
+    "source/style.css",
+    "build/src/cabinet.mjs",
+    "build/src/geometry.mjs",
+    "source/src/cabinet.mjs",
+    "source/src/geometry.mjs"
+  ],
+  "artifacts": {
+    "release-review.json": "fea16ebe72c4e998b1a573a644e18b4b7f178b0c798e8b2a9b03aeb34c3f6173",
+    "release.json": "8519979612da3e7a88754864afc301cdc67876c9ac670e8c0c5cd8da7882be88",
+    "baseline.json": "37361de6fcc3211a94320236436dbc153ec3cb0c80e84d752683f334d6bc238c",
+    "release-trace.json": "25c4c02c746e37f3e8948e16140ecf4cae36c65407d8b7382b4839cf3915dc1b",
+    "prior-trace.json": "20b876002abc2ecc53f414ce1c536f65116a4872bf65d9756884fe3bb8c9a1dd",
+    "release-space.json": "333bff699f0788f264772b4f3df552df52cc4034ba8b5a709446c7fa86505018",
+    "release-station.png": "e3a2c80d05fc6f1f8c1a3612e2b4e5548eb4bb673d2797312857c016d1d49a3c",
+    "release-settings.png": "ec04dc9c12f4d1e6d3a1ba7223f9bb9476f1ff2cdc05a8f05275ccbc4ba3813e",
+    "release-lesson.png": "8c6175d7e9518023fac5414a0dde9b24b5b55bebf856380f8bb8bdbfb69a495f",
+    "release-straight.png": "7282d934a1f7d51bec25886a096878ad49f756c3955876cd68229d5a74829fab",
+    "release-angled.png": "5787ac83f41d83155abcb6d8b572b7693c0c83ead871dcd378afd8dd68ee60c8",
+    "release-divert.png": "af394727f4fc8ad3678f67e19783078de42726ff36fb4cf35c74305c9ae2017d",
+    "release-pause.png": "a1c25470b54b56a5971103b92bbb1bda9119968e0a709bc0940e7661b36421f2",
+    "release-touch.png": "6e8c5c6fe8cd93f2c9a7a75d93022a3f6b5ec0790fb6147db9ab566bf4217e9d",
+    "release-cabinet-title.png": "af31d51eb3c67fb23f2fd85a3fef86e1d56f4271106dc683c2d2bac56c11906b",
+    "release-cabinet-lever.png": "5e709895f244fb60ef5a8a4703b059e6c8eaf3a9efc22044922346a5b8ae1b19",
+    "release-crossing.png": "21e1e2526df41d4674c6d4a13fb3da6e9dc00381cb522c995b9786478c400355",
+    "release-touch-0.png": "2a9ec0612c1bc72939a29506604da9d00cf086502c5f230f20434c2b6bd6633d",
+    "release-keys-1.png": "2627ac59242bcb21a92755d17ce9ff1b5dcb392b1eb960643ef60b09b6f29d36"
+  },
+  "criteria": [
+    {
+      "metric": "metrics.changedRetries",
+      "op": ">=",
+      "value": 1,
+      "reason": "Give Retry Run a different opening.",
+      "previous": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "metric": "metrics.clearedPatterns",
+      "op": ">=",
+      "value": 3,
+      "reason": "Clear three balanced schedules.",
+      "previous": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "metric": "metrics.viable",
+      "op": ">=",
+      "value": 4,
+      "reason": "Test three distinct ways to make deliveries.",
+      "previous": 4,
+      "actual": 4,
+      "pass": true
+    },
+    {
+      "metric": "metrics.maxRestartMs",
+      "op": "<=",
+      "value": 2000,
+      "reason": "Return to play within two seconds.",
+      "previous": 86,
+      "actual": 8,
+      "pass": true
+    },
+    {
+      "metric": "metrics.stableRestarts",
+      "op": ">=",
+      "value": 1,
+      "reason": "Practice must keep the same timetable.",
+      "previous": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "metric": "metrics.firstActionSeconds",
+      "op": "<=",
+      "value": 10,
+      "reason": "Let the first switch affect the yard early.",
+      "previous": 1.033,
+      "actual": 1.033,
+      "pass": true
+    },
+    {
+      "metric": "runs.habit-0.end.delivered",
+      "op": "<=",
+      "value": 5,
+      "reason": "Break the memorized alternating solution.",
+      "previous": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "metric": "runs.exploit-0.end.score",
+      "op": "===",
+      "value": 1200,
+      "reason": "Reject repeated whistle rewards.",
+      "previous": 1200,
+      "actual": 1200,
+      "pass": true
+    },
+    {
+      "metric": "runs.touch-0.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Clear on a touch viewport.",
+      "previous": 6,
+      "actual": 6,
+      "pass": true
+    },
+    {
+      "metric": "runs.keys-0.end.score",
+      "op": "===",
+      "value": 950,
+      "reason": "Retain score on Dawn",
+      "previous": 950,
+      "actual": 950,
+      "pass": true
+    },
+    {
+      "metric": "runs.keys-0.end.lives",
+      "op": "===",
+      "value": 3,
+      "reason": "Retain lives on Dawn",
+      "previous": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "metric": "runs.keys-0.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Retain delivered on Dawn",
+      "previous": 6,
+      "actual": 6,
+      "pass": true
+    },
+    {
+      "metric": "runs.keys-1.end.score",
+      "op": "===",
+      "value": 1200,
+      "reason": "Retain score on Noon",
+      "previous": 1200,
+      "actual": 1200,
+      "pass": true
+    },
+    {
+      "metric": "runs.keys-1.end.lives",
+      "op": "===",
+      "value": 3,
+      "reason": "Retain lives on Noon",
+      "previous": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "metric": "runs.keys-1.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Retain delivered on Noon",
+      "previous": 6,
+      "actual": 6,
+      "pass": true
+    },
+    {
+      "metric": "runs.keys-2.end.score",
+      "op": "===",
+      "value": 1200,
+      "reason": "Retain score on Dusk",
+      "previous": 1200,
+      "actual": 1200,
+      "pass": true
+    },
+    {
+      "metric": "runs.keys-2.end.lives",
+      "op": "===",
+      "value": 3,
+      "reason": "Retain lives on Dusk",
+      "previous": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "metric": "runs.keys-2.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Retain delivered on Dusk",
+      "previous": 6,
+      "actual": 6,
+      "pass": true
+    },
+    {
+      "metric": "runs.bridge-0.end.bridgeDelivered",
+      "op": ">=",
+      "value": 1,
+      "reason": "Deliver over the elevated bypass.",
+      "previous": 0,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "metric": "runs.bridge-0.end.score",
+      "op": ">=",
+      "value": 1100,
+      "reason": "Earn the viaduct premium.",
+      "previous": 950,
+      "actual": 1100,
+      "pass": true
+    }
+  ],
+  "metrics": {
+    "completed": 9,
+    "recovered": 1,
+    "changedRetries": 1,
+    "practice": 1,
+    "stableRestarts": 1,
+    "failures": 2,
+    "consecutiveRuns": 3,
+    "firstActionSeconds": 1.033,
+    "firstRewardSeconds": 18,
+    "maxRestartMs": 8,
+    "crashes": 0,
+    "viable": 4,
+    "clearedPatterns": 3
+  },
+  "pacing": {
+    "firstActionSeconds": {
+      "goal": 10,
+      "actual": 1.033,
+      "met": true
+    },
+    "maxRestartMs": {
+      "goal": 2000,
+      "actual": 8,
+      "met": true
+    },
+    "decisionSeconds": {
+      "goal": 30,
+      "actual": null,
+      "met": null
+    },
+    "masterySeconds": {
+      "goal": 120,
+      "actual": null,
+      "met": null
+    },
+    "objectiveSeconds": {
+      "goal": 10,
+      "actual": null,
+      "met": null
+    },
+    "feedbackMs": {
+      "goal": 100,
+      "actual": null,
+      "met": null
+    }
+  },
+  "quality": {
+    "categories": {},
+    "coverage": 0,
+    "total": null,
+    "classification": "Incomplete"
+  },
+  "replays": {
+    "metrics": {
+      "completed": 9,
+      "recovered": 1,
+      "changedRetries": 1,
+      "practice": 1,
+      "stableRestarts": 1,
+      "failures": 2,
+      "consecutiveRuns": 3,
+      "firstActionSeconds": 1.033,
+      "firstRewardSeconds": 18,
+      "maxRestartMs": 8,
+      "crashes": 0
+    },
+    "decisionIntervals": [
+      1.034,
+      14.383,
+      8.167,
+      4.8,
+      4.583,
+      15.35,
+      8.233,
+      4.8,
+      4.584,
+      14.017,
+      1.416,
+      4.2,
+      8.767,
+      15.416,
+      4.2,
+      3.967,
+      4.8,
+      4.65,
+      8.983,
+      3.5,
+      1.55,
+      1.35,
+      5.15,
+      7.9,
+      13.983,
+      0.133,
+      0.067,
+      0.2,
+      1.017,
+      8.216,
+      4.8,
+      4.567,
+      14.033,
+      1.383,
+      8.184,
+      4.816,
+      4.567,
+      14.016,
+      1.4,
+      8.167,
+      9.45
+    ],
+    "restartMs": [
+      8
+    ],
+    "durationMs": 128588,
+    "strategies": {
+      "bridge": 1,
+      "idle": 1,
+      "express": 3,
+      "spam": 1,
+      "blind": 1,
+      "route": 1,
+      "signal": 1
+    },
+    "upgradeDistribution": {},
+    "failureDistribution": {
+      "GAME_OVER": 2
+    },
+    "newInteractions": [],
+    "abandonment": [],
+    "voluntaryReplayRate": null
+  },
+  "progression": {
+    "objective": "Maximize safe deliveries through the railway network.",
+    "byStrategy": {
+      "route": [
+        "keys-0"
+      ],
+      "express": [
+        "cold-1",
+        "keys-2",
+        "touch-0"
+      ],
+      "signal": [
+        "keys-1"
+      ],
+      "bridge": [
+        "bridge-0"
+      ]
+    },
+    "metrics": {
+      "viable": 4,
+      "clearedPatterns": 3
+    }
+  },
+  "observations": {
+    "coldStart": {
+      "run": "cold-0",
+      "note": "The six marks and two station symbols are visible. The first Amber default misses Cyan."
+    },
+    "naturalEnding": {
+      "run": "cold-0",
+      "note": "Waiting through Dawn delivered three of six, exhausted all lives and ended at 40.367 seconds."
+    },
+    "replay": {
+      "run": "cold-1",
+      "note": "Retry changed Dawn to Noon and reset the counter to zero before the next train."
+    },
+    "alternative": {
+      "run": "keys-0",
+      "note": "Holding B through adjacent Amber stops gave 6/6 and 950 without turbo."
+    },
+    "experiment": {
+      "run": "keys-1",
+      "note": "Delaying South while using the whistle shifted the next switch window and retained all three lives."
+    },
+    "failureRecovery": {
+      "run": "cold-1",
+      "note": "A timed whistle and four switches restored the streak, 6/6, 1200 points."
+    },
+    "exploit": {
+      "run": "exploit-0",
+      "note": "Four whistle presses paid one contract, the same 1200 as a single press."
+    },
+    "progression": {
+      "run": "keys-2",
+      "note": "Dusk used a different safe sequence. The completed Express and streak still rewarded delivery accuracy."
+    },
+    "comparison": {
+      "run": "bridge-0",
+      "note": "F on Dawn sends South over A. The same B timings score 1100 versus 950 on ground with six arrivals and all lives intact."
+    },
+    "weakest": {
+      "run": "bridge-0",
+      "note": "The viaduct makes the merge legible but riders still see an extra menu drawn by the rooftop host."
+    }
+  },
+  "weaknesses": [
+    "The viaduct makes the merge legible but riders still see an extra menu drawn by the rooftop host."
+  ],
+  "reasonsToReplay": [
+    "Try the raised line, adjust for the grade at B or aim for a faster whistle contract."
+  ],
+  "gates": {
+    "installation": {
+      "status": "passed",
+      "run": "keys-0",
+      "note": "Installed with the unmodified shared player, including the release signature."
+    },
+    "accessibility": {
+      "status": "passed",
+      "run": "touch-0",
+      "note": "Cyan circle and Amber triangle are distinguishable without color. Checked landscape at 844x390."
+    },
+    "controls": {
+      "status": "passed",
+      "run": "keys-1",
+      "note": "Keyboard route, hold, whistle and touch switches registered."
+    },
+    "saves": {
+      "status": "passed",
+      "run": "keys-0",
+      "note": "The namespace stayed unchanged. Read back mute, volume and reduced motion after changing settings."
+    },
+    "stability": {
+      "status": "passed",
+      "run": "exploit-0",
+      "note": "No uncaught browser errors or duplicated contract award."
+    },
+    "devices": {
+      "status": "passed",
+      "run": "touch-0",
+      "note": "Chrome desktop and touch emulation with the shared player and cabinet adapter. VR hardware remains a separate gate."
+    }
+  },
+  "spatial": {
+    "source": "2d",
+    "decision": "Reserve South above A before the split and release into B.",
+    "tradeoff": "The longer grade avoids a merge but requires a later switch at B.",
+    "unit": "yard units",
+    "results": [
+      {
+        "stage": "conversion",
+        "verdict": "PASS",
+        "failures": []
+      },
+      {
+        "stage": "depth",
+        "verdict": "PASS",
+        "failures": []
+      },
+      {
+        "stage": "consolidation",
+        "verdict": "PASS",
+        "failures": []
+      }
+    ],
+    "measurements": {
+      "travel": 76,
+      "gain": 150,
+      "cameraViews": 2,
+      "layouts": 18,
+      "visibleOverlayCount": 0
+    },
+    "vr": {
+      "status": "PENDING",
+      "pending": [
+        "Host overlay review",
+        "Physical headset playtest"
+      ],
+      "hostOverlay": "The rooftop host adds status and control bars and modal text in paintYard.",
+      "device": null,
+      "hostCommit": null
+    },
+    "verdict": "PASS"
+  },
+  "failures": [],
+  "blockers": [],
+  "verdict": "PASS"
+}

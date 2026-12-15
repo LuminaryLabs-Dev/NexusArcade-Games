@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-10-31",
+  "reviewedAt": "2026-12-15",
   "engineCommit": "4906076837d4020ff2e22fe98723e0922ea6af62",
   "optionalKitsTree": "9bd2d6dd459069d8515b4fccb351aa4e26ac5259",
   "records": [
@@ -170,10 +170,13 @@
     {
       "id": "switchyard-authored-game",
       "classification": "game-specific",
-      "responsibility": "Railway layout, destination matching, waves, score balance, artwork and tutorial",
+      "responsibility": "Railway layout, 3D viaduct, destination matching, grades and clearance, score, signage, signal desk and tutorial",
       "sources": [
         "games/switchyard/source/src/simulation.mjs",
-        "games/switchyard/source/src/renderer.mjs"
+        "games/switchyard/source/src/renderer.mjs",
+        "games/switchyard/source/src/geometry.mjs",
+        "games/switchyard/source/src/ui.mjs",
+        "games/switchyard/source/src/cabinet.mjs"
       ],
       "alternatives": [],
       "consumers": [
@@ -185,9 +188,10 @@
       "decision": "keep-game-specific",
       "reason": "Moving authored content into Core or a shared Kit would couple other games to Switchyard.",
       "evidence": [
-        "games/switchyard/README.md"
+        "games/switchyard/README.md",
+        ".agent/runs/2026-12-15-switchyard-spatial/verified.json"
       ],
-      "nextAction": "Preserve intent during future conversion or independent review."
+      "nextAction": "Check game-owned signs alongside the complete rooftop host on physical hardware."
     }
   ]
 }

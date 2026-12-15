@@ -1,0 +1,95 @@
+[
+  {
+    "iteration": 1,
+    "at": "2026-12-15T20:11:50.752Z",
+    "candidate": "37361de6fcc3211a94320236436dbc153ec3cb0c80e84d752683f334d6bc238c",
+    "verdict": "ITERATE",
+    "stages": [
+      {
+        "stage": "conversion",
+        "verdict": "ITERATE",
+        "failures": [
+          "Convert the flat gameplay and interface to a world-space scene"
+        ]
+      },
+      {
+        "stage": "depth",
+        "verdict": "PENDING",
+        "failures": []
+      },
+      {
+        "stage": "consolidation",
+        "verdict": "PENDING",
+        "failures": []
+      }
+    ],
+    "issues": [
+      "conversion · Convert the flat gameplay and interface to a world-space scene",
+      "Deliver over the elevated bypass.",
+      "Earn the viaduct premium.",
+      "Unchanged package",
+      "No measured improvement"
+    ],
+    "review": "baseline-review.json"
+  },
+  {
+    "iteration": 2,
+    "at": "2026-12-15T20:11:50.875Z",
+    "candidate": "2e0cd8a5e6044f1f3c396dae5bf3c23813918002a6a20afc2e28773d772c2596",
+    "verdict": "ITERATE",
+    "stages": [
+      {
+        "stage": "conversion",
+        "verdict": "PASS",
+        "failures": []
+      },
+      {
+        "stage": "depth",
+        "verdict": "PASS",
+        "failures": []
+      },
+      {
+        "stage": "consolidation",
+        "verdict": "ITERATE",
+        "failures": [
+          "Fix graphics and runtime errors",
+          "Keep interactive fixtures in the playable field of view",
+          "Test cabinet action, pause and resume"
+        ]
+      }
+    ],
+    "issues": [
+      "consolidation · Fix graphics and runtime errors",
+      "consolidation · Keep interactive fixtures in the playable field of view",
+      "consolidation · Test cabinet action, pause and resume",
+      "stability",
+      "devices"
+    ],
+    "review": "final-review.json"
+  },
+  {
+    "iteration": 3,
+    "at": "2026-12-15T20:11:51.008Z",
+    "candidate": "8519979612da3e7a88754864afc301cdc67876c9ac670e8c0c5cd8da7882be88",
+    "verdict": "PASS",
+    "stages": [
+      {
+        "stage": "conversion",
+        "verdict": "PASS",
+        "failures": []
+      },
+      {
+        "stage": "depth",
+        "verdict": "PASS",
+        "failures": []
+      },
+      {
+        "stage": "consolidation",
+        "verdict": "PASS",
+        "failures": []
+      }
+    ],
+    "issues": [],
+    "review": "release-review.json"
+  }
+]

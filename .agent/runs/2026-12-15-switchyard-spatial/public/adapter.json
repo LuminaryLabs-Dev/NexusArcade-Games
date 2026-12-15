@@ -1,0 +1,16 @@
+{
+  "id": "NXA-000017",
+  "slug": "switchyard",
+  "version": "0.3.0",
+  "ref": "66f8e6f4073c3d8717ceaefd24040332da2a7a80",
+  "errors": [],
+  "canvas": true,
+  "changed": true,
+  "scene": {
+    "installed": "NXA-000017",
+    "path": "https://luminarylabs-dev.github.io/NexusArcade-VR/runtime/NXA-000017/0.3.0/",
+    "sim": "PLAYING",
+    "status": "SCORE 0\nSTREAK x0\nWAVE 1/10\nDawn ● ▲ ▲ ● ▲ ● · Safe 0/6 · ● Turbo +200\nNEXT:\nN ● CYAN\nS ▲ AMBER\n  \n⏸ ESC 🔊 M\nNorth: GO [1] South: HOLD [2] A: UPPER [A] B: CYAN [B] C: LI"
+  },
+  "closed": true
+}

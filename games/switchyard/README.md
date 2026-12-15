@@ -1,33 +1,26 @@
 # Switchyard
 
-NXA-000017 · version 0.2.0 · browser game · Express contracts
+NXA-000017 · 0.3.0 · [Play Switchyard](https://luminarylabs.dev/nexus-arcade/?game=switchyard#library) · [Playtest and Spine](../../.agent/runs/2026-12-15-switchyard-spatial/README.md)
 
-Dispatch miniature trains through two entrances, one shared merge, three switches and four stations. Preserve a route after its train commits and wait for the rear carriage to clear before changing it. The supplied ten-wave Standard Shift, tutorial, unlockable Endless Yard, emergency braking, turbo whistle, streak/fever/close-call feedback, settings and procedural railway presentation remain game-owned.
+Route miniature trains to the matching station symbols. The timetable gives the next arrivals. Protect the streak by waiting for the last carriage to clear a turnout. Dispatch ten waves to unlock endless service.
+
+## Dispatching
+
+- Use A, B and C to set the points. Use 1 and 2 to hold or release the entrances, E to brake and W for the whistle. Space or Escape pauses.
+- F or the bridge lever reserves the high line for the next South train. It passes above A and rejoins at B. The grade costs time, so leave room at B. A safe delivery pays a 150-point premium.
+- Q rotates the view. Tap a physical switch, signal or the desk. The timetable, train markers, controls and menus are world objects with screen reader equivalents.
+- In the rooftop cabinet, use the left, up and right stick positions to switch A, B and C. Down sounds the whistle. A and B control the North and South signals. Tap B twice for the viaduct and Y twice to pause. The host adds its own status bars and menu. Headset readability and physical controls await verification.
 
 ## Run and test
 
-Serve `build/` over local HTTP, then open its `index.html`. It is a multi-file ES-module payload; do not launch by double-clicking a `file:` URL. Runtime assets, Engine bundle and sound synthesis are local; there are no runtime CDN requests.
-
-From repository root:
+The registry installs the signed `game.nexus` and its declared files. The retained legacy HTML is outside the installation manifest. Use the shared player to exercise the shipped version.
 
 ```sh
-node --test tests/switchyard.test.mjs tests/switchyard-campaign.test.mjs
-npm test
+node --test tests/switchyard*.test.mjs
+node tests/switchyard-lifecycle.mjs
 ```
 
-The repository's separate `node tests/browser-smoke.mjs` now includes Switchyard. It requires a working Chromium installation and local socket access. Its addition is not evidence that it ran.
-
-Optional DOM/native-Canvas checks (not browser acceptance):
-
-```sh
-cd games/switchyard/tooling
-npm ci
-npm run test:host
-```
-
-The tooling dependencies are locked and are never shipped in the game payload. `host-check.mjs` can take an evidence-directory argument. It uses DOM emulation and a native Canvas adapter, not Chromium or a real touch device.
-
-To refresh this game's payload after editing, copy this game's `source/` contents into its `build/` directory. The global `sync:builds` command rewrites all local games, so use it only in an isolated checkout after preserving other work.
+Run these from the repository root with Chrome or Chromium available. The lifecycle check uses the Kit’s package player, a disposable profile and fixed simulation steps. It exercises loss, retry, all ten waves, victory, unlock, reload and subsequent endless play. The [review](../../.agent/runs/2026-12-15-switchyard-spatial/README.md) separates those results from real-time browser play, physical device checks and human acceptance.
 
 ## Engine ownership and pin
 
@@ -39,7 +32,7 @@ The local bundle is generated from NexusEngine public exports at commit `4906076
 | Semantic switch/signal/brake/turbo input | ADAPT host actions into Engine `defineEvent` queue | bounded64-entry queue, one dispatch per fixed tick, nested actions apply in the same tick |
 | Train membership and read-only observation | REUSE Engine entities, `defineComponent`, `defineResource` | TrainView/YardState; restart/disposal membership tests |
 | Rail curves, route commitment, occupancy, score and waves | KEEP GAME-SPECIFIC | `src/simulation.mjs`; all four destination tests and full ten-wave legal dispatch |
-| Canvas renderer and authored scenery | KEEP GAME-SPECIFIC provider | `src/renderer.mjs`; empty-yard native-Canvas pixel comparison against the original |
+| World geometry and station signs | Game-specific WebGL scenery | `src/geometry.mjs` and `src/renderer.mjs` with station, perspective and lever tests |
 | DOM, visibility, frame scheduling and audio | ADAPT disposable browser host | AbortController listeners, one RAF loop, explicit pause/resume, audio fallback |
 | Browser storage | KEEP GAME-SPECIFIC adapter | validated defaults, legacy key retained, denied/corrupt storage tests |
 | Sequence Kit | Engine default composition only | installed by `createEngine`; no claim that railway routing uses sequence graphs |
@@ -76,12 +69,6 @@ The conversion splits configuration, simulation, rendering, audio, storage, UI a
 
 No shared Engine refactor or unrelated game edit is included.
 
-## Candidate status and remaining gates
+## Current review
 
-See `evidence/validation.json` for executed checks and limitations. The full repository test chain, focused simulation/campaign checks and DOM/native-Canvas checks passed in the recorded environment. Browser launch was blocked by sandbox socket permissions; the attempted elevated launch failed in environment setup. The separate Mac coding task failed before execution at its usage limit. No real-browser, physical-mobile, Web Audio listening, CSS layout or installer/player acceptance is claimed.
-
-The existing Arcade standard's five-minute/upgrade structure is not silently substituted for the user's ten-wave dispatch game. That standard compatibility decision remains part of independent review. Keep `registryPending:true` until review, actual browser/device checks and explicit promotion authority are satisfied. No install manifest, public registry pointers, website deployment or release tag were generated or advanced in this conversion.
-
-No exact Switchyard row was found in the active catalogue or current idea candidates at intake. Its repository ID is NXA-000017; an IDEA relationship remains unassigned rather than borrowing an unrelated idea's identity. The separate raw-idea batch owns its sheet writes and was not changed by this conversion.
-
-Next action: run the browser smoke and interactive controls/tutorial/restart checks on the exact committed candidate, then obtain independent review and any standard-compatibility decision before publication.
+See the [0.3.0 evidence](../../.agent/runs/2026-12-15-switchyard-spatial/README.md). The earlier review files in this game directory document the original conversion. The IDEA relationship remains unassigned.

@@ -1,0 +1,253 @@
+{
+  "game": "switchyard",
+  "gameId": "NXA-000017",
+  "worker": "yard_3d",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "role": "gameplay",
+  "version": "0.3.0",
+  "started": "2026-12-15T19:51:00Z",
+  "scope": "A grade-separated South viaduct and a physical signal desk",
+  "creativeIntent": "Read the yard and act on the next two stations under pressure.",
+  "primaryObjective": "Maximize safe deliveries through the railway network.",
+  "progressKey": "delivered",
+  "weakness": "Flat routes cannot pass at different heights. Both the dispatcher controls and trip status are screen overlays.",
+  "plan": "Move the yard and its controls into the world. Let South cross above A toward B for a risky contract. Keep the old ground service and timed Express.",
+  "playerExperience": [
+    "Choose whether to avoid the merge before reaching the junction",
+    "Balance track occupancy, service reliability and contract value",
+    "Read and control the yard from within the scene"
+  ],
+  "implement": [
+    "Depth-tested world with elevated track and independent camera projection",
+    "Reserve a single high line, manage a shared B turnout and earn a safe crossing premium",
+    "Use modelled signal controls, timetable and physical results boards on both hosts"
+  ],
+  "preserve": [
+    "Switch controls",
+    "Ten waves and endless mode",
+    "Express contracts, priority pairs and saves",
+    "Public installation compatibility"
+  ],
+  "exclude": [
+    "Engine changes",
+    "Other games",
+    "Save migration",
+    "Economy redesign"
+  ],
+  "allowedFiles": [
+    "install/game.json",
+    "build/game.nexus",
+    "build/main.scene.json",
+    "build/src/simulation.mjs",
+    "build/src/runtime.mjs",
+    "build/src/checks.mjs",
+    "build/src/renderer.mjs",
+    "build/src/geometry.mjs",
+    "build/src/cabinet.mjs",
+    "build/src/ui.mjs",
+    "build/src/app.mjs",
+    "build/style.css",
+    "source/game.nexus",
+    "source/main.scene.json",
+    "source/src/simulation.mjs",
+    "source/src/runtime.mjs",
+    "source/src/checks.mjs",
+    "source/src/renderer.mjs",
+    "source/src/geometry.mjs",
+    "source/src/cabinet.mjs",
+    "source/src/ui.mjs",
+    "source/src/app.mjs",
+    "source/style.css"
+  ],
+  "baselineSha256": "37361de6fcc3211a94320236436dbc153ec3cb0c80e84d752683f334d6bc238c",
+  "strategies": [
+    {
+      "id": "route",
+      "action": "Use B to match the upcoming symbols. Hold for identical stations.",
+      "tradeoff": "Leave the whistle unused for a wider timing window.",
+      "contribution": "Deliver all six safely."
+    },
+    {
+      "id": "express",
+      "action": "Whistle while the first train approaches Cyan.",
+      "tradeoff": "Act sooner to preserve the streak.",
+      "contribution": "Advance the same six deliveries with a contract bonus."
+    },
+    {
+      "id": "signal",
+      "action": "Hold South at 10 seconds, release at 13.5 and route the new gap.",
+      "tradeoff": "Later South arrival changes the switch window.",
+      "contribution": "Separate arrivals to protect safe throughput."
+    },
+    {
+      "id": "bridge",
+      "action": "Reserve the viaduct for South before the split",
+      "tradeoff": "Bypass A and commit to B, sharing its throat with ground trains.",
+      "contribution": "Complete the same safe delivery for a height-route premium."
+    }
+  ],
+  "session": {
+    "type": "standard-arcade",
+    "expectedEngagementMinutes": 5,
+    "forcedTimeLimit": false,
+    "naturalEnding": "A dispatch resolves when all scheduled trains arrive or the yard runs out of lives. Ten waves complete the shift.",
+    "restartBehavior": "Retry changes the opening. Restart Wave restores the checkpoint.",
+    "continueReason": "Improve on the previous safe count while attempting an express bonus."
+  },
+  "outcomes": {
+    "success": [
+      "WAVE_CLEAR",
+      "VICTORY"
+    ],
+    "failure": [
+      "GAME_OVER"
+    ]
+  },
+  "acceptance": [
+    {
+      "metric": "metrics.changedRetries",
+      "op": ">=",
+      "value": 1,
+      "reason": "Give Retry Run a different opening."
+    },
+    {
+      "metric": "metrics.clearedPatterns",
+      "op": ">=",
+      "value": 3,
+      "reason": "Clear three balanced schedules."
+    },
+    {
+      "metric": "metrics.viable",
+      "op": ">=",
+      "value": 4,
+      "reason": "Test three distinct ways to make deliveries."
+    },
+    {
+      "metric": "metrics.maxRestartMs",
+      "op": "<=",
+      "value": 2000,
+      "reason": "Return to play within two seconds."
+    },
+    {
+      "metric": "metrics.stableRestarts",
+      "op": ">=",
+      "value": 1,
+      "reason": "Practice must keep the same timetable."
+    },
+    {
+      "metric": "metrics.firstActionSeconds",
+      "op": "<=",
+      "value": 10,
+      "reason": "Let the first switch affect the yard early."
+    },
+    {
+      "metric": "runs.habit-0.end.delivered",
+      "op": "<=",
+      "value": 5,
+      "reason": "Break the memorized alternating solution."
+    },
+    {
+      "metric": "runs.exploit-0.end.score",
+      "op": "===",
+      "value": 1200,
+      "reason": "Reject repeated whistle rewards."
+    },
+    {
+      "metric": "runs.touch-0.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Clear on a touch viewport."
+    },
+    {
+      "metric": "runs.keys-0.end.score",
+      "op": "===",
+      "value": 950,
+      "reason": "Retain score on Dawn"
+    },
+    {
+      "metric": "runs.keys-0.end.lives",
+      "op": "===",
+      "value": 3,
+      "reason": "Retain lives on Dawn"
+    },
+    {
+      "metric": "runs.keys-0.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Retain delivered on Dawn"
+    },
+    {
+      "metric": "runs.keys-1.end.score",
+      "op": "===",
+      "value": 1200,
+      "reason": "Retain score on Noon"
+    },
+    {
+      "metric": "runs.keys-1.end.lives",
+      "op": "===",
+      "value": 3,
+      "reason": "Retain lives on Noon"
+    },
+    {
+      "metric": "runs.keys-1.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Retain delivered on Noon"
+    },
+    {
+      "metric": "runs.keys-2.end.score",
+      "op": "===",
+      "value": 1200,
+      "reason": "Retain score on Dusk"
+    },
+    {
+      "metric": "runs.keys-2.end.lives",
+      "op": "===",
+      "value": 3,
+      "reason": "Retain lives on Dusk"
+    },
+    {
+      "metric": "runs.keys-2.end.delivered",
+      "op": "===",
+      "value": 6,
+      "reason": "Retain delivered on Dusk"
+    },
+    {
+      "metric": "runs.bridge-0.end.bridgeDelivered",
+      "op": ">=",
+      "value": 1,
+      "reason": "Deliver over the elevated bypass."
+    },
+    {
+      "metric": "runs.bridge-0.end.score",
+      "op": ">=",
+      "value": 1100,
+      "reason": "Earn the viaduct premium."
+    }
+  ],
+  "pass": 1,
+  "spatial": {
+    "source": "2d",
+    "unit": "yard units",
+    "scaleReference": "1200-wide rail yard with a viaduct rising 76 units",
+    "dimension": "z",
+    "spatialDecision": "Reserve South above A before the split and release into B.",
+    "tradeoff": "The longer grade avoids a merge but requires a later switch at B.",
+    "input": "f",
+    "state": "bridgeDelivered",
+    "stateKey": "bridge",
+    "benefit": "score",
+    "direction": "higher",
+    "controlRun": "keys-0",
+    "spatialRun": "bridge-0",
+    "minTravel": 60,
+    "minimumGain": 150,
+    "anchors": {
+      "objective": "CYAN",
+      "status": "timetable",
+      "control": "desk-bridge",
+      "recovery": "restart-current"
+    }
+  }
+}

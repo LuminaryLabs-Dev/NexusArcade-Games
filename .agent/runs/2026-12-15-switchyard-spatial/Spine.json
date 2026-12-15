@@ -1,0 +1,368 @@
+{
+  "schema": 2,
+  "game": "switchyard",
+  "gameId": "NXA-000017",
+  "version": "0.3.0",
+  "revision": "19f169c58c962d7e21c20b5f32fb53430b60edb4",
+  "priorRevision": "f72488f422f2ad2e09923dc92f64649da6f54b16",
+  "candidateSha256": "8519979612da3e7a88754864afc301cdc67876c9ac670e8c0c5cd8da7882be88",
+  "identity": "Switchyard",
+  "creativeIntent": "Read the yard and act on the next two stations under pressure.",
+  "primaryObjective": "Maximize safe deliveries through the railway network.",
+  "gameplay": {
+    "coreMechanics": [
+      "Switch controls",
+      "Ten waves and endless mode",
+      "Express contracts, priority pairs and saves",
+      "Public installation compatibility"
+    ],
+    "interactions": [
+      "Depth-tested world with elevated track and independent camera projection",
+      "Reserve a single high line, manage a shared B turnout and earn a safe crossing premium",
+      "Use modelled signal controls, timetable and physical results boards on both hosts"
+    ],
+    "strategies": [
+      {
+        "id": "route",
+        "action": "Use B to match the upcoming symbols. Hold for identical stations.",
+        "tradeoff": "Leave the whistle unused for a wider timing window.",
+        "contribution": "Deliver all six safely."
+      },
+      {
+        "id": "express",
+        "action": "Whistle while the first train approaches Cyan.",
+        "tradeoff": "Act sooner to preserve the streak.",
+        "contribution": "Advance the same six deliveries with a contract bonus."
+      },
+      {
+        "id": "signal",
+        "action": "Hold South at 10 seconds, release at 13.5 and route the new gap.",
+        "tradeoff": "Later South arrival changes the switch window.",
+        "contribution": "Separate arrivals to protect safe throughput."
+      },
+      {
+        "id": "bridge",
+        "action": "Reserve the viaduct for South before the split",
+        "tradeoff": "Bypass A and commit to B, sharing its throat with ground trains.",
+        "contribution": "Complete the same safe delivery for a height-route premium."
+      }
+    ],
+    "synergies": [
+      "Choose whether to avoid the merge before reaching the junction",
+      "Balance track occupancy, service reliability and contract value",
+      "Read and control the yard from within the scene"
+    ],
+    "progression": {
+      "objective": "Maximize safe deliveries through the railway network.",
+      "byStrategy": {
+        "route": [
+          "keys-0"
+        ],
+        "express": [
+          "cold-1",
+          "keys-2",
+          "touch-0"
+        ],
+        "signal": [
+          "keys-1"
+        ],
+        "bridge": [
+          "bridge-0"
+        ]
+      },
+      "metrics": {
+        "viable": 4,
+        "clearedPatterns": 3
+      }
+    },
+    "replayDrivers": [
+      "Try the raised line, adjust for the grade at B or aim for a faster whistle contract."
+    ]
+  },
+  "session": {
+    "type": "standard-arcade",
+    "expectedEngagementMinutes": 5,
+    "forcedTimeLimit": false,
+    "naturalEnding": "A dispatch resolves when all scheduled trains arrive or the yard runs out of lives. Ten waves complete the shift.",
+    "restartBehavior": "Retry changes the opening. Restart Wave restores the checkpoint.",
+    "continueReason": "Improve on the previous safe count while attempting an express bonus."
+  },
+  "quality": {
+    "categories": {},
+    "coverage": 0,
+    "total": null,
+    "classification": "Incomplete"
+  },
+  "spatial": {
+    "source": "2d",
+    "decision": "Reserve South above A before the split and release into B.",
+    "tradeoff": "The longer grade avoids a merge but requires a later switch at B.",
+    "unit": "yard units",
+    "results": [
+      {
+        "stage": "conversion",
+        "verdict": "PASS",
+        "failures": []
+      },
+      {
+        "stage": "depth",
+        "verdict": "PASS",
+        "failures": []
+      },
+      {
+        "stage": "consolidation",
+        "verdict": "PASS",
+        "failures": []
+      }
+    ],
+    "measurements": {
+      "travel": 76,
+      "gain": 150,
+      "cameraViews": 2,
+      "layouts": 18,
+      "visibleOverlayCount": 0
+    },
+    "vr": {
+      "status": "PENDING",
+      "pending": [
+        "Host overlay review",
+        "Physical headset playtest"
+      ],
+      "hostOverlay": "The rooftop host adds status and control bars and modal text in paintYard.",
+      "device": null,
+      "hostCommit": null
+    },
+    "verdict": "PASS"
+  },
+  "spatialContract": {
+    "source": "2d",
+    "unit": "yard units",
+    "scaleReference": "1200-wide rail yard with a viaduct rising 76 units",
+    "dimension": "z",
+    "spatialDecision": "Reserve South above A before the split and release into B.",
+    "tradeoff": "The longer grade avoids a merge but requires a later switch at B.",
+    "input": "f",
+    "state": "bridgeDelivered",
+    "stateKey": "bridge",
+    "benefit": "score",
+    "direction": "higher",
+    "controlRun": "keys-0",
+    "spatialRun": "bridge-0",
+    "minTravel": 60,
+    "minimumGain": 150,
+    "anchors": {
+      "objective": "CYAN",
+      "status": "timetable",
+      "control": "desk-bridge",
+      "recovery": "restart-current"
+    }
+  },
+  "evidence": {
+    "gameplaySessions": [
+      "881ee76ee7d4e94c0af92146ebfd3150fb02fd8e55a7b4a7dc9aeae18bdaa5b5",
+      "25c4c02c746e37f3e8948e16140ecf4cae36c65407d8b7382b4839cf3915dc1b"
+    ],
+    "humanReviews": [],
+    "automatedTests": [
+      {
+        "candidate": "37361de6fcc3211a94320236436dbc153ec3cb0c80e84d752683f334d6bc238c",
+        "metrics": {
+          "completed": 8,
+          "recovered": 1,
+          "changedRetries": 1,
+          "practice": 1,
+          "stableRestarts": 1,
+          "failures": 2,
+          "consecutiveRuns": 3,
+          "firstActionSeconds": 1.033,
+          "firstRewardSeconds": 16.867,
+          "maxRestartMs": 86,
+          "crashes": 0,
+          "viable": 3,
+          "clearedPatterns": 3
+        },
+        "observations": {
+          "coldStart": {
+            "run": "cold-0",
+            "note": "The six marks and two station symbols are visible. The first Amber default misses Cyan."
+          },
+          "naturalEnding": {
+            "run": "cold-0",
+            "note": "Doing nothing left 3/6 safe, 310 points and zero lives at 40.37 seconds."
+          },
+          "replay": {
+            "run": "cold-1",
+            "note": "Retry changed Dawn to Noon and reset the counter to zero before the next train."
+          },
+          "alternative": {
+            "run": "keys-0",
+            "note": "Holding B through adjacent Amber stops gave 6/6 and 950 without turbo."
+          },
+          "experiment": {
+            "run": "keys-1",
+            "note": "Delaying South while using the whistle shifted the next switch window and retained all three lives."
+          },
+          "failureRecovery": {
+            "run": "cold-1",
+            "note": "A timed whistle and four switches restored the streak, 6/6, 1200 points."
+          },
+          "exploit": {
+            "run": "exploit-0",
+            "note": "Four whistle presses paid one contract, the same 1200 as a single press."
+          },
+          "progression": {
+            "run": "keys-2",
+            "note": "Dusk used a different safe sequence. The completed Express and streak still rewarded delivery accuracy."
+          },
+          "comparison": {
+            "run": "habit-0",
+            "note": "The same B script that cleared 0.2.2 lost on Dawn at 2/6."
+          },
+          "weakest": {
+            "run": "touch-0",
+            "note": "All six marks are legible at 844 by 390, but the static strip makes it easy to lose which delivery is next."
+          }
+        }
+      },
+      {
+        "candidate": "8519979612da3e7a88754864afc301cdc67876c9ac670e8c0c5cd8da7882be88",
+        "metrics": {
+          "completed": 9,
+          "recovered": 1,
+          "changedRetries": 1,
+          "practice": 1,
+          "stableRestarts": 1,
+          "failures": 2,
+          "consecutiveRuns": 3,
+          "firstActionSeconds": 1.033,
+          "firstRewardSeconds": 18,
+          "maxRestartMs": 8,
+          "crashes": 0,
+          "viable": 4,
+          "clearedPatterns": 3
+        },
+        "observations": {
+          "coldStart": {
+            "run": "cold-0",
+            "note": "The six marks and two station symbols are visible. The first Amber default misses Cyan."
+          },
+          "naturalEnding": {
+            "run": "cold-0",
+            "note": "Waiting through Dawn delivered three of six, exhausted all lives and ended at 40.367 seconds."
+          },
+          "replay": {
+            "run": "cold-1",
+            "note": "Retry changed Dawn to Noon and reset the counter to zero before the next train."
+          },
+          "alternative": {
+            "run": "keys-0",
+            "note": "Holding B through adjacent Amber stops gave 6/6 and 950 without turbo."
+          },
+          "experiment": {
+            "run": "keys-1",
+            "note": "Delaying South while using the whistle shifted the next switch window and retained all three lives."
+          },
+          "failureRecovery": {
+            "run": "cold-1",
+            "note": "A timed whistle and four switches restored the streak, 6/6, 1200 points."
+          },
+          "exploit": {
+            "run": "exploit-0",
+            "note": "Four whistle presses paid one contract, the same 1200 as a single press."
+          },
+          "progression": {
+            "run": "keys-2",
+            "note": "Dusk used a different safe sequence. The completed Express and streak still rewarded delivery accuracy."
+          },
+          "comparison": {
+            "run": "bridge-0",
+            "note": "F on Dawn sends South over A. The same B timings score 1100 versus 950 on ground with six arrivals and all lives intact."
+          },
+          "weakest": {
+            "run": "bridge-0",
+            "note": "The viaduct makes the merge legible but riders still see an extra menu drawn by the rooftop host."
+          }
+        }
+      }
+    ],
+    "recordings": [
+      {
+        "sha256": "cc04ed57cc0a53f674d5065f87f389fb31601e8a375358499a8b3984a4badda8",
+        "seconds": 180,
+        "source": "Signed 0.2.3 package played in Chrome",
+        "bankVerified": false
+      },
+      {
+        "sha256": "900f4c1a3d876f8a35619a091def7d2d2c5059a0baf02429a339aec15c249d6b",
+        "seconds": 180,
+        "source": "Signed 0.3.0 package played in Chrome",
+        "bankVerified": false
+      }
+    ],
+    "performanceReports": []
+  },
+  "release": {
+    "game": "switchyard",
+    "version": "0.3.0",
+    "revision": "19f169c58c962d7e21c20b5f32fb53430b60edb4",
+    "candidateSha256": "8519979612da3e7a88754864afc301cdc67876c9ac670e8c0c5cd8da7882be88",
+    "install": "public/install.json",
+    "manifest": "public/manifest.json",
+    "source": "2ed6206f8fff0efcdc384c9ca9ab69283b22fec0",
+    "registry": "66f8e6f4073c3d8717ceaefd24040332da2a7a80",
+    "website": "https://luminarylabs.dev/nexus-arcade/?game=switchyard#library",
+    "rooftop": "https://luminarylabs-dev.github.io/NexusArcade-VR/",
+    "recording": {
+      "sha256": "900f4c1a3d876f8a35619a091def7d2d2c5059a0baf02429a339aec15c249d6b",
+      "seconds": 180,
+      "source": "Signed 0.3.0 package played in Chrome",
+      "bankVerified": false
+    },
+    "nextAction": "Remove the duplicate rooftop HUD in the host under its own authorization. Review both eyes on hardware, then observe voluntary replay.",
+    "productionApproved": false
+  },
+  "evolution": {
+    "currentPass": 1,
+    "currentScope": "A grade-separated South viaduct and a physical signal desk",
+    "completedImprovements": [
+      "Rotate three balanced opening timetables on a new standard run, and hold the pattern during wave practice.",
+      "Move the yard and its controls into the world. Let South cross above A toward B for a risky contract. Keep the old ground service and timed Express."
+    ],
+    "rejectedApproaches": [
+      {
+        "hash": "50ae1e033592ee9879a5b1f49d6276d6424ac66018b7a05273deae90f6ec7736",
+        "reasons": [
+          "Give Retry Run a different opening.",
+          "Clear three balanced schedules.",
+          "Break the memorized alternating solution.",
+          "Unchanged package",
+          "No measured improvement"
+        ]
+      },
+      {
+        "hash": "37361de6fcc3211a94320236436dbc153ec3cb0c80e84d752683f334d6bc238c",
+        "reasons": [
+          "conversion · Convert the flat gameplay and interface to a world-space scene",
+          "Deliver over the elevated bypass.",
+          "Earn the viaduct premium.",
+          "Unchanged package",
+          "No measured improvement"
+        ]
+      },
+      {
+        "hash": "2e0cd8a5e6044f1f3c396dae5bf3c23813918002a6a20afc2e28773d772c2596",
+        "reasons": [
+          "consolidation · Fix graphics and runtime errors",
+          "consolidation · Keep interactive fixtures in the playable field of view",
+          "consolidation · Test cabinet action, pause and resume",
+          "stability",
+          "devices"
+        ]
+      }
+    ],
+    "knownWeaknesses": [
+      "The viaduct makes the merge legible but riders still see an extra menu drawn by the rooftop host."
+    ],
+    "nextHighestImpactImprovement": "Remove the duplicate rooftop HUD in the host under its own authorization. Review both eyes on hardware, then observe voluntary replay."
+  }
+}

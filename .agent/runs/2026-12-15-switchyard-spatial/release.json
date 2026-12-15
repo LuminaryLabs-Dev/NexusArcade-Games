@@ -1,0 +1,20 @@
+{
+  "game": "switchyard",
+  "version": "0.3.0",
+  "revision": "19f169c58c962d7e21c20b5f32fb53430b60edb4",
+  "candidateSha256": "8519979612da3e7a88754864afc301cdc67876c9ac670e8c0c5cd8da7882be88",
+  "install": "public/install.json",
+  "manifest": "public/manifest.json",
+  "source": "2ed6206f8fff0efcdc384c9ca9ab69283b22fec0",
+  "registry": "66f8e6f4073c3d8717ceaefd24040332da2a7a80",
+  "website": "https://luminarylabs.dev/nexus-arcade/?game=switchyard#library",
+  "rooftop": "https://luminarylabs-dev.github.io/NexusArcade-VR/",
+  "recording": {
+    "sha256": "900f4c1a3d876f8a35619a091def7d2d2c5059a0baf02429a339aec15c249d6b",
+    "seconds": 180,
+    "source": "Signed 0.3.0 package played in Chrome",
+    "bankVerified": false
+  },
+  "nextAction": "Remove the duplicate rooftop HUD in the host under its own authorization. Review both eyes on hardware, then observe voluntary replay.",
+  "productionApproved": false
+}

@@ -1,0 +1,9 @@
+{
+  "from": "0.2.3",
+  "to": "0.3.0",
+  "label": "Install Switchyard",
+  "hits": 1,
+  "rejection": "Switchyard was not installed: NXA-000017/game.nexus: expected 881 bytes, received 2",
+  "retry": "Switchyard 0.3.0 is verified and ready. Press Play to launch.",
+  "saveRetained": true
+}

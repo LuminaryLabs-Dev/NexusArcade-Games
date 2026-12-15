@@ -1,0 +1,53 @@
+{
+  "runtime": {
+    "format": "nexus-project",
+    "runtime": "arcade-interface-v1",
+    "entry": "game.nexus",
+    "startScene": "main.scene.json",
+    "inputActions": [
+      "move",
+      "primary",
+      "secondary",
+      "pause",
+      "restart"
+    ],
+    "saveNamespace": "nexus-arcade:switchyard",
+    "requiredCapabilities": [
+      "arcade-interface-v1"
+    ],
+    "files": [
+      "game.nexus",
+      "main.scene.json",
+      "src/app.mjs",
+      "src/audio.mjs",
+      "src/checks.mjs",
+      "src/constants.mjs",
+      "src/renderer.mjs",
+      "src/runtime.mjs",
+      "src/simulation.mjs",
+      "src/storage.mjs",
+      "src/ui.mjs",
+      "style.css",
+      "vendor/NexusEngine-LICENSE.txt",
+      "vendor/nexusengine.mjs",
+      "vendor/provenance.json",
+      "src/geometry.mjs",
+      "src/cabinet.mjs"
+    ],
+    "htmlFallback": false,
+    "requiresPlayerApproval": true
+  },
+  "interfaceApproval": "verified-signature",
+  "slug": "switchyard",
+  "id": "NXA-000017",
+  "version": "0.3.0",
+  "registry": "66f8e6f4073c3d8717ceaefd24040332da2a7a80",
+  "source": "2ed6206f8fff0efcdc384c9ca9ab69283b22fec0",
+  "files": 17,
+  "bytes": 1329225,
+  "integrity": "PASS",
+  "entry": "game.nexus",
+  "website": "https://luminarylabs.dev/nexus-arcade/?game=switchyard#library",
+  "cabinet": "https://luminarylabs-dev.github.io/NexusArcade-VR/",
+  "playtests": "NOT RUN"
+}

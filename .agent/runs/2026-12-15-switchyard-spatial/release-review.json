@@ -1,0 +1,106 @@
+{
+  "baseline": "baseline.json",
+  "previousTrace": "prior-trace.json",
+  "bundle": "release.json",
+  "trace": "release-trace.json",
+  "reviewer": "coordinator",
+  "captures": [
+    {
+      "run": "bridge-0",
+      "file": "release-crossing.png",
+      "sha256": "21e1e2526df41d4674c6d4a13fb3da6e9dc00381cb522c995b9786478c400355"
+    },
+    {
+      "run": "touch-0",
+      "file": "release-touch-0.png",
+      "sha256": "2a9ec0612c1bc72939a29506604da9d00cf086502c5f230f20434c2b6bd6633d"
+    },
+    {
+      "run": "keys-1",
+      "file": "release-keys-1.png",
+      "sha256": "2627ac59242bcb21a92755d17ce9ff1b5dcb392b1eb960643ef60b09b6f29d36"
+    }
+  ],
+  "observations": {
+    "coldStart": {
+      "run": "cold-0",
+      "note": "The six marks and two station symbols are visible. The first Amber default misses Cyan."
+    },
+    "naturalEnding": {
+      "run": "cold-0",
+      "note": "Waiting through Dawn delivered three of six, exhausted all lives and ended at 40.367 seconds."
+    },
+    "replay": {
+      "run": "cold-1",
+      "note": "Retry changed Dawn to Noon and reset the counter to zero before the next train."
+    },
+    "alternative": {
+      "run": "keys-0",
+      "note": "Holding B through adjacent Amber stops gave 6/6 and 950 without turbo."
+    },
+    "experiment": {
+      "run": "keys-1",
+      "note": "Delaying South while using the whistle shifted the next switch window and retained all three lives."
+    },
+    "failureRecovery": {
+      "run": "cold-1",
+      "note": "A timed whistle and four switches restored the streak, 6/6, 1200 points."
+    },
+    "exploit": {
+      "run": "exploit-0",
+      "note": "Four whistle presses paid one contract, the same 1200 as a single press."
+    },
+    "progression": {
+      "run": "keys-2",
+      "note": "Dusk used a different safe sequence. The completed Express and streak still rewarded delivery accuracy."
+    },
+    "comparison": {
+      "run": "bridge-0",
+      "note": "F on Dawn sends South over A. The same B timings score 1100 versus 950 on ground with six arrivals and all lives intact."
+    },
+    "weakest": {
+      "run": "bridge-0",
+      "note": "The viaduct makes the merge legible but riders still see an extra menu drawn by the rooftop host."
+    }
+  },
+  "ratings": {},
+  "gates": {
+    "installation": {
+      "status": "passed",
+      "run": "keys-0",
+      "note": "Installed with the unmodified shared player, including the release signature."
+    },
+    "accessibility": {
+      "status": "passed",
+      "run": "touch-0",
+      "note": "Cyan circle and Amber triangle are distinguishable without color. Checked landscape at 844x390."
+    },
+    "controls": {
+      "status": "passed",
+      "run": "keys-1",
+      "note": "Keyboard route, hold, whistle and touch switches registered."
+    },
+    "saves": {
+      "status": "passed",
+      "run": "keys-0",
+      "note": "The namespace stayed unchanged. Read back mute, volume and reduced motion after changing settings."
+    },
+    "stability": {
+      "status": "passed",
+      "run": "exploit-0",
+      "note": "No uncaught browser errors or duplicated contract award."
+    },
+    "devices": {
+      "status": "passed",
+      "run": "touch-0",
+      "note": "Chrome desktop and touch emulation with the shared player and cabinet adapter. VR hardware remains a separate gate."
+    }
+  },
+  "weaknesses": [
+    "The viaduct makes the merge legible but riders still see an extra menu drawn by the rooftop host."
+  ],
+  "reasonsToReplay": [
+    "Try the raised line, adjust for the grade at B or aim for a faster whistle contract."
+  ],
+  "spatial": "release-space.json"
+}

@@ -1,0 +1,135 @@
+{
+  "game": "switchyard",
+  "gameId": "NXA-000017",
+  "version": "0.3.0",
+  "prior": "0.2.3",
+  "base": "a1463fe243cfa355aa16a483d34c0b17735221cd",
+  "authority": "GitHub main for LuminaryLabs-Dev/NexusArcade-Games and local personal Kit",
+  "worker": "gpt-6.3-astra",
+  "reasoning": "low",
+  "scope": "A grade-separated South viaduct and a physical signal desk",
+  "passNumber": 1,
+  "kit": "0.10.0",
+  "stage": "Scoped release verified",
+  "verdict": "PASS",
+  "productionApproved": false,
+  "collectionFunctionalCount": 3,
+  "collectionTotal": 100,
+  "source": "2ed6206f8fff0efcdc384c9ca9ab69283b22fec0",
+  "registry": "66f8e6f4073c3d8717ceaefd24040332da2a7a80",
+  "pointer": "19f169c58c962d7e21c20b5f32fb53430b60edb4",
+  "candidateSha256": "8519979612da3e7a88754864afc301cdc67876c9ac670e8c0c5cd8da7882be88",
+  "timingUTC": {
+    "started": "2026-12-15T19:51:00Z",
+    "signedCandidate": "2026-12-15T20:04:17Z",
+    "scopedPass": "2026-12-15T20:11:51Z",
+    "published": "2026-12-15T20:14:44Z",
+    "liveReplay": "2026-12-15T20:16:10Z",
+    "campaign": "2026-12-15T20:17:51Z"
+  },
+  "elapsedSeconds": {
+    "signedCandidate": 797,
+    "scopedPass": 1251,
+    "published": 1424,
+    "liveReplay": 1510,
+    "campaign": 1611
+  },
+  "spatial": {
+    "source": "2d",
+    "decision": "Reserve South above A before the split and release into B.",
+    "tradeoff": "The longer grade avoids a merge but requires a later switch at B.",
+    "unit": "yard units",
+    "results": [
+      {
+        "stage": "conversion",
+        "verdict": "PASS",
+        "failures": []
+      },
+      {
+        "stage": "depth",
+        "verdict": "PASS",
+        "failures": []
+      },
+      {
+        "stage": "consolidation",
+        "verdict": "PASS",
+        "failures": []
+      }
+    ],
+    "measurements": {
+      "travel": 76,
+      "gain": 150,
+      "cameraViews": 2,
+      "layouts": 18,
+      "visibleOverlayCount": 0
+    },
+    "vr": {
+      "status": "PENDING",
+      "pending": [
+        "Host overlay review",
+        "Physical headset playtest"
+      ],
+      "hostOverlay": "The rooftop host adds status and control bars and modal text in paintYard.",
+      "device": null,
+      "hostCommit": null
+    },
+    "verdict": "PASS"
+  },
+  "tests": {
+    "kit": 20,
+    "switchyard": 43,
+    "failed": 0,
+    "scenarios": 9,
+    "scopeAssertions": 20,
+    "web": "PASS",
+    "rooftopBrowser": "PASS",
+    "headset": "NOT RUN",
+    "human": "NOT RUN",
+    "campaign": {
+      "method": "Chrome with signed game.nexus, fixed simulation ticks and direct button events",
+      "waves": [
+        6,
+        6,
+        8,
+        8,
+        10,
+        10,
+        12,
+        12,
+        14,
+        14
+      ],
+      "deliveries": 100,
+      "score": 38800,
+      "reloadEndless": true
+    },
+    "repositoryScope": "Focused Switchyard files, actual public registry and Kit. No collection-wide regression run.",
+    "shortPrompt": "Seeded a provisional trial and Spine with 12 engine routes. No new game counted."
+  },
+  "media": {
+    "sha256": "900f4c1a3d876f8a35619a091def7d2d2c5059a0baf02429a339aec15c249d6b",
+    "seconds": 180,
+    "source": "Signed 0.3.0 package played in Chrome",
+    "bankVerified": false
+  },
+  "nextProductPhase": "content-bank",
+  "nextAction": "Remove the duplicate rooftop HUD in the host under its own authorization. Review both eyes on hardware, then observe voluntary replay.",
+  "blockers": [
+    "Rooftop host overlays",
+    "Physical device and human acceptance",
+    "Content Bank outside GitHub-only scope"
+  ],
+  "evidence": [
+    "Spine.json",
+    "verified.json",
+    "live-replay.json",
+    "public/web.json",
+    "public/roof.json",
+    "iterations.json"
+  ],
+  "localArchive": {
+    "sha256": "78258e34a893fdeb87fa3edc7edc8677cd1be33ee311ff077049fbd6cd0064ad",
+    "name": "Switchyard-0.3.0-evidence.zip",
+    "files": 104
+  }
+}

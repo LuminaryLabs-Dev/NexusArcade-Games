@@ -1,0 +1,100 @@
+{
+  "baseline": "baseline.json",
+  "previousTrace": "prior-trace.json",
+  "bundle": "baseline.json",
+  "trace": "prior-trace.json",
+  "reviewer": "coordinator",
+  "captures": [
+    {
+      "run": "bridge-0",
+      "file": "baseline-crossing.png",
+      "sha256": "66f6ad26f2d0b4259afa3294a96a9c3ca23c4030b662f69960c912b34b1e7a1f"
+    },
+    {
+      "run": "touch-0",
+      "file": "baseline-touch-0.png",
+      "sha256": "197803b7e9799a9ba0975a982faf54cd76f9cb37c2d0fcd9d55db933a635e538"
+    }
+  ],
+  "observations": {
+    "coldStart": {
+      "run": "cold-0",
+      "note": "The six marks and two station symbols are visible. The first Amber default misses Cyan."
+    },
+    "naturalEnding": {
+      "run": "cold-0",
+      "note": "Waiting through Dawn delivered three of six, exhausted all lives and ended at 40.367 seconds."
+    },
+    "replay": {
+      "run": "cold-1",
+      "note": "Retry changed Dawn to Noon and reset the counter to zero before the next train."
+    },
+    "alternative": {
+      "run": "keys-0",
+      "note": "Holding B through adjacent Amber stops gave 6/6 and 950 without turbo."
+    },
+    "experiment": {
+      "run": "keys-1",
+      "note": "Delaying South while using the whistle shifted the next switch window and retained all three lives."
+    },
+    "failureRecovery": {
+      "run": "cold-1",
+      "note": "A timed whistle and four switches restored the streak, 6/6, 1200 points."
+    },
+    "exploit": {
+      "run": "exploit-0",
+      "note": "Four whistle presses paid one contract, the same 1200 as a single press."
+    },
+    "progression": {
+      "run": "keys-2",
+      "note": "Dusk used a different safe sequence. The completed Express and streak still rewarded delivery accuracy."
+    },
+    "comparison": {
+      "run": "bridge-0",
+      "note": "The same F input on the flat release leaves the train on the ground at 950."
+    },
+    "weakest": {
+      "run": "bridge-0",
+      "note": "All services use the same plane. No elevated alternative."
+    }
+  },
+  "ratings": {},
+  "gates": {
+    "installation": {
+      "status": "passed",
+      "run": "keys-0",
+      "note": "Installed with the unmodified shared player, including the release signature."
+    },
+    "accessibility": {
+      "status": "passed",
+      "run": "touch-0",
+      "note": "Cyan circle and Amber triangle are distinguishable without color. Checked landscape at 844x390."
+    },
+    "controls": {
+      "status": "passed",
+      "run": "keys-1",
+      "note": "Keyboard route, hold, whistle and touch switches registered."
+    },
+    "saves": {
+      "status": "passed",
+      "run": "keys-0",
+      "note": "Save namespace and storage module preserved. Wave restart restores counters."
+    },
+    "stability": {
+      "status": "passed",
+      "run": "exploit-0",
+      "note": "No uncaught browser errors or duplicated contract award."
+    },
+    "devices": {
+      "status": "passed",
+      "run": "touch-0",
+      "note": "Chrome desktop and touch emulation only. Hardware excluded from this scoped review."
+    }
+  },
+  "weaknesses": [
+    "All services use the same plane. No elevated alternative."
+  ],
+  "reasonsToReplay": [
+    "Improve the streak, try a different order and earn a timed express bonus."
+  ]
+}
