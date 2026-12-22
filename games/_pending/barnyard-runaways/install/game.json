@@ -1,0 +1,20 @@
+{
+  "id": null,
+  "slug": "barnyard-runaways",
+  "title": "Barnyard Runaways",
+  "registryPending": true,
+  "status": "candidate",
+  "entry": "index.html",
+  "description": "Flutter over fences as a chicken or slide through the mud as a pig. Evade the farmer, rescue the missing animals and rebuild two homes.",
+  "genre": "Rescue adventure",
+  "version": "0.1.0",
+  "featured": false,
+  "offlineReady": true,
+  "runtimeDependencies": [],
+  "controls": [
+    "Choose Chicken or Pig with a click, tap or the arrow keys and Enter",
+    "Move with WASD, arrows or the touch stick",
+    "Space to hop or slide",
+    "E to interact, M for routes, Escape to pause"
+  ]
+}
