@@ -1,0 +1,104 @@
+[
+  {
+    "id": "counter",
+    "file": "counter.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "grinder",
+    "file": "grinder.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "portafilter",
+    "file": "portafilter.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "steaming-pitcher",
+    "file": "steaming-pitcher.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "cream-jug",
+    "file": "cream-jug.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "cloche",
+    "file": "cloche.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "chopping-board",
+    "file": "chopping-board.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "toaster",
+    "file": "toaster.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "saucers",
+    "file": "saucers.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "clock",
+    "file": "clock.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "till",
+    "file": "till.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "bell",
+    "file": "bell.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "bench",
+    "file": "bench.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "sash-window",
+    "file": "sash-window.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "pendant",
+    "file": "pendant.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "plant",
+    "file": "plant.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  },
+  {
+    "id": "street-lantern",
+    "file": "street-lantern.glb",
+    "mounted": true,
+    "method": "Blender rebuild; source fixture retained as reference"
+  }
+]
