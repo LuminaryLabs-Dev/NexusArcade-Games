@@ -2,39 +2,159 @@
   "schemaVersion": 1,
   "id": "NXA-000015",
   "slug": "last-call-cafe",
-  "version": "0.1.1",
-  "entry": "game.nexus",
+  "version": "0.4.0",
+  "entry": "index.html",
   "offlineReady": true,
   "source": {
     "repository": "LuminaryLabs-Dev/NexusArcade-Games",
-    "ref": "5705364adbbc0ca3543d147770fba5fe659b93c0",
+    "ref": "cb54f816d5a32a29a0e47dd08af0b601410400ac",
     "basePath": "games/last-call-cafe/build"
   },
   "files": [
     {
-      "path": "composition.json",
-      "bytes": 985,
-      "sha256": "749a58b4538e727935efc91812bc9446c6f28ca31643556a60bd3d5f75c5832f"
+      "path": "assets/cup.glb",
+      "bytes": 354576,
+      "sha256": "6313eac135f1845c1d262e51a21f3f7583b6c9ecaaeb3c75730d31e5c42b9a00"
     },
     {
-      "path": "game.nexus",
-      "bytes": 537,
-      "sha256": "ee1fc0676dec2b8fcec3ef35730f7d35f421212b8e40f18b178aa391aba78e4f"
+      "path": "assets/flito/bell.glb",
+      "bytes": 680412,
+      "sha256": "4907b55a988cff0f517d88d31fbecad3da8ef282c01a8300b73b24adbd09ed78"
     },
     {
-      "path": "main.scene.json",
-      "bytes": 5888,
-      "sha256": "4c6fd8abaef19881e5b974298ef8300602799287993129d50b92e65402fc3cd9"
+      "path": "assets/flito/bench.glb",
+      "bytes": 783432,
+      "sha256": "9c527274730638e9ae9374bd86ccd0ba05cece56f4c5616fa6f47588f35230e4"
     },
     {
-      "path": "src/app.mjs",
-      "bytes": 12110,
-      "sha256": "f24bd6ade4dc074d014dbeb992d419d3e322b9cfc4739329757daf1ca13fed78"
+      "path": "assets/flito/chopping-board.glb",
+      "bytes": 799764,
+      "sha256": "8eb6fc38b3ca7d5cb70ae5533643fce7fd54bd336fa21a2fad9485ebf4952612"
+    },
+    {
+      "path": "assets/flito/cloche.glb",
+      "bytes": 382376,
+      "sha256": "938b0ef062b23494563d86e4521f4564b744c1cd08cae24adb52b6b3572279c1"
+    },
+    {
+      "path": "assets/flito/clock.glb",
+      "bytes": 629780,
+      "sha256": "6eb258907b9b857012325cb842b185c275f4572d004aabd69c8f5884d4d76ef7"
+    },
+    {
+      "path": "assets/flito/counter.glb",
+      "bytes": 1756272,
+      "sha256": "419d9fb8ca2dd9e6aa3d1f84c41e7e4fe76026db179a7a12734c51dbfed91b78"
+    },
+    {
+      "path": "assets/flito/cream-jug.glb",
+      "bytes": 453436,
+      "sha256": "5492557c1b4d57a47608ddbb5716a8c27deac11e66934a79e217ad326de4c75b"
+    },
+    {
+      "path": "assets/flito/grinder.glb",
+      "bytes": 815780,
+      "sha256": "44919f22257bdccc982087d0985a06dad77d47fb3ead044a854ca612d6017a84"
+    },
+    {
+      "path": "assets/flito/manifest.json",
+      "bytes": 2559,
+      "sha256": "3459c19f1f9885689fdd195f6fadbaf00f874bf77f63b419a1879a20762e37f5"
+    },
+    {
+      "path": "assets/flito/pendant.glb",
+      "bytes": 549248,
+      "sha256": "ea03b647423fb308f79814dd4499ee2e1ca7129890a43d478aecaf9bbcd311a5"
+    },
+    {
+      "path": "assets/flito/plant.glb",
+      "bytes": 657780,
+      "sha256": "00bd1a796d5230d4018c9b15eb4f4ad8d5ae3272fd1f8a98a3db837d0d4b6c1c"
+    },
+    {
+      "path": "assets/flito/portafilter.glb",
+      "bytes": 616060,
+      "sha256": "cc4461886cf5767dcbd96dd1ed68fcab509655516f8263db929a381547bf9c9f"
+    },
+    {
+      "path": "assets/flito/sash-window.glb",
+      "bytes": 746000,
+      "sha256": "62bb485f8dacc4599c93a1780b166f86af2be5289f047609fc6c588e7a575028"
+    },
+    {
+      "path": "assets/flito/saucers.glb",
+      "bytes": 490036,
+      "sha256": "6047d07605c09e595b279b90e41d731484860142258486891cc8c08d15ec3d5d"
+    },
+    {
+      "path": "assets/flito/steaming-pitcher.glb",
+      "bytes": 228648,
+      "sha256": "5bae93fdb0757d8e3f0fa2313aecd7c4b3efb1bafc4c4b2be3e33728d34c5d04"
+    },
+    {
+      "path": "assets/flito/street-lantern.glb",
+      "bytes": 617468,
+      "sha256": "9309939120e987e315d9f8f9c194385d2aafe1ecb54e70f3d90fa116defce74b"
+    },
+    {
+      "path": "assets/flito/till.glb",
+      "bytes": 1033196,
+      "sha256": "df480f8401130f3e20d2bba3fb739461157cb62777eae0c2499264e5fa3a837b"
+    },
+    {
+      "path": "assets/flito/toaster.glb",
+      "bytes": 749828,
+      "sha256": "f3d2882b10ea1aa076d43d9b03daea095eeda9578edadf9508317127b1dea4f4"
+    },
+    {
+      "path": "assets/machine.glb",
+      "bytes": 1705092,
+      "sha256": "3a16761273af6952a84109366f9d03dd7f3e768a998824482188ed4b07f51e1b"
+    },
+    {
+      "path": "assets/tray.glb",
+      "bytes": 414268,
+      "sha256": "76b3562ef8723080218aed6999cea6554bc55e170a60c1fedfa05fb00bb55cac"
+    },
+    {
+      "path": "audio/lights-across-the-lane.ogg",
+      "bytes": 844823,
+      "sha256": "3ded6c42933c00ef938dce34485fcb67bbaac410db9fdef6be34351d5086675c"
+    },
+    {
+      "path": "fonts/cafe-notes.ttf",
+      "bytes": 44960,
+      "sha256": "87f03cd6558c1aab103fc53743f4eab4d7dffc99ed474ec2179e9ae18f19df15"
+    },
+    {
+      "path": "fonts/cafe-title.ttf",
+      "bytes": 39864,
+      "sha256": "f8357884b12dcbf9e6f050371ed25e76eaae36bbf45d3f1d892fc2e84800fe99"
+    },
+    {
+      "path": "fonts/LICENSE.txt",
+      "bytes": 3859,
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+    },
+    {
+      "path": "index.html",
+      "bytes": 532,
+      "sha256": "6d008945ab9631ce3351a321d5887c1d626d357f447958518d659689c38af874"
+    },
+    {
+      "path": "spatial.css",
+      "bytes": 233,
+      "sha256": "8c18b9454fd99fca1e5a0ef2e83b7e6d465c47317655e0d81e868a573c8a6a12"
+    },
+    {
+      "path": "src/cafe-audio.mjs",
+      "bytes": 2804,
+      "sha256": "52f3b9d1805e4c8b3cb20ce64864355fd9b0b096046c098d229d7fd27e1877ee"
     },
     {
       "path": "src/core.mjs",
-      "bytes": 6849,
-      "sha256": "0fbf58f8e79a94314ea3c16ad5bfeafc90844c7fefae9d90d6cf9fbd4eb5a9b8"
+      "bytes": 10119,
+      "sha256": "b34c920f283ac97212d8152b45c18d0470415e0e32d6db5e7464f25afb005f20"
     },
     {
       "path": "src/engine-runtime.mjs",
@@ -42,19 +162,44 @@
       "sha256": "e0f37a55933707bad12a6af4ea7181c4d8ed2522f9f9483e4bda6c860be11353"
     },
     {
-      "path": "style.css",
-      "bytes": 7216,
-      "sha256": "3c7a982fea3c58556add771f765191373cbf95d0e592bec4bb04a1b6d268ebe5"
+      "path": "src/room.mjs",
+      "bytes": 36868,
+      "sha256": "ae1ea69f022f9f53e6f2b00ea4298ef62c7bb4de37119dc9fd7ddb306458545c"
     },
     {
-      "path": "tests/core.test.mjs",
-      "bytes": 3652,
-      "sha256": "a0834ac8c0852a6645cf8667b9188141daacc0e1fdca462f86832d8167ee7b10"
+      "path": "src/scene-vendor.mjs",
+      "bytes": 744567,
+      "sha256": "913622433bf31a8f082bd31b170639404cd573ae4467988131e919d47a4a9c11"
+    },
+    {
+      "path": "src/shift-lifecycle.mjs",
+      "bytes": 738,
+      "sha256": "09696f4a9581f0cb7cb635c780b69adad1048f5598a9595b0541b7231a89f89d"
+    },
+    {
+      "path": "src/spatial-game.mjs",
+      "bytes": 16671,
+      "sha256": "58b666a5f90bdd584e27a5a44c9c7449d7c8e905262825860333c42e16996698"
+    },
+    {
+      "path": "src/texture-factory.mjs",
+      "bytes": 2496,
+      "sha256": "6b64f12a9a41e6238b136ccb89c78b2db01aa9421fd6e0f81d6884af57359e10"
+    },
+    {
+      "path": "texture-factory.nexus",
+      "bytes": 1257,
+      "sha256": "38a2b6f93b191a6f0c7026475a6802cb1b6c525f0d859de3529668a6f51c5978"
     },
     {
       "path": "THIRD-PARTY-LICENSES.txt",
       "bytes": 3268,
       "sha256": "29b7143678ba9e7e0279d3a2b06756edffe8840cccf9f9e3fbdfda722fd85b54"
+    },
+    {
+      "path": "THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
     }
   ],
   "runtimeDependencies": []
